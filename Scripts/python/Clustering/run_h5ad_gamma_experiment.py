@@ -1,4 +1,4 @@
-"""Run the gamma-connectivity experiment on converted Duo H5AD datasets.
+"""Run gamma-connectivity experiments on sparse or dense count H5AD inputs.
 
 The script reproduces the exploratory preprocessing from the counts layer:
 total-count normalization to 10,000, log1p, and 50-component PCA. It then
@@ -10,6 +10,7 @@ import argparse
 import gc
 import json
 import os
+import re
 import tempfile
 from pathlib import Path
 
@@ -23,7 +24,6 @@ import leidenalg
 import numpy as np
 import pandas as pd
 import scanpy as sc
-import scipy.sparse as sp
 from sklearn.metrics import adjusted_mutual_info_score, adjusted_rand_score
 from sklearn.metrics import pairwise_distances
 
@@ -35,6 +35,9 @@ from gamma_connectivity import (
     neighbors_at_gamma,
     population_conductance_table,
     population_edge_table,
+)
+from gamma_metadata import (
+    load_cohort, load_pca_cache, preprocessing_signature, save_metadata,
 )
 
 
@@ -50,18 +53,16 @@ def dataset_name(path):
     return Path(path).stem
 
 
-def prepare_pca(path, n_comps=50, seed=0):
-    backed = anndata.read_h5ad(path, backed="r")
-    if "counts" not in backed.layers or "phenoid" not in backed.obs.columns:
-        backed.file.close()
-        raise ValueError("H5AD must contain layers['counts'] and obs['phenoid']")
-    counts = np.asarray(backed.layers["counts"], dtype=np.float32)
-    labels = backed.obs["phenoid"].astype(str).to_numpy()
-    obs_names = np.asarray(backed.obs_names.astype(str))
-    backed.file.close()
-
-    adata = anndata.AnnData(X=sp.csr_matrix(counts))
-    del counts
+def prepare_pca(path, n_comps=50, seed=0, label_key="phenoid",
+                counts_layer="counts", filters=(), drop_unlabeled=False,
+                max_cells=None, return_metadata=False):
+    if n_comps < 1:
+        raise ValueError("n_comps must be positive")
+    counts, metadata, labels = load_cohort(
+        path, label_key, counts_layer, filters, drop_unlabeled, max_cells, seed
+    )
+    obs_names = metadata.obs_names.to_numpy(dtype=str)
+    adata = anndata.AnnData(X=counts, obs=metadata.obs.copy())
     sc.pp.normalize_total(adata, target_sum=1e4)
     sc.pp.log1p(adata)
     components = min(int(n_comps), adata.n_obs - 1, adata.n_vars - 1)
@@ -74,7 +75,8 @@ def prepare_pca(path, n_comps=50, seed=0):
     X_pca = np.asarray(adata.obsm["X_pca"], dtype=np.float32)
     if not np.all(np.isfinite(X_pca)):
         raise ValueError("PCA produced non-finite coordinates")
-    return X_pca, labels, obs_names
+    result = (X_pca, labels, obs_names)
+    return result + (metadata,) if return_metadata else result
 
 
 def undirected_edges(neighbours):
@@ -216,7 +218,7 @@ def write_event_summaries(event_table, output):
         row = _event_summary_row(group)
         row.update({"dataset": dataset, "source_label": label})
         rows.append(row)
-    pd.DataFrame(rows).to_csv(
+    pd.DataFrame(rows, columns=list(overall) + ["source_label"]).to_csv(
         output / "event_summary_by_population.csv", index=False
     )
 
@@ -231,27 +233,62 @@ def run_dataset(
     pool_size=100,
     seeds=(0, 1, 2, 3, 4),
     overwrite=False,
+    label_key="phenoid",
+    counts_layer="counts",
+    filters=(),
+    drop_unlabeled=False,
+    max_cells=None,
+    seed=0,
+    cohort_name=None,
 ):
-    name = dataset_name(path)
+    name = cohort_name or dataset_name(path)
+    if name in (".", "..") or not re.fullmatch(r"[A-Za-z0-9_.-]+", name):
+        raise ValueError("Cohort name must be a filename-safe name")
+    if k < 1 or scale_rank < 1 or pool_size < k:
+        raise ValueError("Require k >= 1, scale_rank >= 1, and pool_size >= k")
+    if not seeds or not gammas or not np.isfinite(gammas).all() or any(g < 0 or g > 1 for g in gammas):
+        raise ValueError("Supply seeds and gamma checkpoints in [0, 1]")
+    signature, preprocessing = preprocessing_signature(
+        path, n_comps=n_comps, seed=seed, label_key=label_key,
+        counts_layer=counts_layer, filters=list(filters),
+        drop_unlabeled=drop_unlabeled, max_cells=max_cells,
+    )
+    configuration = dict(schema_version=1, preprocessing_signature=signature,
+                         k=int(k), local_scale_rank=int(scale_rank),
+                         pool_size=int(pool_size), gammas=list(map(float, gammas)),
+                         seeds=list(map(int, seeds)))
     output = Path(out_root) / name
     output.mkdir(parents=True, exist_ok=True)
     completion = output / "complete.json"
     if completion.exists() and not overwrite:
+        if json.loads(completion.read_text()).get("configuration") != configuration:
+            raise ValueError("Run configuration changed; use --overwrite or a new output directory")
+        load_pca_cache(output, signature=signature)
         print("skip {}: complete".format(name), flush=True)
         return
+    if completion.exists():
+        completion.unlink()
 
     pca_path = output / "pca_input.npz"
     if pca_path.exists() and not overwrite:
-        saved = np.load(pca_path, allow_pickle=True)
-        X_pca = saved["X_pca"]
-        labels = saved["labels"]
-        obs_names = saved["obs_names"]
+        X_pca, labels, obs_names, _ = load_pca_cache(output, signature=signature)
     else:
         print("{}: preprocessing".format(name), flush=True)
-        X_pca, labels, obs_names = prepare_pca(path, n_comps=n_comps, seed=0)
-        np.savez_compressed(
-            pca_path, X_pca=X_pca, labels=labels, obs_names=obs_names
+        X_pca, labels, obs_names, cell_metadata = prepare_pca(
+            path, n_comps=n_comps, seed=seed, label_key=label_key,
+            counts_layer=counts_layer, filters=filters,
+            drop_unlabeled=drop_unlabeled, max_cells=max_cells, return_metadata=True,
         )
+        save_metadata(cell_metadata, output / "cell_metadata.h5ad", path, preprocessing)
+        temporary = pca_path.with_suffix(".writing.npz")
+        np.savez_compressed(temporary, X_pca=X_pca, labels=labels, obs_names=obs_names)
+        temporary.replace(pca_path)
+        (output / "preprocessing.json").write_text(json.dumps(
+            {"signature": signature, "configuration": preprocessing}, indent=2
+        ) + "\n")
+        del cell_metadata
+    if max(k, scale_rank) >= len(X_pca):
+        raise ValueError("Selected cohort must contain more cells than k and scale_rank")
     print("{}: {} cells, {} PCs".format(name, *X_pca.shape), flush=True)
 
     candidates, distances, scales = build_candidate_pool(
@@ -335,6 +372,10 @@ def run_dataset(
         "event_batches": len(events),
         "gammas": list(map(float, gammas)),
         "leiden_seeds": list(map(int, seeds)),
+        "configuration": configuration,
+        "label_key": label_key,
+        "source_path": str(Path(path).resolve()),
+        "metadata_path": "cell_metadata.h5ad",
     }
     with completion.open("w") as stream:
         json.dump(metadata, stream, indent=2)
@@ -371,6 +412,7 @@ def aggregate_results(out_root):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=Path("data"))
+    parser.add_argument("--input", type=Path, nargs="+", help="Explicit H5AD file(s)")
     parser.add_argument(
         "--out-dir", type=Path, default=Path("results/gamma_connectivity")
     )
@@ -382,14 +424,27 @@ def main():
     parser.add_argument("--pool-size", type=int, default=100)
     parser.add_argument("--seeds", type=int, nargs="+", default=[0, 1, 2, 3, 4])
     parser.add_argument("--overwrite", action="store_true")
+    parser.add_argument("--label-key", default="phenoid")
+    parser.add_argument("--counts-layer", default="counts", help="Layer name, or X")
+    parser.add_argument("--obs-filter", action="append", default=[], metavar="COLUMN=VALUE",
+                        help="Repeat values of one column for OR; different columns use AND")
+    parser.add_argument("--drop-unlabeled", action="store_true")
+    parser.add_argument("--max-cells", type=int, help="Optional reproducible subsample (e.g. smoke tests)")
+    parser.add_argument("--seed", type=int, default=0, help="PCA and subsampling seed")
+    parser.add_argument("--cohort-name", help="Output folder name; requires one input file")
     args = parser.parse_args()
 
-    files = sorted(args.data_dir.glob("sce_filteredHVG10_*_gpu.h5ad"))
+    files = sorted(args.input or args.data_dir.glob("*.h5ad"))
+    files = [path for path in files if ".writing." not in path.name]
     if args.datasets:
         requested = set(args.datasets)
         files = [path for path in files if dataset_name(path) in requested]
     if not files:
-        raise FileNotFoundError("no matching *_gpu.h5ad datasets found")
+        raise FileNotFoundError("no matching H5AD datasets found")
+    if args.cohort_name and len(files) != 1:
+        parser.error("--cohort-name requires exactly one selected input")
+    if len({dataset_name(path) for path in files}) != len(files):
+        parser.error("Input dataset names must be unique")
     args.out_dir.mkdir(parents=True, exist_ok=True)
     for path in files:
         run_dataset(
@@ -402,6 +457,9 @@ def main():
             pool_size=args.pool_size,
             seeds=tuple(args.seeds),
             overwrite=args.overwrite,
+            label_key=args.label_key, counts_layer=args.counts_layer,
+            filters=tuple(args.obs_filter), drop_unlabeled=args.drop_unlabeled,
+            max_cells=args.max_cells, seed=args.seed, cohort_name=args.cohort_name,
         )
     aggregate_results(args.out_dir)
 

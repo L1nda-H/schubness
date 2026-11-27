@@ -406,7 +406,13 @@ def annotate_graph_events(
                 indegree[target] += 1
         neighbours = after_neighbours
 
-    return pd.DataFrame(rows)
+    return pd.DataFrame(rows, columns=(
+        "gamma query source_label source_population_size source_sigma removed added "
+        "n_swaps removed_same_label added_same_label delta_same_label "
+        "removed_cross_label added_cross_label removed_mean_sigma added_mean_sigma "
+        "removed_mean_indegree_before added_mean_indegree_before removed_hub_before "
+        "added_hub_before removed_effective_undirected added_effective_undirected"
+    ).split())
 
 
 def _safe_mean(values):

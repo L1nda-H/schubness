@@ -35,6 +35,15 @@ import pandas as pd
 from scipy.stats import rankdata
 
 TRANSITIONS = ("same->same", "same->cross", "cross->same", "cross->cross")
+SWAP_COLUMNS = (
+    "gamma_star gamma_star_formula query removed added multi_swap source_label "
+    "removed_label added_label source_pop_size removed_pop_size added_pop_size "
+    "removed_same_label added_same_label delta_same_label transition d_ij d_il "
+    "log_distance_ratio log_sigma_ratio sigma_source sigma_removed sigma_added "
+    "sigma_pct_source sigma_pct_removed sigma_pct_added indegree_removed_before "
+    "indegree_added_before removed_is_hub added_is_hub removed_changes_undirected "
+    "added_changes_undirected"
+).split()
 
 
 def _as_tuple(value):
@@ -190,7 +199,7 @@ def swap_table(
                 indegree[target] += 1
         neighbours = after
 
-    return pd.DataFrame(rows)
+    return pd.DataFrame(rows, columns=SWAP_COLUMNS)
 
 
 def purity_trajectory(swaps, labels, gamma_grid=None):
@@ -204,7 +213,9 @@ def purity_trajectory(swaps, labels, gamma_grid=None):
     sizes = Counter(labels.tolist())
     sizes["__all__"] = len(labels)
     frames = []
-    groups = [("__all__", swaps)] + list(swaps.groupby("source_label"))
+    groups = [("__all__", swaps)] + [
+        (label, swaps.loc[swaps["source_label"] == label]) for label in np.unique(labels)
+    ]
     for label, group in groups:
         group = group.sort_values("gamma_star")
         gammas = np.concatenate([[0.0], group["gamma_star"].to_numpy(), [1.0]])

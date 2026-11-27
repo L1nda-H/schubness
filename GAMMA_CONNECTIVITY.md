@@ -109,6 +109,56 @@ These were run with Python 3.12 (numpy 2, scanpy 1.12, leidenalg, umap-learn)
 rather than the 3.7 conda environment; the gamma-connectivity numbers match
 the original run to about three decimals.
 
+## Standardized biological datasets
+
+The sparse H5AD/metadata workflow uses the existing `schubness-cs6850`
+environment. Its reader handles both
+legacy and newer H5AD annotation encodings; no additional dependency set is
+required.
+
+The runner accepts explicit H5AD paths or `--data-dir data/processed`. Counts
+stay sparse; unrelated normalized/imputed RNA layers are not loaded. Choose
+the label and cohort explicitly, for example:
+
+```bash
+python Scripts/python/Clustering/run_h5ad_gamma_experiment.py \
+  --input data/processed/hao_pbmc_3p.h5ad \
+  --label-key subtype --obs-filter donor=P1 --cohort-name hao_p1 \
+  --out-dir results/biological_gamma/experiment
+python Scripts/python/Clustering/run_gamma_next_steps.py \
+  results/biological_gamma/experiment results/biological_gamma/analysis --jobs 1
+```
+
+Repeat `--obs-filter COLUMN=VALUE` to select samples, donors, conditions, or
+cell types. Values within a column use OR; different columns use AND.
+`--counts-layer X` reads counts from X instead of a named layer. Missing labels
+raise an error unless `--drop-unlabeled` is explicitly supplied. `--max-cells`
+and `--seed` allow reproducible small smoke runs; subsampling changes abundance.
+Use `cell_state` for human pancreatic differentiation stages; its `cell_type`
+annotation only covers part of the study.
+
+Each experiment saves `cell_metadata.h5ad`: all selected obs columns, aligned
+protein/lineage/embedding arrays in obsm, gene annotations in uns['rna_var'],
+and original uns under uns['source_uns']. This sidecar has zero RNA columns;
+the source H5AD retains the expression matrices. PCA cell IDs are checked
+against metadata on reload. Input size/mtime and preprocessing/run options
+guard caches; changed settings require `--overwrite` or a new output folder.
+
+Next-step outputs include `population_baseline.csv`, with population count,
+fraction, nearest competing centroid, and geometric distinctiveness: centroid
+distance divided by equally pooled within-population RMS spread in fixed PCA
+space. Singleton/zero-spread comparisons are undefined (NaN). These scores are
+computed before correction and do not constitute independent biological truth.
+
+`swaps.csv.gz` contains source/removed/added cell IDs, `*_meta_*` columns for
+original annotations, and `*_baseline_*` population scores. Available scalar
+type/subtype/lineage agreement and pseudotime gaps are also reported; unknown
+annotations remain missing. Protein measurements and full lineage probability
+matrices stay in the sidecar rather than being repeated on every swap row.
+The saved k, scale rank, and Leiden seeds are used by the next-step analysis.
+Agreement columns describe annotations; a cross-label developmental edge is
+not automatically a biological error.
+
 **Note on SimKumar:** the earlier `results/gamma_connectivity` tables report
 ARI near 0 for the three SimKumar datasets. With labels exported directly
 from the RDS files, all three give ARI 1.0 and kNN purity at or above 0.995,

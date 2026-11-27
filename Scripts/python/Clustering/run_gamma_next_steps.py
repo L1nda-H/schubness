@@ -6,13 +6,14 @@ For every dataset directory produced by run_h5ad_gamma_experiment.py
 swaps.csv.gz              one annotated row per swap i: j -> l at gamma*
 fragility.csv             swap composition by gamma* bin
 purity_trajectory.csv     exact per-population same-label change vs gamma
-population_profile.csv    size / density / net purity change per population
+population_profile.csv    size / density / distinctiveness / purity change
+population_baseline.csv   pre-correction abundance and geometric distinctiveness
 edge_flow.csv             where label-changing swaps re-route edges
 fixed_k_scores.csv        Leiden ARI with resolution tuned to the true K
 population_recovery.csv   best-match F1 of each population in those partitions
 population_split.csv      which reference populations Leiden splits, and
                           whether the split follows local scale sigma
-pool_sensitivity.csv      (n <= --exhaustive-max cells) all-cell vs 100-pool
+pool_sensitivity.csv      (n <= --exhaustive-max) all-cell vs supplied candidate pool
 
 and dataset-level aggregates ``all_*.csv`` plus ``dataset_summary.csv`` in
 the output root.
@@ -22,6 +23,7 @@ python run_gamma_next_steps.py <experiment_root> <out_root> [--jobs 6]
 """
 
 import argparse
+import json
 import sys
 from multiprocessing import Pool
 from pathlib import Path
@@ -45,6 +47,9 @@ from gamma_swaps import (  # noqa: E402
     swap_table,
 )
 from run_h5ad_gamma_experiment import leiden_scores  # noqa: E402
+from gamma_metadata import (  # noqa: E402
+    annotate_swap_metadata, load_pca_cache, population_baseline,
+)
 
 K = 15
 GRID = tuple(np.round(np.linspace(0, 1, 11), 2))
@@ -97,17 +102,18 @@ def population_split(neighbours, labels, scales, gamma, seeds=SEEDS, min_share=0
     return rows
 
 
-def pool_sensitivity(X, labels, pool_cands, pool_dists, pool_scales):
-    full = build_candidate_pool(X, candidate_pool_size=None, local_scale_rank=10)
+def pool_sensitivity(X, labels, pool_cands, pool_dists, pool_scales,
+                     k=K, scale_rank=10, seeds=SEEDS, grid=GRID):
+    full = build_candidate_pool(X, candidate_pool_size=None, local_scale_rank=scale_rank)
     rows = []
-    for gamma in GRID:
+    for gamma in grid:
         for name, (c, d, s) in (
-            ("pool100", (pool_cands, pool_dists, pool_scales)),
+            ("pool{}".format(pool_cands.shape[1]), (pool_cands, pool_dists, pool_scales)),
             ("all_cells", full),
         ):
-            nbrs = neighbors_at_gamma(c, d, s, K, gamma)
-            res1 = pd.DataFrame(leiden_scores(nbrs, labels, gamma, SEEDS))
-            fk = pd.DataFrame(leiden_fixed_k(nbrs, labels, SEEDS))
+            nbrs = neighbors_at_gamma(c, d, s, k, gamma)
+            res1 = pd.DataFrame(leiden_scores(nbrs, labels, gamma, seeds))
+            fk = pd.DataFrame(leiden_fixed_k(nbrs, labels, seeds))
             summary = graph_summary(nbrs, labels=labels)
             rows.append(
                 {
@@ -119,9 +125,9 @@ def pool_sensitivity(X, labels, pool_cands, pool_dists, pool_scales):
                     "in_degree_skewness": summary["in_degree_skewness"],
                 }
             )
-        a = neighbors_at_gamma(pool_cands, pool_dists, pool_scales, K, gamma)
-        b = neighbors_at_gamma(*full, K, gamma)
-        recall = np.mean([len(set(x) & set(y)) / K for x, y in zip(a, b)])
+        a = neighbors_at_gamma(pool_cands, pool_dists, pool_scales, k, gamma)
+        b = neighbors_at_gamma(*full, k, gamma)
+        recall = np.mean([len(set(x) & set(y)) / k for x, y in zip(a, b)])
         rows[-1]["neighbour_recall_vs_pool"] = recall
         rows[-2]["neighbour_recall_vs_pool"] = recall
     return rows
@@ -132,8 +138,11 @@ def analyse(args):
     name = directory.name
     out = Path(out_root) / name
     out.mkdir(parents=True, exist_ok=True)
-    data = np.load(directory / "pca_input.npz", allow_pickle=True)
-    X, labels = data["X_pca"], data["labels"].astype(str)
+    config = json.loads((directory / "complete.json").read_text())
+    k = int(config.get("k", K))
+    scale_rank = int(config.get("local_scale_rank", 10))
+    seeds = tuple(config.get("leiden_seeds", SEEDS))
+    X, labels, cell_ids, obs = load_pca_cache(directory)
     pool = np.load(directory / "candidate_pool.npz")
     cands, dists, scales = (
         pool["candidate_indices"],
@@ -141,9 +150,11 @@ def analyse(args):
         pool["local_scales"],
     )
     events = pd.read_csv(directory / "edge_events.csv")
-    nbrs0 = neighbors_at_gamma(cands, dists, scales, K, 0.0)
+    nbrs0 = neighbors_at_gamma(cands, dists, scales, k, 0.0)
 
-    swaps = swap_table(events, cands, dists, scales, nbrs0, labels, K)
+    baseline = population_baseline(X, labels, k)
+    swaps = swap_table(events, cands, dists, scales, nbrs0, labels, k)
+    swaps = annotate_swap_metadata(swaps, obs, cell_ids, baseline=baseline)
     swaps.insert(0, "dataset", name)
     swaps.to_csv(out / "swaps.csv.gz", index=False)
 
@@ -152,15 +163,20 @@ def analyse(args):
         "purity_trajectory": purity_trajectory(swaps, labels, gamma_grid=FINE_GRID),
         "population_profile": population_profile(swaps, labels, scales, nbrs0),
         "edge_flow": edge_flow_table(swaps),
+        "population_baseline": baseline,
     }
+    tables["population_profile"] = tables["population_profile"].merge(
+        baseline.drop(columns=["population_size", "population_fraction"]),
+        on="label", validate="one_to_one",
+    )
 
     fixed, splits, grid_rows = [], [], []
     for gamma in GRID:
-        nbrs = neighbors_at_gamma(cands, dists, scales, K, gamma)
-        for row in leiden_fixed_k(nbrs, labels, SEEDS, per_population=True):
+        nbrs = neighbors_at_gamma(cands, dists, scales, k, gamma)
+        for row in leiden_fixed_k(nbrs, labels, seeds, per_population=True):
             row["gamma"] = gamma
             fixed.append(row)
-        splits.extend(population_split(nbrs, labels, scales, gamma))
+        splits.extend(population_split(nbrs, labels, scales, gamma, seeds=seeds))
         bal, worst = balanced_purity(nbrs, labels)
         grid_rows.append(
             {"gamma": gamma, "balanced_purity": bal, "worst_population_purity": worst}
@@ -180,7 +196,8 @@ def analyse(args):
 
     if X.shape[0] <= exhaustive_max:
         tables["pool_sensitivity"] = pd.DataFrame(
-            pool_sensitivity(X, labels, cands, dists, scales)
+            pool_sensitivity(X, labels, cands, dists, scales, k=k,
+                             scale_rank=scale_rank, seeds=seeds)
         )
 
     rho_d = spearmanr(swaps["gamma_star"], swaps["log_distance_ratio"]).correlation
@@ -192,6 +209,7 @@ def analyse(args):
                 "spearman_gamma_vs_log_sigma_ratio": rho_s,
                 "max_abs_formula_error": float(
                     np.nanmax(np.abs(swaps["gamma_star"] - swaps["gamma_star_formula"]))
+                    if len(swaps) else np.nan
                 ),
                 "multi_swap_rows": int(swaps["multi_swap"].sum()),
             }
@@ -209,6 +227,7 @@ def dataset_summary(exp_root, out_root):
     for d in sorted(Path(out_root).glob("*/fixed_k_scores.csv")):
         name = d.parent.name
         g = pd.read_csv(Path(exp_root) / name / "gamma_summary.csv").set_index("gamma")
+        g = g.reindex(sorted(set(g.index) | {0.0, 1.0}))
         fk = pd.read_csv(d).groupby("gamma")["ari"].mean()
         bal = pd.read_csv(d.parent / "balanced_purity.csv").set_index("gamma")
         prof = pd.read_csv(d.parent / "population_profile.csv")
@@ -268,6 +287,7 @@ def main():
         "fragility",
         "purity_trajectory",
         "population_profile",
+        "population_baseline",
         "edge_flow",
         "fixed_k_scores",
         "population_recovery",
