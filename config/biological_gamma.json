@@ -45,11 +45,6 @@
         "cell_type": ["Naive/Memory CD4 T", "Effector CD4 T", "Cytotoxic T cells", "Naive/Memory CD8 T", "Senescent CD4 T", "Cytotoxic T"]
       }
     },
-    "mouse_gastrulation": {
-      "input": "data/processed/mouse_gastrulation.h5ad",
-      "label": "cell_type",
-      "drop_unlabeled": true
-    },
     "mouse_pancreas": {
       "input": "data/processed/mouse_pancreas.h5ad",
       "label": "cell_type"

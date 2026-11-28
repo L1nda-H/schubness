@@ -178,29 +178,6 @@ including query counts and recall for each label. Populations missed by the
 uniform sample receive one additional query; overall recall still uses only
 the uniform sample. Use `--overwrite` to regenerate completed experiments.
 
-Optional per-dataset config settings enable ordered stage comparisons and
-biological rules in `run_gamma_next_steps.py --config ...`. For example, with
-illustrative annotation names:
-
-```json
-"stage_order": ["early", "middle", "late"],
-"stage_column": "timepoint",
-"biological_compatibility": {
-  "column": "lineage",
-  "compatible_pairs": [["A", "A"]],
-  "incompatible_pairs": [["A", "B"]],
-  "max_stage_gap": 1
-}
-```
-
-Stage deltas/gaps count ordered steps, not elapsed time. Pairs are symmetric;
-unlisted pairs and missing annotations remain unknown. All configured criteria
-must pass for compatibility; any failed criterion means incompatibility.
-`biological_compatibility.csv` counts removed/added directed edges by exact
-gamma, source population, cross-label status, and compatibility. These are
-descriptive edge counts, not independent biological replicates. No biological
-rules or stage orders are assumed when none are configured.
-
 **Note on SimKumar:** the earlier `results/gamma_connectivity` tables report
 ARI near 0 for the three SimKumar datasets. With labels exported directly
 from the RDS files, all three give ARI 1.0 and kNN purity at or above 0.995,
