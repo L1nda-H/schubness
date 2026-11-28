@@ -45,6 +45,20 @@ alter the undirected graph.
 
 ## Command line
 
+Run biological H5AD datasets using the shared configuration:
+
+```bash
+python Scripts/python/Clustering/run_h5ad_gamma_experiment.py \
+  --config config/biological_gamma.json --datasets hao_pbmc_3p \
+  --out-dir results/biological_gamma
+```
+
+Omit `--datasets` to run all configured datasets. Input paths in the JSON are
+relative to the repository root. Explicit CLI settings override config settings.
+Configured filters and label exclusions apply before splitting observed
+`analyze_separately_by` combinations into separate output folders. Each group
+gets its own PCA and graph; all input metadata remain in its metadata sidecar.
+
 Save the fixed PCA representation and labels:
 
 ```python
@@ -158,6 +172,34 @@ matrices stay in the sidecar rather than being repeated on every swap row.
 The saved k, scale rank, and Leiden seeds are used by the next-step analysis.
 Agreement columns describe annotations; a cross-label developmental edge is
 not automatically a biological error.
+
+Candidate validation also writes `candidate_pool_validation_by_population.csv`,
+including query counts and recall for each label. Populations missed by the
+uniform sample receive one additional query; overall recall still uses only
+the uniform sample. Use `--overwrite` to regenerate completed experiments.
+
+Optional per-dataset config settings enable ordered stage comparisons and
+biological rules in `run_gamma_next_steps.py --config ...`. For example, with
+illustrative annotation names:
+
+```json
+"stage_order": ["early", "middle", "late"],
+"stage_column": "timepoint",
+"biological_compatibility": {
+  "column": "lineage",
+  "compatible_pairs": [["A", "A"]],
+  "incompatible_pairs": [["A", "B"]],
+  "max_stage_gap": 1
+}
+```
+
+Stage deltas/gaps count ordered steps, not elapsed time. Pairs are symmetric;
+unlisted pairs and missing annotations remain unknown. All configured criteria
+must pass for compatibility; any failed criterion means incompatibility.
+`biological_compatibility.csv` counts removed/added directed edges by exact
+gamma, source population, cross-label status, and compatibility. These are
+descriptive edge counts, not independent biological replicates. No biological
+rules or stage orders are assumed when none are configured.
 
 **Note on SimKumar:** the earlier `results/gamma_connectivity` tables report
 ARI near 0 for the three SimKumar datasets. With labels exported directly
