@@ -118,12 +118,12 @@ required.
 
 The runner accepts explicit H5AD paths or `--data-dir data/processed`. Counts
 stay sparse; unrelated normalized/imputed RNA layers are not loaded. Choose
-the label and cohort explicitly, for example:
+the label and analysis group explicitly, for example:
 
 ```bash
 python Scripts/python/Clustering/run_h5ad_gamma_experiment.py \
   --input data/processed/hao_pbmc_3p.h5ad \
-  --label-key subtype --obs-filter donor=P1 --cohort-name hao_p1 \
+  --label-key subtype --obs-filter donor=P1 --analysis-group-name hao_p1 \
   --out-dir results/biological_gamma/experiment
 python Scripts/python/Clustering/run_gamma_next_steps.py \
   results/biological_gamma/experiment results/biological_gamma/analysis --jobs 1

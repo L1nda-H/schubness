@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "defaults": {
+    "counts_layer": "counts",
+    "n_comps": 50,
+    "k": 15,
+    "scale_rank": 10,
+    "pool_size": 100,
+    "gammas": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+    "seeds": [0, 1, 2, 3, 4],
+    "seed": 0
+  },
+  "metadata": ["cell_type", "subtype", "donor", "sample", "batch", "timepoint", "pseudotime"],
+  "datasets": {
+    "hao_pbmc_3p": {
+      "input": "data/processed/hao_pbmc_3p.h5ad",
+      "label": "subtype",
+      "analyze_separately_by": ["donor"],
+      "exclude_labels": ["Doublet"],
+      "filters": {
+        "timepoint": ["0"]
+      }
+    },
+    "hao_pbmc_5p": {
+      "input": "data/processed/hao_pbmc_5p.h5ad",
+      "label": "subtype",
+      "analyze_separately_by": ["donor"],
+      "exclude_labels": ["Doublet"],
+      "filters": {
+        "timepoint": ["0"]
+      }
+    },
+    "bone_marrow_cd34": {
+      "input": "data/processed/bone_marrow_cd34.h5ad",
+      "label": "cell_type"
+    },
+    "bone_marrow_tcell_depleted": {
+      "input": "data/processed/bone_marrow_tcell_depleted.h5ad",
+      "label": "cell_type"
+    },
+    "smartseq3_pbmc": {
+      "input": "data/processed/smartseq3_pbmc.h5ad",
+      "label": "cell_type",
+      "filters": {
+        "cell_type": ["Naive/Memory CD4 T", "Effector CD4 T", "Cytotoxic T cells", "Naive/Memory CD8 T", "Senescent CD4 T", "Cytotoxic T"]
+      }
+    },
+    "mouse_gastrulation": {
+      "input": "data/processed/mouse_gastrulation.h5ad",
+      "label": "cell_type",
+      "drop_unlabeled": true
+    },
+    "mouse_pancreas": {
+      "input": "data/processed/mouse_pancreas.h5ad",
+      "label": "cell_type"
+    },
+    "human_pancreas": {
+      "input": "data/processed/human_pancreas.h5ad",
+      "label": "cell_state",
+      "analyze_separately_by": ["HHEX status", "growing condition"],
+      "filters": {
+        "passed QC": ["True"],
+        "HHEX status": ["WT", "HHEX KO"],
+        "growing condition": ["cond1", "cond2"]
+      }
+    }
+  }
+}

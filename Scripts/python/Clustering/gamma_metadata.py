@@ -139,7 +139,7 @@ def _read_rows(node, rows):
     return obj.iloc[rows].copy() if isinstance(obj, pd.DataFrame) else obj[rows]
 
 
-def load_cohort(path, label_key="phenoid", counts_layer="counts", filters=(),
+def load_analysis_group(path, label_key="phenoid", counts_layer="counts", filters=(),
                 drop_unlabeled=False, max_cells=None, seed=0):
     """Read selected RNA rows and annotations, without loading imputed layers."""
     obs = read_cell_metadata(path)
@@ -212,7 +212,7 @@ def load_pca_cache(directory, signature=None):
     return X, labels, ids, obs
 
 
-def population_baseline(X, labels, k):
+def population_baseline(X, labels, k, repeats=0, sample_size=100, seed=0):
     """Centroid separation / equally pooled RMS spread, before correction.
 
     The competitor is the nearest other centroid in fixed PCA space.
@@ -221,6 +221,11 @@ def population_baseline(X, labels, k):
     """
     X = np.asarray(X, dtype=float)
     labels = np.asarray(labels, dtype=str)
+    if (X.ndim != 2 or not len(X) or len(X) != len(labels)
+            or not np.isfinite(X).all()):
+        raise ValueError("Require finite PCA rows with one label per cell")
+    if repeats < 0 or sample_size < 2 or k < 1:
+        raise ValueError("Require repeats >= 0, sample_size >= 2, k >= 1")
     populations = np.unique(labels)
     members = [X[labels == label] for label in populations]
     centroids = np.array([group.mean(axis=0) for group in members])
@@ -243,7 +248,54 @@ def population_baseline(X, labels, k):
             distinctiveness=(distances[i, competitor] / pooled if pooled > 0 else np.nan),
             insufficient_same_population_neighbors=len(members[i]) <= k,
         ))
-    return pd.DataFrame(rows)
+    result = pd.DataFrame(rows)
+    result["distinctiveness_resample_median"] = np.nan
+    result["distinctiveness_resample_low"] = np.nan
+    result["distinctiveness_resample_high"] = np.nan
+    result["distinctiveness_valid_repeats"] = 0
+    result["competitor_consistency"] = np.nan
+    result["distinctiveness_resample_size"] = 0
+    result["distinctiveness_requested_repeats"] = repeats
+    if repeats:
+        # Balance populations with estimable spread; singletons remain undefined.
+        sizes = [len(group) for group in members if len(group) >= 2]
+        size = min([sample_size] + sizes) if sizes else 0
+        draws, competitors = [], []
+        rng = np.random.RandomState(seed)
+        for _ in range(repeats):
+            sampled = [group[rng.choice(len(group), min(size, len(group)), replace=False)]
+                       if size else group for group in members]
+            draw = population_baseline(
+                np.concatenate(sampled),
+                np.concatenate([np.repeat(label, len(group))
+                                for label, group in zip(populations, sampled)]), k,
+            )
+            draws.append(draw["distinctiveness"].to_numpy())
+            competitors.append(draw["nearest_competing_population"].to_numpy())
+        draws, competitors = np.asarray(draws), np.asarray(competitors)
+        for i in range(len(result)):
+            valid = np.isfinite(draws[:, i])
+            result.loc[i, "distinctiveness_valid_repeats"] = int(valid.sum())
+            result.loc[i, "distinctiveness_resample_size"] = min(size, len(members[i]))
+            if valid.any():
+                low, median, high = np.percentile(draws[valid, i], [2.5, 50, 97.5])
+                result.loc[i, ["distinctiveness_resample_low", "distinctiveness_resample_median",
+                               "distinctiveness_resample_high"]] = [low, median, high]
+                result.loc[i, "competitor_consistency"] = np.mean(
+                    competitors[valid, i] == result.loc[i, "nearest_competing_population"])
+    return result
+
+
+def dataset_settings(configuration, analysis_group, obs):
+    """Resolve analysis settings by output name or original dataset annotation."""
+    entries = configuration.get("datasets", {})
+    if analysis_group in entries:
+        return entries[analysis_group]
+    if "dataset" in obs:
+        names = obs["dataset"].dropna().astype(str).unique()
+        if len(names) == 1:
+            return entries.get(names[0], {})
+    return {}
 
 
 def annotate_swap_metadata(swaps, obs, cell_ids, baseline=None):
@@ -254,7 +306,7 @@ def annotate_swap_metadata(swaps, obs, cell_ids, baseline=None):
     for role, column in [("source", "query"), ("removed", "removed"), ("added", "added")]:
         indices = swaps[column].to_numpy(dtype=int)
         if np.any(indices < 0) or np.any(indices >= len(obs)):
-            raise ValueError("Swap endpoint is outside the cached cohort")
+            raise ValueError("Swap endpoint is outside the cached analysis group")
         selected = obs.iloc[indices].reset_index(drop=True)
         endpoints[role] = selected
         blocks.append(pd.DataFrame({role + "_cell_id": obs.index.to_numpy()[indices]}))

@@ -37,7 +37,7 @@ from gamma_connectivity import (
     population_edge_table,
 )
 from gamma_metadata import (
-    load_cohort, load_pca_cache, preprocessing_signature, save_metadata,
+    load_analysis_group, load_pca_cache, preprocessing_signature, save_metadata,
 )
 
 
@@ -58,7 +58,7 @@ def prepare_pca(path, n_comps=50, seed=0, label_key="phenoid",
                 max_cells=None, return_metadata=False):
     if n_comps < 1:
         raise ValueError("n_comps must be positive")
-    counts, metadata, labels = load_cohort(
+    counts, metadata, labels = load_analysis_group(
         path, label_key, counts_layer, filters, drop_unlabeled, max_cells, seed
     )
     obs_names = metadata.obs_names.to_numpy(dtype=str)
@@ -239,11 +239,11 @@ def run_dataset(
     drop_unlabeled=False,
     max_cells=None,
     seed=0,
-    cohort_name=None,
+    analysis_group_name=None,
 ):
-    name = cohort_name or dataset_name(path)
+    name = analysis_group_name or dataset_name(path)
     if name in (".", "..") or not re.fullmatch(r"[A-Za-z0-9_.-]+", name):
-        raise ValueError("Cohort name must be a filename-safe name")
+        raise ValueError("Analysis group name must be a filename-safe name")
     if k < 1 or scale_rank < 1 or pool_size < k:
         raise ValueError("Require k >= 1, scale_rank >= 1, and pool_size >= k")
     if not seeds or not gammas or not np.isfinite(gammas).all() or any(g < 0 or g > 1 for g in gammas):
@@ -288,7 +288,7 @@ def run_dataset(
         ) + "\n")
         del cell_metadata
     if max(k, scale_rank) >= len(X_pca):
-        raise ValueError("Selected cohort must contain more cells than k and scale_rank")
+        raise ValueError("Selected analysis group must contain more cells than k and scale_rank")
     print("{}: {} cells, {} PCs".format(name, *X_pca.shape), flush=True)
 
     candidates, distances, scales = build_candidate_pool(
@@ -431,7 +431,7 @@ def main():
     parser.add_argument("--drop-unlabeled", action="store_true")
     parser.add_argument("--max-cells", type=int, help="Optional reproducible subsample (e.g. smoke tests)")
     parser.add_argument("--seed", type=int, default=0, help="PCA and subsampling seed")
-    parser.add_argument("--cohort-name", help="Output folder name; requires one input file")
+    parser.add_argument("--analysis-group-name", help="Output folder name; requires one input file")
     args = parser.parse_args()
 
     files = sorted(args.input or args.data_dir.glob("*.h5ad"))
@@ -441,8 +441,8 @@ def main():
         files = [path for path in files if dataset_name(path) in requested]
     if not files:
         raise FileNotFoundError("no matching H5AD datasets found")
-    if args.cohort_name and len(files) != 1:
-        parser.error("--cohort-name requires exactly one selected input")
+    if args.analysis_group_name and len(files) != 1:
+        parser.error("--analysis-group-name requires exactly one selected input")
     if len({dataset_name(path) for path in files}) != len(files):
         parser.error("Input dataset names must be unique")
     args.out_dir.mkdir(parents=True, exist_ok=True)
@@ -459,7 +459,7 @@ def main():
             overwrite=args.overwrite,
             label_key=args.label_key, counts_layer=args.counts_layer,
             filters=tuple(args.obs_filter), drop_unlabeled=args.drop_unlabeled,
-            max_cells=args.max_cells, seed=args.seed, cohort_name=args.cohort_name,
+            max_cells=args.max_cells, seed=args.seed, analysis_group_name=args.analysis_group_name,
         )
     aggregate_results(args.out_dir)
 

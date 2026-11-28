@@ -23,6 +23,7 @@ python run_gamma_next_steps.py <experiment_root> <out_root> [--jobs 6]
 """
 
 import argparse
+import hashlib
 import json
 import sys
 from multiprocessing import Pool
@@ -38,7 +39,6 @@ from gamma_connectivity import (  # noqa: E402
     graph_summary,
     neighbors_at_gamma,
 )
-from gamma_leiden import _partition, leiden_fixed_k, union_graph  # noqa: E402
 from gamma_swaps import (  # noqa: E402
     edge_flow_table,
     fragility_table,
@@ -46,9 +46,8 @@ from gamma_swaps import (  # noqa: E402
     purity_trajectory,
     swap_table,
 )
-from run_h5ad_gamma_experiment import leiden_scores  # noqa: E402
 from gamma_metadata import (  # noqa: E402
-    annotate_swap_metadata, load_pca_cache, population_baseline,
+    annotate_swap_metadata, dataset_settings, load_pca_cache, population_baseline,
 )
 
 K = 15
@@ -72,6 +71,7 @@ def population_split(neighbours, labels, scales, gamma, seeds=SEEDS, min_share=0
     >= ``min_share`` of it. For split populations, compares the local-scale
     percentile of the two largest parts (Mann-Whitney U).
     """
+    from gamma_leiden import _partition, union_graph
     graph = union_graph(neighbours)
     pct = (pd.Series(scales).rank().to_numpy() - 0.5) / len(scales)
     rows = []
@@ -104,6 +104,8 @@ def population_split(neighbours, labels, scales, gamma, seeds=SEEDS, min_share=0
 
 def pool_sensitivity(X, labels, pool_cands, pool_dists, pool_scales,
                      k=K, scale_rank=10, seeds=SEEDS, grid=GRID):
+    from gamma_leiden import leiden_fixed_k
+    from run_h5ad_gamma_experiment import leiden_scores
     full = build_candidate_pool(X, candidate_pool_size=None, local_scale_rank=scale_rank)
     rows = []
     for gamma in grid:
@@ -133,16 +135,50 @@ def pool_sensitivity(X, labels, pool_cands, pool_dists, pool_scales,
     return rows
 
 
+def write_population_baseline(directory, out, X, labels, cell_ids, obs, k, options):
+    """Compute baseline evidence once, before reading or interpreting gamma events."""
+    configuration = options.get("population_config", {})
+    settings = dataset_settings(configuration, directory.name, obs)
+    baseline = population_baseline(
+        X, labels, k, repeats=options.get("baseline_repeats", 100),
+        sample_size=options.get("baseline_sample_size", 100), seed=options.get("seed", 0),
+    )
+    output = baseline.copy()
+    output.insert(0, "dataset", directory.name)
+    output.to_csv(out / "population_baseline.csv", index=False)
+    configuration_text = json.dumps(configuration, sort_keys=True)
+    report = dict(
+        schema_version=1, settings=settings,
+        population_config_sha256=hashlib.sha256(configuration_text.encode()).hexdigest(),
+        cell_ids_sha256=hashlib.sha256(json.dumps(list(map(str, cell_ids))).encode()).hexdigest(),
+        seed=options.get("seed", 0), repeats=options.get("baseline_repeats", 100),
+        sample_size=options.get("baseline_sample_size", 100), k=k,
+        interval="2.5–97.5 percentiles of balanced subsamples; not a confidence interval",
+    )
+    preprocessing = directory / "preprocessing.json"
+    if preprocessing.exists():
+        report["preprocessing"] = json.loads(preprocessing.read_text())
+    (out / "baseline_configuration.json").write_text(json.dumps(report, indent=2) + "\n")
+    return baseline, obs
+
+
 def analyse(args):
-    directory, out_root, exhaustive_max = args
+    directory, out_root, exhaustive_max = args[:3]
+    options = args[3] if len(args) > 3 else {}
     name = directory.name
     out = Path(out_root) / name
     out.mkdir(parents=True, exist_ok=True)
-    config = json.loads((directory / "complete.json").read_text())
+    completion = directory / "complete.json"
+    config = json.loads(completion.read_text()) if completion.exists() else {}
     k = int(config.get("k", K))
     scale_rank = int(config.get("local_scale_rank", 10))
     seeds = tuple(config.get("leiden_seeds", SEEDS))
     X, labels, cell_ids, obs = load_pca_cache(directory)
+    baseline, obs = write_population_baseline(directory, out, X, labels, cell_ids, obs, k, options)
+    if options.get("baseline_only"):
+        print(name, "baseline done", flush=True)
+        return name
+    from gamma_leiden import leiden_fixed_k
     pool = np.load(directory / "candidate_pool.npz")
     cands, dists, scales = (
         pool["candidate_indices"],
@@ -152,7 +188,6 @@ def analyse(args):
     events = pd.read_csv(directory / "edge_events.csv")
     nbrs0 = neighbors_at_gamma(cands, dists, scales, k, 0.0)
 
-    baseline = population_baseline(X, labels, k)
     swaps = swap_table(events, cands, dists, scales, nbrs0, labels, k)
     swaps = annotate_swap_metadata(swaps, obs, cell_ids, baseline=baseline)
     swaps.insert(0, "dataset", name)
@@ -269,21 +304,40 @@ def main():
     parser.add_argument("--jobs", type=int, default=6)
     parser.add_argument("--exhaustive-max", type=int, default=600)
     parser.add_argument("--datasets", nargs="*")
+    parser.add_argument("--population-config", "--config", type=Path,
+                        help="Dataset selections and shared analysis configuration")
+    parser.add_argument("--baseline-repeats", type=int, default=100)
+    parser.add_argument("--baseline-sample-size", type=int, default=100)
+    parser.add_argument("--seed", type=int, default=0)
+    parser.add_argument("--baseline-only", action="store_true",
+                        help="Write baseline scores without reading graphs or running Leiden")
     args = parser.parse_args()
+    if args.baseline_repeats < 0 or args.baseline_sample_size < 2 or args.jobs < 1:
+        parser.error("Require repeats >= 0, sample size >= 2, and jobs >= 1")
+    configuration = (json.loads(args.population_config.read_text())
+                     if args.population_config is not None else {})
+    if args.population_config is not None and (configuration.get("schema_version") != 1
+                                               or not isinstance(configuration.get("datasets"), dict)):
+        parser.error("Configuration requires schema_version=1 and a datasets mapping")
+    options = dict(population_config=configuration, baseline_repeats=args.baseline_repeats,
+                   baseline_sample_size=args.baseline_sample_size, seed=args.seed,
+                   baseline_only=args.baseline_only)
     dirs = sorted(
-        p.parent for p in args.experiment_root.glob("*/complete.json")
+        p.parent for p in args.experiment_root.glob(
+            "*/pca_input.npz" if args.baseline_only else "*/complete.json")
     )
     if args.datasets:
         dirs = [d for d in dirs if d.name in args.datasets]
     # Largest first so the long jobs start early.
-    dirs.sort(key=lambda d: -(d / "edge_events.csv").stat().st_size)
+    filename = "pca_input.npz" if args.baseline_only else "edge_events.csv"
+    dirs.sort(key=lambda d: -(d / filename).stat().st_size)
     with Pool(args.jobs) as pool:
         pool.map(
             analyse,
-            [(d, args.out_root, args.exhaustive_max) for d in dirs],
+            [(d, args.out_root, args.exhaustive_max, options) for d in dirs],
             chunksize=1,
         )
-    for name in (
+    names = ("population_baseline",) if args.baseline_only else (
         "fragility",
         "purity_trajectory",
         "population_profile",
@@ -295,15 +349,18 @@ def main():
         "balanced_purity",
         "pool_sensitivity",
         "swap_correlations",
-    ):
-        tables = [pd.read_csv(p) for p in sorted(args.out_root.glob("*/" + name + ".csv"))]
+    )
+    for name in names:
+        tables = [pd.read_csv(args.out_root / d.name / (name + ".csv"))
+                  for d in dirs if (args.out_root / d.name / (name + ".csv")).exists()]
         if tables:
             pd.concat(tables, ignore_index=True).to_csv(
                 args.out_root / ("all_" + name + ".csv"), index=False
             )
-    dataset_summary(args.experiment_root, args.out_root).to_csv(
-        args.out_root / "dataset_summary.csv", index=False
-    )
+    if not args.baseline_only:
+        dataset_summary(args.experiment_root, args.out_root).to_csv(
+            args.out_root / "dataset_summary.csv", index=False
+        )
 
 
 if __name__ == "__main__":
