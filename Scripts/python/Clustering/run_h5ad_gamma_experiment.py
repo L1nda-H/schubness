@@ -8,6 +8,7 @@ population edge flows, conductance, and a sampled candidate-pool validation.
 
 import argparse
 import gc
+import hashlib
 import json
 import os
 import re
@@ -38,6 +39,7 @@ from gamma_connectivity import (
 )
 from gamma_metadata import (
     load_analysis_group, load_pca_cache, preprocessing_signature, save_metadata,
+    read_cell_metadata, select_cells,
 )
 
 
@@ -55,11 +57,12 @@ def dataset_name(path):
 
 def prepare_pca(path, n_comps=50, seed=0, label_key="phenoid",
                 counts_layer="counts", filters=(), drop_unlabeled=False,
-                max_cells=None, return_metadata=False):
+                max_cells=None, return_metadata=False, exclude_labels=()):
     if n_comps < 1:
         raise ValueError("n_comps must be positive")
     counts, metadata, labels = load_analysis_group(
-        path, label_key, counts_layer, filters, drop_unlabeled, max_cells, seed
+        path, label_key, counts_layer, filters, drop_unlabeled, max_cells, seed,
+        exclude_labels,
     )
     obs_names = metadata.obs_names.to_numpy(dtype=str)
     adata = anndata.AnnData(X=counts, obs=metadata.obs.copy())
@@ -240,6 +243,7 @@ def run_dataset(
     max_cells=None,
     seed=0,
     analysis_group_name=None,
+    exclude_labels=(),
 ):
     name = analysis_group_name or dataset_name(path)
     if name in (".", "..") or not re.fullmatch(r"[A-Za-z0-9_.-]+", name):
@@ -248,10 +252,12 @@ def run_dataset(
         raise ValueError("Require k >= 1, scale_rank >= 1, and pool_size >= k")
     if not seeds or not gammas or not np.isfinite(gammas).all() or any(g < 0 or g > 1 for g in gammas):
         raise ValueError("Supply seeds and gamma checkpoints in [0, 1]")
+    selection = {"exclude_labels": list(exclude_labels)} if exclude_labels else {}
     signature, preprocessing = preprocessing_signature(
         path, n_comps=n_comps, seed=seed, label_key=label_key,
         counts_layer=counts_layer, filters=list(filters),
         drop_unlabeled=drop_unlabeled, max_cells=max_cells,
+        **selection,
     )
     configuration = dict(schema_version=1, preprocessing_signature=signature,
                          k=int(k), local_scale_rank=int(scale_rank),
@@ -278,6 +284,7 @@ def run_dataset(
             path, n_comps=n_comps, seed=seed, label_key=label_key,
             counts_layer=counts_layer, filters=filters,
             drop_unlabeled=drop_unlabeled, max_cells=max_cells, return_metadata=True,
+            exclude_labels=exclude_labels,
         )
         save_metadata(cell_metadata, output / "cell_metadata.h5ad", path, preprocessing)
         temporary = pca_path.with_suffix(".writing.npz")
@@ -409,30 +416,110 @@ def aggregate_results(out_root):
             )
 
 
+RUN_DEFAULTS = dict(gammas=DEFAULT_GAMMAS, n_comps=50, k=15, scale_rank=10,
+                    pool_size=100, seeds=[0, 1, 2, 3, 4], label_key="phenoid",
+                    counts_layer="counts", drop_unlabeled=False, max_cells=None, seed=0)
+
+
+def configured_runs(config_path, datasets=None, overrides=None, obs_filters=()):
+    """Expand manifest datasets into fixed, independently preprocessed groups.
+
+    Input paths are repository-relative, as in config/biological_gamma.json.
+    Read only obs while planning; expression data are read once per run.
+    """
+    config = json.loads(Path(config_path).read_text())
+    if config.get("schema_version") != 1:
+        raise ValueError("Expected biological gamma config schema_version 1")
+    entries = config["datasets"]
+    requested = list(entries) if datasets is None else datasets
+    unknown = set(requested) - set(entries)
+    if unknown:
+        raise ValueError("Unknown configured datasets: {}".format(sorted(unknown)))
+    if not requested:
+        raise ValueError("Select at least one configured dataset")
+    root = Path(__file__).resolve().parents[3]
+    runs = []
+    for name in requested:
+        if not re.fullmatch(r"[A-Za-z0-9_.-]+", name) or name in (".", ".."):
+            raise ValueError("Configured dataset names must be filename-safe")
+        settings = dict(config.get("defaults", {}), **entries[name])
+        if "label" in settings:
+            settings["label_key"] = settings["label"]
+        options = dict(RUN_DEFAULTS)
+        options.update({key: settings[key] for key in options if key in settings})
+        options.update(overrides or {})
+        filters = ["{}={}".format(key, value)
+                   for key, values in settings.get("filters", {}).items()
+                   for value in values]
+        filters.extend(obs_filters)
+        options.update(filters=tuple(filters),
+                       exclude_labels=tuple(settings.get("exclude_labels", [])))
+        path = root / settings["input"]
+        columns = settings.get("analyze_separately_by", [])
+        if not columns:
+            runs.append((path, dict(options, analysis_group_name=name)))
+            continue
+        obs = read_cell_metadata(path)
+        rows = select_cells(obs, options["label_key"], filters,
+                            options["drop_unlabeled"], exclude_labels=options["exclude_labels"])
+        selected = obs.iloc[rows]
+        for column in columns:
+            if column not in selected:
+                raise ValueError("Unknown grouping column {!r} in {}".format(column, name))
+            if selected[column].isna().any():
+                raise ValueError("Missing grouping values for {!r} in {}".format(column, name))
+        groups = selected[columns].astype(str).drop_duplicates()
+        groups = groups.sort_values(columns)
+        for values in groups.itertuples(index=False, name=None):
+            identity = json.dumps(list(zip(columns, values)), ensure_ascii=True)
+            digest = hashlib.sha256(identity.encode()).hexdigest()[:12]
+            slug = re.sub(r"[^A-Za-z0-9_.-]+", "_", "_".join(values))[:80]
+            group_filters = [item for item in filters if item.split("=", 1)[0] not in columns]
+            group_filters.extend("{}={}".format(key, value) for key, value in zip(columns, values))
+            runs.append((path, dict(options, filters=tuple(group_filters),
+                                   analysis_group_name="{}__{}_{}".format(name, slug, digest))))
+    names = [options["analysis_group_name"] for _, options in runs]
+    if len(names) != len(set(names)):
+        raise ValueError("Configured analysis group names must be unique")
+    return runs
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=Path("data"))
     parser.add_argument("--input", type=Path, nargs="+", help="Explicit H5AD file(s)")
+    parser.add_argument("--config", type=Path, help="Biological gamma JSON; --datasets selects config keys")
     parser.add_argument(
         "--out-dir", type=Path, default=Path("results/gamma_connectivity")
     )
     parser.add_argument("--datasets", nargs="*", default=None)
-    parser.add_argument("--gammas", type=float, nargs="+", default=DEFAULT_GAMMAS)
-    parser.add_argument("--n-comps", type=int, default=50)
-    parser.add_argument("--k", type=int, default=15)
-    parser.add_argument("--scale-rank", type=int, default=10)
-    parser.add_argument("--pool-size", type=int, default=100)
-    parser.add_argument("--seeds", type=int, nargs="+", default=[0, 1, 2, 3, 4])
+    parser.add_argument("--gammas", type=float, nargs="+", default=argparse.SUPPRESS)
+    parser.add_argument("--n-comps", type=int, default=argparse.SUPPRESS)
+    parser.add_argument("--k", type=int, default=argparse.SUPPRESS)
+    parser.add_argument("--scale-rank", type=int, default=argparse.SUPPRESS)
+    parser.add_argument("--pool-size", type=int, default=argparse.SUPPRESS)
+    parser.add_argument("--seeds", type=int, nargs="+", default=argparse.SUPPRESS)
     parser.add_argument("--overwrite", action="store_true")
-    parser.add_argument("--label-key", default="phenoid")
-    parser.add_argument("--counts-layer", default="counts", help="Layer name, or X")
+    parser.add_argument("--label-key", default=argparse.SUPPRESS)
+    parser.add_argument("--counts-layer", default=argparse.SUPPRESS, help="Layer name, or X")
     parser.add_argument("--obs-filter", action="append", default=[], metavar="COLUMN=VALUE",
                         help="Repeat values of one column for OR; different columns use AND")
-    parser.add_argument("--drop-unlabeled", action="store_true")
-    parser.add_argument("--max-cells", type=int, help="Optional reproducible subsample (e.g. smoke tests)")
-    parser.add_argument("--seed", type=int, default=0, help="PCA and subsampling seed")
+    parser.add_argument("--drop-unlabeled", action="store_true", default=argparse.SUPPRESS)
+    parser.add_argument("--max-cells", type=int, default=argparse.SUPPRESS, help="Optional reproducible subsample (e.g. smoke tests)")
+    parser.add_argument("--seed", type=int, default=argparse.SUPPRESS, help="PCA and subsampling seed")
     parser.add_argument("--analysis-group-name", help="Output folder name; requires one input file")
     args = parser.parse_args()
+    overrides = {key: getattr(args, key) for key in RUN_DEFAULTS if hasattr(args, key)}
+    if args.config:
+        if args.input or args.analysis_group_name:
+            parser.error("--config cannot be combined with --input or --analysis-group-name")
+        runs = configured_runs(args.config, args.datasets, overrides, args.obs_filter)
+        for path, options in runs:
+            run_dataset(path, args.out_dir, overwrite=args.overwrite, **options)
+        aggregate_results(args.out_dir)
+        return
+    for key, value in dict(RUN_DEFAULTS, **overrides).items():
+        setattr(args, key, value)
 
     files = sorted(args.input or args.data_dir.glob("*.h5ad"))
     files = [path for path in files if ".writing." not in path.name]

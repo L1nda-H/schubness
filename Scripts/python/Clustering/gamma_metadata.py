@@ -100,7 +100,7 @@ def align_metadata(obs, cell_ids):
 
 
 def select_cells(obs, label_key, filters=(), drop_unlabeled=False,
-                 max_cells=None, seed=0):
+                 max_cells=None, seed=0, exclude_labels=()):
     if label_key not in obs:
         raise ValueError("Unknown label column {!r}".format(label_key))
     mask = np.ones(len(obs), dtype=bool)
@@ -114,6 +114,7 @@ def select_cells(obs, label_key, filters=(), drop_unlabeled=False,
         grouped.setdefault(key, []).append(value)
     for key, values in grouped.items():
         mask &= obs[key].notna().to_numpy() & obs[key].astype(str).isin(values).to_numpy()
+    mask &= ~obs[label_key].astype(str).isin(list(map(str, exclude_labels))).to_numpy()
     missing = obs[label_key].isna() | obs[label_key].astype(str).str.strip().eq("")
     if np.any(mask & missing.to_numpy()) and not drop_unlabeled:
         raise ValueError("Selected cells have missing labels; choose another --label-key "
@@ -140,10 +141,11 @@ def _read_rows(node, rows):
 
 
 def load_analysis_group(path, label_key="phenoid", counts_layer="counts", filters=(),
-                drop_unlabeled=False, max_cells=None, seed=0):
+                drop_unlabeled=False, max_cells=None, seed=0, exclude_labels=()):
     """Read selected RNA rows and annotations, without loading imputed layers."""
     obs = read_cell_metadata(path)
-    rows = select_cells(obs, label_key, filters, drop_unlabeled, max_cells, seed)
+    rows = select_cells(obs, label_key, filters, drop_unlabeled, max_cells, seed,
+                        exclude_labels)
     with h5py.File(path, "r") as handle:
         key = "X" if counts_layer == "X" else "layers/" + counts_layer
         if key not in handle:
