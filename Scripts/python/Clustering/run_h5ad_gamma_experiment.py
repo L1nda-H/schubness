@@ -128,8 +128,13 @@ def validate_candidate_pool(
     sample_size=200,
     exhaustive_threshold=600,
     seed=0,
+    labels=None,
 ):
     rng = np.random.RandomState(seed)
+    if labels is not None:
+        labels = np.asarray(labels, dtype=str)
+        if labels.shape != (len(X),):
+            raise ValueError("Require one population label per PCA row")
     if X.shape[0] <= exhaustive_threshold:
         sample = np.arange(X.shape[0])
         query_scope = "all"
@@ -138,8 +143,16 @@ def validate_candidate_pool(
             rng.choice(X.shape[0], size=min(sample_size, X.shape[0]), replace=False)
         )
         query_scope = "sample"
+        uniform_sample = sample.copy()
+        if labels is not None:
+            missing = set(np.unique(labels)) - set(labels[sample])
+            sample = np.sort(np.concatenate([sample, np.array([
+                rng.choice(np.flatnonzero(labels == label)) for label in sorted(missing)
+            ], dtype=int)]))
     full_distances = pairwise_distances(X[sample], X, metric="euclidean")
+    overall_mask = np.ones(len(sample), dtype=bool) if query_scope == "all" else np.isin(sample, uniform_sample)
     rows = []
+    population_rows = []
     safe_scales = np.maximum(local_scales, 1e-12)
     for gamma in gammas:
         pooled = neighbors_at_gamma(
@@ -165,13 +178,25 @@ def validate_candidate_pool(
             {
                 "gamma": float(gamma),
                 "query_scope": query_scope,
-                "sampled_queries": len(sample),
-                "mean_neighbor_recall": float(np.mean(recalls)),
-                "exact_set_fraction": float(np.mean(exact)),
-                "minimum_neighbor_recall": float(np.min(recalls)),
+                "sampled_queries": int(overall_mask.sum()),
+                "mean_neighbor_recall": float(np.mean(np.asarray(recalls)[overall_mask])),
+                "exact_set_fraction": float(np.mean(np.asarray(exact)[overall_mask])),
+                "minimum_neighbor_recall": float(np.min(np.asarray(recalls)[overall_mask])),
             }
         )
-    return pd.DataFrame(rows)
+        if labels is not None:
+            for label in np.unique(labels):
+                mask = labels[sample] == label
+                population_rows.append(dict(
+                    gamma=float(gamma), label=label, query_scope=query_scope,
+                    population_size=int(np.sum(labels == label)),
+                    sampled_queries=int(mask.sum()),
+                    mean_neighbor_recall=float(np.mean(np.asarray(recalls)[mask])),
+                    exact_set_fraction=float(np.mean(np.asarray(exact)[mask])),
+                    minimum_neighbor_recall=float(np.min(np.asarray(recalls)[mask])),
+                ))
+    result = pd.DataFrame(rows)
+    return result if labels is None else (result, pd.DataFrame(population_rows))
 
 
 def _event_summary_row(table):
@@ -358,16 +383,19 @@ def run_dataset(
     pd.concat(conductance, ignore_index=True).to_csv(
         output / "population_conductance.csv", index=False
     )
-    validation = validate_candidate_pool(
+    validation, population_validation = validate_candidate_pool(
         X_pca,
         candidates,
         distances,
         scales,
         k=k,
         gammas=gammas,
+        labels=labels,
     )
     validation.insert(0, "dataset", name)
     validation.to_csv(output / "candidate_pool_validation.csv", index=False)
+    population_validation.insert(0, "dataset", name)
+    population_validation.to_csv(output / "candidate_pool_validation_by_population.csv", index=False)
 
     metadata = {
         "dataset": name,
@@ -400,6 +428,7 @@ def aggregate_results(out_root):
         if not (output / "event_summary.csv").exists():
             write_event_summaries(pd.read_csv(event_path), output)
     mappings = {
+        "all_candidate_pool_validations_by_population.csv": "candidate_pool_validation_by_population.csv",
         "all_gamma_summaries.csv": "gamma_summary.csv",
         "all_leiden_scores.csv": "leiden_scores.csv",
         "all_candidate_pool_validations.csv": "candidate_pool_validation.csv",

@@ -48,6 +48,7 @@ from gamma_swaps import (  # noqa: E402
 )
 from gamma_metadata import (  # noqa: E402
     annotate_swap_metadata, dataset_settings, load_pca_cache, population_baseline,
+    biological_compatibility_summary,
 )
 
 K = 15
@@ -189,11 +190,13 @@ def analyse(args):
     nbrs0 = neighbors_at_gamma(cands, dists, scales, k, 0.0)
 
     swaps = swap_table(events, cands, dists, scales, nbrs0, labels, k)
-    swaps = annotate_swap_metadata(swaps, obs, cell_ids, baseline=baseline)
+    settings = dataset_settings(options.get("population_config", {}), name, obs)
+    swaps = annotate_swap_metadata(swaps, obs, cell_ids, baseline=baseline, settings=settings)
     swaps.insert(0, "dataset", name)
     swaps.to_csv(out / "swaps.csv.gz", index=False)
 
     tables = {
+        "biological_compatibility": biological_compatibility_summary(swaps),
         "fragility": fragility_table(swaps),
         "purity_trajectory": purity_trajectory(swaps, labels, gamma_grid=FINE_GRID),
         "population_profile": population_profile(swaps, labels, scales, nbrs0),
@@ -338,6 +341,7 @@ def main():
             chunksize=1,
         )
     names = ("population_baseline",) if args.baseline_only else (
+        "biological_compatibility",
         "fragility",
         "purity_trajectory",
         "population_profile",

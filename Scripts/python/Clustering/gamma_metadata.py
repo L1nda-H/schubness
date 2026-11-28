@@ -300,9 +300,24 @@ def dataset_settings(configuration, analysis_group, obs):
     return {}
 
 
-def annotate_swap_metadata(swaps, obs, cell_ids, baseline=None):
+def annotate_swap_metadata(swaps, obs, cell_ids, baseline=None, settings=None):
     """Endpoint metadata use *_meta_*; population scores use *_baseline_*."""
     obs = align_metadata(obs, cell_ids)
+    settings = settings or {}
+    stage_order = settings.get("stage_order", [])
+    if len(stage_order) != len(set(stage_order)):
+        raise ValueError("stage_order must contain unique stage labels")
+    stage_rank = {str(stage): i for i, stage in enumerate(stage_order)}
+    stage_column = settings.get("stage_column", "timepoint")
+    rules = settings.get("biological_compatibility", {})
+    compatibility_column = rules.get("column", "lineage")
+    compatible = {tuple(sorted(map(str, pair))) for pair in rules.get("compatible_pairs", [])}
+    incompatible = {tuple(sorted(map(str, pair))) for pair in rules.get("incompatible_pairs", [])}
+    if any(len(pair) != 2 for pair in compatible | incompatible) or compatible & incompatible:
+        raise ValueError("Compatibility pairs must have two labels and cannot conflict")
+    max_gap = rules.get("max_stage_gap")
+    if max_gap is not None and (not stage_order or max_gap < 0):
+        raise ValueError("max_stage_gap requires stage_order and a nonnegative limit")
     blocks = [swaps.reset_index(drop=True)]
     endpoints = {}
     for role, column in [("source", "query"), ("removed", "removed"), ("added", "added")]:
@@ -320,6 +335,7 @@ def annotate_swap_metadata(swaps, obs, cell_ids, baseline=None):
     if not result.columns.is_unique:
         raise ValueError("Metadata annotation would overwrite existing swap columns")
     for role in ["removed", "added"]:
+        criteria = []
         for key in ["cell_type", "subtype", "lineage"]:
             if key in obs:
                 left, right = endpoints["source"][key], endpoints[role][key]
@@ -328,4 +344,44 @@ def annotate_swap_metadata(swaps, obs, cell_ids, baseline=None):
             left = pd.to_numeric(endpoints["source"]["pseudotime"], errors="coerce")
             right = pd.to_numeric(endpoints[role]["pseudotime"], errors="coerce")
             result[role + "_pseudotime_gap"] = (left - right).abs()
+        if stage_order:
+            if stage_column not in obs:
+                raise ValueError("Unknown stage column {!r}".format(stage_column))
+            left = endpoints["source"][stage_column].map(stage_rank).astype(float)
+            right = endpoints[role][stage_column].map(stage_rank).astype(float)
+            # Rank steps express order, not elapsed developmental time.
+            result[role + "_stage_delta"] = right - left
+            result[role + "_stage_gap"] = (right - left).abs()
+            if max_gap is not None:
+                gap = result[role + "_stage_gap"]
+                criteria.append((gap <= max_gap).astype("boolean").where(gap.notna()))
+        if compatible or incompatible:
+            if compatibility_column not in obs:
+                raise ValueError("Unknown compatibility column {!r}".format(compatibility_column))
+            values = []
+            for left, right in zip(endpoints["source"][compatibility_column], endpoints[role][compatibility_column]):
+                pair = tuple(sorted((str(left), str(right))))
+                values.append(True if pd.notna(left) and pd.notna(right) and pair in compatible
+                              else False if pd.notna(left) and pd.notna(right) and pair in incompatible
+                              else pd.NA)
+            criteria.append(pd.Series(values, dtype="boolean"))
+        status = pd.Series("unknown", index=result.index)
+        if criteria:
+            checks = pd.DataFrame({i: value for i, value in enumerate(criteria)})
+            status.loc[checks.fillna(True).all(axis=1) & checks.notna().all(axis=1)] = "compatible"
+            status.loc[(checks == False).fillna(False).any(axis=1)] = "incompatible"
+        result[role + "_biological_compatibility"] = status
     return result
+
+
+def biological_compatibility_summary(swaps):
+    """Count directed changed edges, keeping cross-label status independent."""
+    tables = []
+    for role in ("removed", "added"):
+        table = swaps[["gamma_star", "source_label"]].copy()
+        table["role"] = role
+        table["cross_label"] = swaps["source_label"] != swaps[role + "_label"]
+        table["compatibility"] = swaps[role + "_biological_compatibility"]
+        tables.append(table)
+    keys = ["gamma_star", "source_label", "role", "cross_label", "compatibility"]
+    return pd.concat(tables, ignore_index=True).groupby(keys).size().reset_index(name="n_edges")
