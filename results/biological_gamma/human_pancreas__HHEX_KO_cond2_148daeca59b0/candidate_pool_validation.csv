@@ -1,0 +1,12 @@
+dataset,gamma,query_scope,sampled_queries,mean_neighbor_recall,exact_set_fraction,minimum_neighbor_recall
+human_pancreas__HHEX_KO_cond2_148daeca59b0,0.0,sample,200,1.0,1.0,1.0
+human_pancreas__HHEX_KO_cond2_148daeca59b0,0.1,sample,200,1.0,1.0,1.0
+human_pancreas__HHEX_KO_cond2_148daeca59b0,0.2,sample,200,1.0,1.0,1.0
+human_pancreas__HHEX_KO_cond2_148daeca59b0,0.3,sample,200,1.0,1.0,1.0
+human_pancreas__HHEX_KO_cond2_148daeca59b0,0.4,sample,200,0.9996666666666667,0.995,0.9333333333333333
+human_pancreas__HHEX_KO_cond2_148daeca59b0,0.5,sample,200,0.9993333333333334,0.995,0.8666666666666667
+human_pancreas__HHEX_KO_cond2_148daeca59b0,0.6,sample,200,0.9990000000000001,0.99,0.8666666666666667
+human_pancreas__HHEX_KO_cond2_148daeca59b0,0.7,sample,200,0.9976666666666667,0.98,0.8
+human_pancreas__HHEX_KO_cond2_148daeca59b0,0.8,sample,200,0.9969999999999999,0.97,0.8
+human_pancreas__HHEX_KO_cond2_148daeca59b0,0.9,sample,200,0.995,0.955,0.7333333333333333
+human_pancreas__HHEX_KO_cond2_148daeca59b0,1.0,sample,200,0.9903333333333333,0.905,0.6666666666666666

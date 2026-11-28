@@ -1,0 +1,22 @@
+{
+  "signature": "726e36c453b335582a7137ec978c1b781453ec436f694d0ca6dedfb8d33ac7ee",
+  "configuration": {
+    "bytes": 531926192,
+    "mtime_ns": 1795809984156078773,
+    "options": {
+      "counts_layer": "counts",
+      "drop_unlabeled": false,
+      "filters": [
+        "passed QC=True",
+        "HHEX status=WT",
+        "growing condition=cond2"
+      ],
+      "label_key": "cell_state",
+      "max_cells": null,
+      "n_comps": 50,
+      "seed": 0
+    },
+    "path": "/home/linda/CS6850/schubness-CS6850-finalproject/data/processed/human_pancreas.h5ad",
+    "schema_version": 1
+  }
+}

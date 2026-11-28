@@ -1,0 +1,12 @@
+dataset,gamma,query_scope,sampled_queries,mean_neighbor_recall,exact_set_fraction,minimum_neighbor_recall
+smartseq3_pbmc,0.0,sample,200,1.0,1.0,1.0
+smartseq3_pbmc,0.1,sample,200,1.0,1.0,1.0
+smartseq3_pbmc,0.2,sample,200,1.0,1.0,1.0
+smartseq3_pbmc,0.3,sample,200,1.0,1.0,1.0
+smartseq3_pbmc,0.4,sample,200,1.0,1.0,1.0
+smartseq3_pbmc,0.5,sample,200,0.9996666666666667,0.995,0.9333333333333333
+smartseq3_pbmc,0.6,sample,200,0.9996666666666667,0.995,0.9333333333333333
+smartseq3_pbmc,0.7,sample,200,0.9983333333333334,0.975,0.9333333333333333
+smartseq3_pbmc,0.8,sample,200,0.9963333333333333,0.945,0.9333333333333333
+smartseq3_pbmc,0.9,sample,200,0.9890000000000001,0.87,0.8
+smartseq3_pbmc,1.0,sample,200,0.9786666666666668,0.78,0.6666666666666666

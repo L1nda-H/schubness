@@ -1,0 +1,12 @@
+dataset,gamma,query_scope,sampled_queries,mean_neighbor_recall,exact_set_fraction,minimum_neighbor_recall
+mouse_pancreas,0.0,sample,200,1.0,1.0,1.0
+mouse_pancreas,0.1,sample,200,1.0,1.0,1.0
+mouse_pancreas,0.2,sample,200,1.0,1.0,1.0
+mouse_pancreas,0.3,sample,200,1.0,1.0,1.0
+mouse_pancreas,0.4,sample,200,1.0,1.0,1.0
+mouse_pancreas,0.5,sample,200,0.9996666666666667,0.995,0.9333333333333333
+mouse_pancreas,0.6,sample,200,0.9990000000000001,0.985,0.9333333333333333
+mouse_pancreas,0.7,sample,200,0.9986666666666667,0.98,0.9333333333333333
+mouse_pancreas,0.8,sample,200,0.9986666666666667,0.98,0.9333333333333333
+mouse_pancreas,0.9,sample,200,0.9983333333333334,0.98,0.8666666666666667
+mouse_pancreas,1.0,sample,200,0.9969999999999999,0.975,0.8

@@ -1,0 +1,265 @@
+dataset,gamma,label,query_scope,population_size,sampled_queries,mean_neighbor_recall,exact_set_fraction,minimum_neighbor_recall
+hao_pbmc_5p__P1_af92673b5f99,0.0,B intermediate,sample,16,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,B memory,sample,30,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,B naive,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,CD14 Mono,sample,713,67,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,CD16 Mono,sample,83,6,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,CD4 CTL,sample,73,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,CD4 Naive,sample,201,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,CD4 TCM,sample,379,35,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,CD4 TEM,sample,51,5,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,CD8 Naive,sample,121,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,CD8 TCM,sample,32,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,CD8 TEM,sample,239,21,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,Eryth,sample,1,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,HSPC,sample,15,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,MAIT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,NK,sample,170,19,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,Plasmablast,sample,5,2,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,Platelet,sample,8,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,Proliferating,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,Treg,sample,78,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,cDC2,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,dnT,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,gdT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.0,pDC,sample,9,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,B intermediate,sample,16,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,B memory,sample,30,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,B naive,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,CD14 Mono,sample,713,67,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,CD16 Mono,sample,83,6,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,CD4 CTL,sample,73,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,CD4 Naive,sample,201,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,CD4 TCM,sample,379,35,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,CD4 TEM,sample,51,5,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,CD8 Naive,sample,121,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,CD8 TCM,sample,32,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,CD8 TEM,sample,239,21,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,Eryth,sample,1,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,HSPC,sample,15,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,MAIT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,NK,sample,170,19,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,Plasmablast,sample,5,2,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,Platelet,sample,8,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,Proliferating,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,Treg,sample,78,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,cDC2,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,dnT,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,gdT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.1,pDC,sample,9,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,B intermediate,sample,16,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,B memory,sample,30,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,B naive,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,CD14 Mono,sample,713,67,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,CD16 Mono,sample,83,6,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,CD4 CTL,sample,73,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,CD4 Naive,sample,201,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,CD4 TCM,sample,379,35,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,CD4 TEM,sample,51,5,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,CD8 Naive,sample,121,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,CD8 TCM,sample,32,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,CD8 TEM,sample,239,21,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,Eryth,sample,1,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,HSPC,sample,15,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,MAIT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,NK,sample,170,19,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,Plasmablast,sample,5,2,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,Platelet,sample,8,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,Proliferating,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,Treg,sample,78,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,cDC2,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,dnT,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,gdT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.2,pDC,sample,9,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,B intermediate,sample,16,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,B memory,sample,30,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,B naive,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,CD14 Mono,sample,713,67,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,CD16 Mono,sample,83,6,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,CD4 CTL,sample,73,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,CD4 Naive,sample,201,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,CD4 TCM,sample,379,35,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,CD4 TEM,sample,51,5,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,CD8 Naive,sample,121,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,CD8 TCM,sample,32,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,CD8 TEM,sample,239,21,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,Eryth,sample,1,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,HSPC,sample,15,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,MAIT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,NK,sample,170,19,0.9894736842105264,0.8947368421052632,0.8666666666666667
+hao_pbmc_5p__P1_af92673b5f99,0.3,Plasmablast,sample,5,2,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,Platelet,sample,8,1,0.8666666666666667,0.0,0.8666666666666667
+hao_pbmc_5p__P1_af92673b5f99,0.3,Proliferating,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,Treg,sample,78,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,cDC2,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,dnT,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,gdT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.3,pDC,sample,9,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,B intermediate,sample,16,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,B memory,sample,30,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,B naive,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,CD14 Mono,sample,713,67,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,CD16 Mono,sample,83,6,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,CD4 CTL,sample,73,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,CD4 Naive,sample,201,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,CD4 TCM,sample,379,35,0.998095238095238,0.9714285714285714,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.4,CD4 TEM,sample,51,5,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,CD8 Naive,sample,121,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,CD8 TCM,sample,32,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,CD8 TEM,sample,239,21,0.9904761904761905,0.9523809523809523,0.8
+hao_pbmc_5p__P1_af92673b5f99,0.4,Eryth,sample,1,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,HSPC,sample,15,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,MAIT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,NK,sample,170,19,0.982456140350877,0.8947368421052632,0.8
+hao_pbmc_5p__P1_af92673b5f99,0.4,Plasmablast,sample,5,2,0.9666666666666667,0.5,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.4,Platelet,sample,8,1,0.8666666666666667,0.0,0.8666666666666667
+hao_pbmc_5p__P1_af92673b5f99,0.4,Proliferating,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,Treg,sample,78,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,cDC2,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,dnT,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,gdT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.4,pDC,sample,9,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,B intermediate,sample,16,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,B memory,sample,30,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,B naive,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,CD14 Mono,sample,713,67,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,CD16 Mono,sample,83,6,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,CD4 CTL,sample,73,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,CD4 Naive,sample,201,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,CD4 TCM,sample,379,35,0.9942857142857142,0.9428571428571428,0.8666666666666667
+hao_pbmc_5p__P1_af92673b5f99,0.5,CD4 TEM,sample,51,5,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,CD8 Naive,sample,121,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,CD8 TCM,sample,32,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,CD8 TEM,sample,239,21,0.984126984126984,0.9523809523809523,0.6666666666666666
+hao_pbmc_5p__P1_af92673b5f99,0.5,Eryth,sample,1,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,HSPC,sample,15,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,MAIT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,NK,sample,170,19,0.9789473684210527,0.8947368421052632,0.7333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.5,Plasmablast,sample,5,2,0.8666666666666667,0.0,0.8
+hao_pbmc_5p__P1_af92673b5f99,0.5,Platelet,sample,8,1,0.8,0.0,0.8
+hao_pbmc_5p__P1_af92673b5f99,0.5,Proliferating,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,Treg,sample,78,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,cDC2,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,dnT,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,gdT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.5,pDC,sample,9,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,B intermediate,sample,16,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,B memory,sample,30,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,B naive,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,CD14 Mono,sample,713,67,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,CD16 Mono,sample,83,6,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,CD4 CTL,sample,73,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,CD4 Naive,sample,201,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,CD4 TCM,sample,379,35,0.9885714285714287,0.9142857142857143,0.8
+hao_pbmc_5p__P1_af92673b5f99,0.6,CD4 TEM,sample,51,5,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,CD8 Naive,sample,121,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,CD8 TCM,sample,32,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,CD8 TEM,sample,239,21,0.9746031746031747,0.9523809523809523,0.4666666666666667
+hao_pbmc_5p__P1_af92673b5f99,0.6,Eryth,sample,1,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,HSPC,sample,15,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,MAIT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,NK,sample,170,19,0.9719298245614036,0.8947368421052632,0.6666666666666666
+hao_pbmc_5p__P1_af92673b5f99,0.6,Plasmablast,sample,5,2,0.8,0.0,0.6666666666666666
+hao_pbmc_5p__P1_af92673b5f99,0.6,Platelet,sample,8,1,0.6,0.0,0.6
+hao_pbmc_5p__P1_af92673b5f99,0.6,Proliferating,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,Treg,sample,78,4,0.9833333333333334,0.75,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.6,cDC2,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,dnT,sample,2,1,0.9333333333333333,0.0,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.6,gdT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.6,pDC,sample,9,1,0.9333333333333333,0.0,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.7,B intermediate,sample,16,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.7,B memory,sample,30,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.7,B naive,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.7,CD14 Mono,sample,713,67,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.7,CD16 Mono,sample,83,6,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.7,CD4 CTL,sample,73,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.7,CD4 Naive,sample,201,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.7,CD4 TCM,sample,379,35,0.979047619047619,0.8857142857142857,0.6666666666666666
+hao_pbmc_5p__P1_af92673b5f99,0.7,CD4 TEM,sample,51,5,0.9866666666666667,0.8,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.7,CD8 Naive,sample,121,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.7,CD8 TCM,sample,32,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.7,CD8 TEM,sample,239,21,0.965079365079365,0.9047619047619048,0.3333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.7,Eryth,sample,1,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.7,HSPC,sample,15,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.7,MAIT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.7,NK,sample,170,19,0.9649122807017543,0.8421052631578947,0.6666666666666666
+hao_pbmc_5p__P1_af92673b5f99,0.7,Plasmablast,sample,5,2,0.7,0.0,0.5333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.7,Platelet,sample,8,1,0.5333333333333333,0.0,0.5333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.7,Proliferating,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.7,Treg,sample,78,4,0.9666666666666667,0.75,0.8666666666666667
+hao_pbmc_5p__P1_af92673b5f99,0.7,cDC2,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.7,dnT,sample,2,1,0.8666666666666667,0.0,0.8666666666666667
+hao_pbmc_5p__P1_af92673b5f99,0.7,gdT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.7,pDC,sample,9,1,0.9333333333333333,0.0,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.8,B intermediate,sample,16,3,0.9777777777777779,0.6666666666666666,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.8,B memory,sample,30,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.8,B naive,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.8,CD14 Mono,sample,713,67,0.9990049751243781,0.9850746268656716,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.8,CD16 Mono,sample,83,6,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.8,CD4 CTL,sample,73,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.8,CD4 Naive,sample,201,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.8,CD4 TCM,sample,379,35,0.9657142857142859,0.8571428571428571,0.4666666666666667
+hao_pbmc_5p__P1_af92673b5f99,0.8,CD4 TEM,sample,51,5,0.9866666666666667,0.8,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.8,CD8 Naive,sample,121,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.8,CD8 TCM,sample,32,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.8,CD8 TEM,sample,239,21,0.946031746031746,0.7619047619047619,0.13333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.8,Eryth,sample,1,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.8,HSPC,sample,15,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.8,MAIT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.8,NK,sample,170,19,0.9614035087719298,0.8421052631578947,0.6666666666666666
+hao_pbmc_5p__P1_af92673b5f99,0.8,Plasmablast,sample,5,2,0.5666666666666667,0.0,0.4666666666666667
+hao_pbmc_5p__P1_af92673b5f99,0.8,Platelet,sample,8,1,0.5333333333333333,0.0,0.5333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.8,Proliferating,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.8,Treg,sample,78,4,0.9666666666666667,0.75,0.8666666666666667
+hao_pbmc_5p__P1_af92673b5f99,0.8,cDC2,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.8,dnT,sample,2,1,0.7333333333333333,0.0,0.7333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.8,gdT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.8,pDC,sample,9,1,0.9333333333333333,0.0,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.9,B intermediate,sample,16,3,0.9333333333333332,0.6666666666666666,0.8
+hao_pbmc_5p__P1_af92673b5f99,0.9,B memory,sample,30,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.9,B naive,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.9,CD14 Mono,sample,713,67,0.9980099502487564,0.9701492537313433,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.9,CD16 Mono,sample,83,6,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.9,CD4 CTL,sample,73,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.9,CD4 Naive,sample,201,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.9,CD4 TCM,sample,379,35,0.9542857142857144,0.8,0.3333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.9,CD4 TEM,sample,51,5,0.9733333333333334,0.6,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.9,CD8 Naive,sample,121,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.9,CD8 TCM,sample,32,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.9,CD8 TEM,sample,239,21,0.9396825396825397,0.7619047619047619,0.0
+hao_pbmc_5p__P1_af92673b5f99,0.9,Eryth,sample,1,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.9,HSPC,sample,15,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.9,MAIT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.9,NK,sample,170,19,0.9543859649122807,0.8421052631578947,0.6
+hao_pbmc_5p__P1_af92673b5f99,0.9,Plasmablast,sample,5,2,0.5333333333333333,0.0,0.4
+hao_pbmc_5p__P1_af92673b5f99,0.9,Platelet,sample,8,1,0.5333333333333333,0.0,0.5333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.9,Proliferating,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.9,Treg,sample,78,4,0.9333333333333333,0.75,0.7333333333333333
+hao_pbmc_5p__P1_af92673b5f99,0.9,cDC2,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.9,dnT,sample,2,1,0.6666666666666666,0.0,0.6666666666666666
+hao_pbmc_5p__P1_af92673b5f99,0.9,gdT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,0.9,pDC,sample,9,1,0.9333333333333333,0.0,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,1.0,B intermediate,sample,16,3,0.9333333333333332,0.6666666666666666,0.8
+hao_pbmc_5p__P1_af92673b5f99,1.0,B memory,sample,30,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,1.0,B naive,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,1.0,CD14 Mono,sample,713,67,0.9960199004975124,0.9402985074626866,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,1.0,CD16 Mono,sample,83,6,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,1.0,CD4 CTL,sample,73,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,1.0,CD4 Naive,sample,201,11,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,1.0,CD4 TCM,sample,379,35,0.9428571428571428,0.7714285714285715,0.26666666666666666
+hao_pbmc_5p__P1_af92673b5f99,1.0,CD4 TEM,sample,51,5,0.96,0.4,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,1.0,CD8 Naive,sample,121,11,0.993939393939394,0.9090909090909091,0.9333333333333333
+hao_pbmc_5p__P1_af92673b5f99,1.0,CD8 TCM,sample,32,3,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,1.0,CD8 TEM,sample,239,21,0.9333333333333333,0.6666666666666666,0.0
+hao_pbmc_5p__P1_af92673b5f99,1.0,Eryth,sample,1,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,1.0,HSPC,sample,15,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,1.0,MAIT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,1.0,NK,sample,170,19,0.9543859649122807,0.8421052631578947,0.6
+hao_pbmc_5p__P1_af92673b5f99,1.0,Plasmablast,sample,5,2,0.5,0.0,0.4
+hao_pbmc_5p__P1_af92673b5f99,1.0,Platelet,sample,8,1,0.5333333333333333,0.0,0.5333333333333333
+hao_pbmc_5p__P1_af92673b5f99,1.0,Proliferating,sample,2,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,1.0,Treg,sample,78,4,0.8833333333333333,0.5,0.6
+hao_pbmc_5p__P1_af92673b5f99,1.0,cDC2,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,1.0,dnT,sample,2,1,0.6666666666666666,0.0,0.6666666666666666
+hao_pbmc_5p__P1_af92673b5f99,1.0,gdT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P1_af92673b5f99,1.0,pDC,sample,9,1,0.8666666666666667,0.0,0.8666666666666667

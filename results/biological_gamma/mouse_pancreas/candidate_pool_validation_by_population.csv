@@ -1,0 +1,144 @@
+dataset,gamma,label,query_scope,population_size,sampled_queries,mean_neighbor_recall,exact_set_fraction,minimum_neighbor_recall
+mouse_pancreas,0.0,Ductal,sample,4268,25,1.0,1.0,1.0
+mouse_pancreas,0.0,Endocrine,sample,2999,19,1.0,1.0,1.0
+mouse_pancreas,0.0,Fev+,sample,2058,12,1.0,1.0,1.0
+mouse_pancreas,0.0,Mat. Acinar,sample,7067,29,1.0,1.0,1.0
+mouse_pancreas,0.0,Multipotent,sample,1225,2,1.0,1.0,1.0
+mouse_pancreas,0.0,Ngn3 high EP,sample,2503,19,1.0,1.0,1.0
+mouse_pancreas,0.0,Ngn3 low EP,sample,2616,16,1.0,1.0,1.0
+mouse_pancreas,0.0,Prlf. Acinar,sample,3365,19,1.0,1.0,1.0
+mouse_pancreas,0.0,Prlf. Ductal,sample,2307,9,1.0,1.0,1.0
+mouse_pancreas,0.0,Prlf. Tip,sample,2284,8,1.0,1.0,1.0
+mouse_pancreas,0.0,Prlf. Trunk,sample,1205,12,1.0,1.0,1.0
+mouse_pancreas,0.0,Tip,sample,3821,28,1.0,1.0,1.0
+mouse_pancreas,0.0,Trunk,sample,633,2,1.0,1.0,1.0
+mouse_pancreas,0.1,Ductal,sample,4268,25,1.0,1.0,1.0
+mouse_pancreas,0.1,Endocrine,sample,2999,19,1.0,1.0,1.0
+mouse_pancreas,0.1,Fev+,sample,2058,12,1.0,1.0,1.0
+mouse_pancreas,0.1,Mat. Acinar,sample,7067,29,1.0,1.0,1.0
+mouse_pancreas,0.1,Multipotent,sample,1225,2,1.0,1.0,1.0
+mouse_pancreas,0.1,Ngn3 high EP,sample,2503,19,1.0,1.0,1.0
+mouse_pancreas,0.1,Ngn3 low EP,sample,2616,16,1.0,1.0,1.0
+mouse_pancreas,0.1,Prlf. Acinar,sample,3365,19,1.0,1.0,1.0
+mouse_pancreas,0.1,Prlf. Ductal,sample,2307,9,1.0,1.0,1.0
+mouse_pancreas,0.1,Prlf. Tip,sample,2284,8,1.0,1.0,1.0
+mouse_pancreas,0.1,Prlf. Trunk,sample,1205,12,1.0,1.0,1.0
+mouse_pancreas,0.1,Tip,sample,3821,28,1.0,1.0,1.0
+mouse_pancreas,0.1,Trunk,sample,633,2,1.0,1.0,1.0
+mouse_pancreas,0.2,Ductal,sample,4268,25,1.0,1.0,1.0
+mouse_pancreas,0.2,Endocrine,sample,2999,19,1.0,1.0,1.0
+mouse_pancreas,0.2,Fev+,sample,2058,12,1.0,1.0,1.0
+mouse_pancreas,0.2,Mat. Acinar,sample,7067,29,1.0,1.0,1.0
+mouse_pancreas,0.2,Multipotent,sample,1225,2,1.0,1.0,1.0
+mouse_pancreas,0.2,Ngn3 high EP,sample,2503,19,1.0,1.0,1.0
+mouse_pancreas,0.2,Ngn3 low EP,sample,2616,16,1.0,1.0,1.0
+mouse_pancreas,0.2,Prlf. Acinar,sample,3365,19,1.0,1.0,1.0
+mouse_pancreas,0.2,Prlf. Ductal,sample,2307,9,1.0,1.0,1.0
+mouse_pancreas,0.2,Prlf. Tip,sample,2284,8,1.0,1.0,1.0
+mouse_pancreas,0.2,Prlf. Trunk,sample,1205,12,1.0,1.0,1.0
+mouse_pancreas,0.2,Tip,sample,3821,28,1.0,1.0,1.0
+mouse_pancreas,0.2,Trunk,sample,633,2,1.0,1.0,1.0
+mouse_pancreas,0.3,Ductal,sample,4268,25,1.0,1.0,1.0
+mouse_pancreas,0.3,Endocrine,sample,2999,19,1.0,1.0,1.0
+mouse_pancreas,0.3,Fev+,sample,2058,12,1.0,1.0,1.0
+mouse_pancreas,0.3,Mat. Acinar,sample,7067,29,1.0,1.0,1.0
+mouse_pancreas,0.3,Multipotent,sample,1225,2,1.0,1.0,1.0
+mouse_pancreas,0.3,Ngn3 high EP,sample,2503,19,1.0,1.0,1.0
+mouse_pancreas,0.3,Ngn3 low EP,sample,2616,16,1.0,1.0,1.0
+mouse_pancreas,0.3,Prlf. Acinar,sample,3365,19,1.0,1.0,1.0
+mouse_pancreas,0.3,Prlf. Ductal,sample,2307,9,1.0,1.0,1.0
+mouse_pancreas,0.3,Prlf. Tip,sample,2284,8,1.0,1.0,1.0
+mouse_pancreas,0.3,Prlf. Trunk,sample,1205,12,1.0,1.0,1.0
+mouse_pancreas,0.3,Tip,sample,3821,28,1.0,1.0,1.0
+mouse_pancreas,0.3,Trunk,sample,633,2,1.0,1.0,1.0
+mouse_pancreas,0.4,Ductal,sample,4268,25,1.0,1.0,1.0
+mouse_pancreas,0.4,Endocrine,sample,2999,19,1.0,1.0,1.0
+mouse_pancreas,0.4,Fev+,sample,2058,12,1.0,1.0,1.0
+mouse_pancreas,0.4,Mat. Acinar,sample,7067,29,1.0,1.0,1.0
+mouse_pancreas,0.4,Multipotent,sample,1225,2,1.0,1.0,1.0
+mouse_pancreas,0.4,Ngn3 high EP,sample,2503,19,1.0,1.0,1.0
+mouse_pancreas,0.4,Ngn3 low EP,sample,2616,16,1.0,1.0,1.0
+mouse_pancreas,0.4,Prlf. Acinar,sample,3365,19,1.0,1.0,1.0
+mouse_pancreas,0.4,Prlf. Ductal,sample,2307,9,1.0,1.0,1.0
+mouse_pancreas,0.4,Prlf. Tip,sample,2284,8,1.0,1.0,1.0
+mouse_pancreas,0.4,Prlf. Trunk,sample,1205,12,1.0,1.0,1.0
+mouse_pancreas,0.4,Tip,sample,3821,28,1.0,1.0,1.0
+mouse_pancreas,0.4,Trunk,sample,633,2,1.0,1.0,1.0
+mouse_pancreas,0.5,Ductal,sample,4268,25,1.0,1.0,1.0
+mouse_pancreas,0.5,Endocrine,sample,2999,19,1.0,1.0,1.0
+mouse_pancreas,0.5,Fev+,sample,2058,12,1.0,1.0,1.0
+mouse_pancreas,0.5,Mat. Acinar,sample,7067,29,0.9977011494252873,0.9655172413793104,0.9333333333333333
+mouse_pancreas,0.5,Multipotent,sample,1225,2,1.0,1.0,1.0
+mouse_pancreas,0.5,Ngn3 high EP,sample,2503,19,1.0,1.0,1.0
+mouse_pancreas,0.5,Ngn3 low EP,sample,2616,16,1.0,1.0,1.0
+mouse_pancreas,0.5,Prlf. Acinar,sample,3365,19,1.0,1.0,1.0
+mouse_pancreas,0.5,Prlf. Ductal,sample,2307,9,1.0,1.0,1.0
+mouse_pancreas,0.5,Prlf. Tip,sample,2284,8,1.0,1.0,1.0
+mouse_pancreas,0.5,Prlf. Trunk,sample,1205,12,1.0,1.0,1.0
+mouse_pancreas,0.5,Tip,sample,3821,28,1.0,1.0,1.0
+mouse_pancreas,0.5,Trunk,sample,633,2,1.0,1.0,1.0
+mouse_pancreas,0.6,Ductal,sample,4268,25,1.0,1.0,1.0
+mouse_pancreas,0.6,Endocrine,sample,2999,19,1.0,1.0,1.0
+mouse_pancreas,0.6,Fev+,sample,2058,12,1.0,1.0,1.0
+mouse_pancreas,0.6,Mat. Acinar,sample,7067,29,0.9977011494252873,0.9655172413793104,0.9333333333333333
+mouse_pancreas,0.6,Multipotent,sample,1225,2,1.0,1.0,1.0
+mouse_pancreas,0.6,Ngn3 high EP,sample,2503,19,1.0,1.0,1.0
+mouse_pancreas,0.6,Ngn3 low EP,sample,2616,16,1.0,1.0,1.0
+mouse_pancreas,0.6,Prlf. Acinar,sample,3365,19,1.0,1.0,1.0
+mouse_pancreas,0.6,Prlf. Ductal,sample,2307,9,1.0,1.0,1.0
+mouse_pancreas,0.6,Prlf. Tip,sample,2284,8,1.0,1.0,1.0
+mouse_pancreas,0.6,Prlf. Trunk,sample,1205,12,1.0,1.0,1.0
+mouse_pancreas,0.6,Tip,sample,3821,28,0.9952380952380953,0.9285714285714286,0.9333333333333333
+mouse_pancreas,0.6,Trunk,sample,633,2,1.0,1.0,1.0
+mouse_pancreas,0.7,Ductal,sample,4268,25,1.0,1.0,1.0
+mouse_pancreas,0.7,Endocrine,sample,2999,19,1.0,1.0,1.0
+mouse_pancreas,0.7,Fev+,sample,2058,12,1.0,1.0,1.0
+mouse_pancreas,0.7,Mat. Acinar,sample,7067,29,0.9977011494252873,0.9655172413793104,0.9333333333333333
+mouse_pancreas,0.7,Multipotent,sample,1225,2,1.0,1.0,1.0
+mouse_pancreas,0.7,Ngn3 high EP,sample,2503,19,0.9964912280701754,0.9473684210526315,0.9333333333333333
+mouse_pancreas,0.7,Ngn3 low EP,sample,2616,16,1.0,1.0,1.0
+mouse_pancreas,0.7,Prlf. Acinar,sample,3365,19,1.0,1.0,1.0
+mouse_pancreas,0.7,Prlf. Ductal,sample,2307,9,1.0,1.0,1.0
+mouse_pancreas,0.7,Prlf. Tip,sample,2284,8,1.0,1.0,1.0
+mouse_pancreas,0.7,Prlf. Trunk,sample,1205,12,1.0,1.0,1.0
+mouse_pancreas,0.7,Tip,sample,3821,28,0.9952380952380953,0.9285714285714286,0.9333333333333333
+mouse_pancreas,0.7,Trunk,sample,633,2,1.0,1.0,1.0
+mouse_pancreas,0.8,Ductal,sample,4268,25,1.0,1.0,1.0
+mouse_pancreas,0.8,Endocrine,sample,2999,19,1.0,1.0,1.0
+mouse_pancreas,0.8,Fev+,sample,2058,12,1.0,1.0,1.0
+mouse_pancreas,0.8,Mat. Acinar,sample,7067,29,0.9977011494252873,0.9655172413793104,0.9333333333333333
+mouse_pancreas,0.8,Multipotent,sample,1225,2,1.0,1.0,1.0
+mouse_pancreas,0.8,Ngn3 high EP,sample,2503,19,0.9964912280701754,0.9473684210526315,0.9333333333333333
+mouse_pancreas,0.8,Ngn3 low EP,sample,2616,16,1.0,1.0,1.0
+mouse_pancreas,0.8,Prlf. Acinar,sample,3365,19,1.0,1.0,1.0
+mouse_pancreas,0.8,Prlf. Ductal,sample,2307,9,1.0,1.0,1.0
+mouse_pancreas,0.8,Prlf. Tip,sample,2284,8,1.0,1.0,1.0
+mouse_pancreas,0.8,Prlf. Trunk,sample,1205,12,1.0,1.0,1.0
+mouse_pancreas,0.8,Tip,sample,3821,28,0.9952380952380953,0.9285714285714286,0.9333333333333333
+mouse_pancreas,0.8,Trunk,sample,633,2,1.0,1.0,1.0
+mouse_pancreas,0.9,Ductal,sample,4268,25,1.0,1.0,1.0
+mouse_pancreas,0.9,Endocrine,sample,2999,19,1.0,1.0,1.0
+mouse_pancreas,0.9,Fev+,sample,2058,12,1.0,1.0,1.0
+mouse_pancreas,0.9,Mat. Acinar,sample,7067,29,0.9977011494252873,0.9655172413793104,0.9333333333333333
+mouse_pancreas,0.9,Multipotent,sample,1225,2,1.0,1.0,1.0
+mouse_pancreas,0.9,Ngn3 high EP,sample,2503,19,0.9964912280701754,0.9473684210526315,0.9333333333333333
+mouse_pancreas,0.9,Ngn3 low EP,sample,2616,16,1.0,1.0,1.0
+mouse_pancreas,0.9,Prlf. Acinar,sample,3365,19,1.0,1.0,1.0
+mouse_pancreas,0.9,Prlf. Ductal,sample,2307,9,1.0,1.0,1.0
+mouse_pancreas,0.9,Prlf. Tip,sample,2284,8,1.0,1.0,1.0
+mouse_pancreas,0.9,Prlf. Trunk,sample,1205,12,1.0,1.0,1.0
+mouse_pancreas,0.9,Tip,sample,3821,28,0.9928571428571429,0.9285714285714286,0.8666666666666667
+mouse_pancreas,0.9,Trunk,sample,633,2,1.0,1.0,1.0
+mouse_pancreas,1.0,Ductal,sample,4268,25,1.0,1.0,1.0
+mouse_pancreas,1.0,Endocrine,sample,2999,19,1.0,1.0,1.0
+mouse_pancreas,1.0,Fev+,sample,2058,12,1.0,1.0,1.0
+mouse_pancreas,1.0,Mat. Acinar,sample,7067,29,0.993103448275862,0.9655172413793104,0.8
+mouse_pancreas,1.0,Multipotent,sample,1225,2,1.0,1.0,1.0
+mouse_pancreas,1.0,Ngn3 high EP,sample,2503,19,0.9964912280701754,0.9473684210526315,0.9333333333333333
+mouse_pancreas,1.0,Ngn3 low EP,sample,2616,16,1.0,1.0,1.0
+mouse_pancreas,1.0,Prlf. Acinar,sample,3365,19,1.0,1.0,1.0
+mouse_pancreas,1.0,Prlf. Ductal,sample,2307,9,1.0,1.0,1.0
+mouse_pancreas,1.0,Prlf. Tip,sample,2284,8,1.0,1.0,1.0
+mouse_pancreas,1.0,Prlf. Trunk,sample,1205,12,0.9944444444444445,0.9166666666666666,0.9333333333333333
+mouse_pancreas,1.0,Tip,sample,3821,28,0.9904761904761905,0.9285714285714286,0.8666666666666667
+mouse_pancreas,1.0,Trunk,sample,633,2,1.0,1.0,1.0

@@ -195,3 +195,13 @@ from the cluster count moving from 6 toward the true 8 (6.0 -> 6.6). With the
 resolution tuned to K = 8 the ARI is flat (0.580 -> 0.573), and its hardest
 population (CD4 helper T, F1 0.25) does not improve. Correction did not
 meaningfully help Zhengmix8eq.
+
+## New Datasets Introduced
+
+| Dataset | Source | Initial analysis |
+|---|---|---|
+| Hao PBMC | [GSE164378](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164378) | Types/subtypes and population composition |
+| SMART-seq3 T cells | [E-MTAB-8735](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-8735) | Related T-cell subtypes |
+| Mellon/SEACells bone marrow | [GSE200046](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200046) | Types and differentiation; separate CD34-enriched and T-cell-depleted preparations |
+| Mouse pancreatic development | [GSE132188](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132188) | Developmental states/lineages |
+| Human pancreatic differentiation | [GSE180967](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE180967) | Differentiation states/timepoints |

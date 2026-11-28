@@ -1,0 +1,3 @@
+event_batches,swap_count,delta_same_label,improving_event_fraction,worsening_event_fraction,neutral_event_fraction,removed_hub_event_fraction,added_hub_event_fraction,effective_undirected_removed,effective_undirected_added,median_gamma,dataset,source_label
+30985,30985,-62,0.0005809262546393416,0.0025818944650637405,0.9968371792802969,0.4615459093109569,0.06848475068581572,28513,15603,0.49631911186817607,human_pancreas__HHEX_KO_cond1_f2d01d94aac0,PP1
+21907,21907,-28,0.0018259003971333363,0.003104030675126672,0.99507006892774,0.3368329757611722,0.026064728169078375,19683,10129,0.5033846472139729,human_pancreas__HHEX_KO_cond1_f2d01d94aac0,PP2

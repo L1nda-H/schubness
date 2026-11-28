@@ -1,0 +1,59 @@
+{
+  "dataset": "hao_pbmc_3p__P4_388e4f28e481",
+  "cells": 5295,
+  "pca_components": 50,
+  "k": 15,
+  "local_scale_rank": 10,
+  "candidate_pool_size": 100,
+  "event_batches": 33570,
+  "gammas": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "leiden_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "configuration": {
+    "schema_version": 1,
+    "preprocessing_signature": "ed643ff19a824cbd7dd179688b9f113837ba4518776377aa8512ad92163d1188",
+    "k": 15,
+    "local_scale_rank": 10,
+    "pool_size": 100,
+    "gammas": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "label_key": "subtype",
+  "source_path": "/home/linda/CS6850/schubness-CS6850-finalproject/data/processed/hao_pbmc_3p.h5ad",
+  "metadata_path": "cell_metadata.h5ad"
+}

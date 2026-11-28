@@ -1,0 +1,243 @@
+dataset,gamma,label,query_scope,population_size,sampled_queries,mean_neighbor_recall,exact_set_fraction,minimum_neighbor_recall
+hao_pbmc_5p__P8_c9021f476498,0.0,B intermediate,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,B memory,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,B naive,sample,28,7,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,CD14 Mono,sample,864,74,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,CD16 Mono,sample,79,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,CD4 CTL,sample,39,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,CD4 Naive,sample,278,23,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,CD4 TCM,sample,214,13,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,CD4 TEM,sample,81,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,CD8 Naive,sample,143,6,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,CD8 TCM,sample,20,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,CD8 TEM,sample,313,34,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,HSPC,sample,5,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,NK,sample,251,20,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,NK_CD56bright,sample,4,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,Platelet,sample,5,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,Proliferating,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,Treg,sample,20,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,cDC2,sample,24,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,dnT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,gdT,sample,39,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.0,pDC,sample,7,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,B intermediate,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,B memory,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,B naive,sample,28,7,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,CD14 Mono,sample,864,74,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,CD16 Mono,sample,79,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,CD4 CTL,sample,39,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,CD4 Naive,sample,278,23,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,CD4 TCM,sample,214,13,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,CD4 TEM,sample,81,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,CD8 Naive,sample,143,6,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,CD8 TCM,sample,20,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,CD8 TEM,sample,313,34,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,HSPC,sample,5,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,NK,sample,251,20,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,NK_CD56bright,sample,4,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,Platelet,sample,5,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,Proliferating,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,Treg,sample,20,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,cDC2,sample,24,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,dnT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,gdT,sample,39,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.1,pDC,sample,7,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,B intermediate,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,B memory,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,B naive,sample,28,7,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,CD14 Mono,sample,864,74,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,CD16 Mono,sample,79,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,CD4 CTL,sample,39,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,CD4 Naive,sample,278,23,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,CD4 TCM,sample,214,13,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,CD4 TEM,sample,81,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,CD8 Naive,sample,143,6,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,CD8 TCM,sample,20,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,CD8 TEM,sample,313,34,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,HSPC,sample,5,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,NK,sample,251,20,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,NK_CD56bright,sample,4,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,Platelet,sample,5,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,Proliferating,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,Treg,sample,20,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,cDC2,sample,24,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,dnT,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,gdT,sample,39,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.2,pDC,sample,7,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,B intermediate,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,B memory,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,B naive,sample,28,7,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,CD14 Mono,sample,864,74,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,CD16 Mono,sample,79,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,CD4 CTL,sample,39,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,CD4 Naive,sample,278,23,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,CD4 TCM,sample,214,13,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,CD4 TEM,sample,81,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,CD8 Naive,sample,143,6,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,CD8 TCM,sample,20,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,CD8 TEM,sample,313,34,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,HSPC,sample,5,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,NK,sample,251,20,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,NK_CD56bright,sample,4,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,Platelet,sample,5,1,0.9333333333333333,0.0,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.3,Proliferating,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,Treg,sample,20,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,cDC2,sample,24,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,dnT,sample,3,1,0.9333333333333333,0.0,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.3,gdT,sample,39,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.3,pDC,sample,7,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,B intermediate,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,B memory,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,B naive,sample,28,7,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,CD14 Mono,sample,864,74,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,CD16 Mono,sample,79,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,CD4 CTL,sample,39,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,CD4 Naive,sample,278,23,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,CD4 TCM,sample,214,13,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,CD4 TEM,sample,81,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,CD8 Naive,sample,143,6,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,CD8 TCM,sample,20,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,CD8 TEM,sample,313,34,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,HSPC,sample,5,1,0.9333333333333333,0.0,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.4,NK,sample,251,20,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,NK_CD56bright,sample,4,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,Platelet,sample,5,1,0.9333333333333333,0.0,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.4,Proliferating,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,Treg,sample,20,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,cDC2,sample,24,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,dnT,sample,3,1,0.8,0.0,0.8
+hao_pbmc_5p__P8_c9021f476498,0.4,gdT,sample,39,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.4,pDC,sample,7,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,B intermediate,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,B memory,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,B naive,sample,28,7,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,CD14 Mono,sample,864,74,0.9990990990990991,0.9864864864864865,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.5,CD16 Mono,sample,79,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,CD4 CTL,sample,39,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,CD4 Naive,sample,278,23,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,CD4 TCM,sample,214,13,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,CD4 TEM,sample,81,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,CD8 Naive,sample,143,6,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,CD8 TCM,sample,20,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,CD8 TEM,sample,313,34,0.9980392156862744,0.9705882352941176,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.5,HSPC,sample,5,1,0.9333333333333333,0.0,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.5,NK,sample,251,20,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,NK_CD56bright,sample,4,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,Platelet,sample,5,1,0.8666666666666667,0.0,0.8666666666666667
+hao_pbmc_5p__P8_c9021f476498,0.5,Proliferating,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,Treg,sample,20,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,cDC2,sample,24,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,dnT,sample,3,1,0.7333333333333333,0.0,0.7333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.5,gdT,sample,39,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.5,pDC,sample,7,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.6,B intermediate,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.6,B memory,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.6,B naive,sample,28,7,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.6,CD14 Mono,sample,864,74,0.9990990990990991,0.9864864864864865,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.6,CD16 Mono,sample,79,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.6,CD4 CTL,sample,39,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.6,CD4 Naive,sample,278,23,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.6,CD4 TCM,sample,214,13,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.6,CD4 TEM,sample,81,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.6,CD8 Naive,sample,143,6,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.6,CD8 TCM,sample,20,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.6,CD8 TEM,sample,313,34,0.996078431372549,0.9411764705882353,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.6,HSPC,sample,5,1,0.8666666666666667,0.0,0.8666666666666667
+hao_pbmc_5p__P8_c9021f476498,0.6,NK,sample,251,20,0.9966666666666667,0.95,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.6,NK_CD56bright,sample,4,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.6,Platelet,sample,5,1,0.8,0.0,0.8
+hao_pbmc_5p__P8_c9021f476498,0.6,Proliferating,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.6,Treg,sample,20,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.6,cDC2,sample,24,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.6,dnT,sample,3,1,0.6666666666666666,0.0,0.6666666666666666
+hao_pbmc_5p__P8_c9021f476498,0.6,gdT,sample,39,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.6,pDC,sample,7,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.7,B intermediate,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.7,B memory,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.7,B naive,sample,28,7,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.7,CD14 Mono,sample,864,74,0.9954954954954953,0.9324324324324325,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.7,CD16 Mono,sample,79,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.7,CD4 CTL,sample,39,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.7,CD4 Naive,sample,278,23,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.7,CD4 TCM,sample,214,13,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.7,CD4 TEM,sample,81,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.7,CD8 Naive,sample,143,6,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.7,CD8 TCM,sample,20,1,0.9333333333333333,0.0,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.7,CD8 TEM,sample,313,34,0.996078431372549,0.9411764705882353,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.7,HSPC,sample,5,1,0.8666666666666667,0.0,0.8666666666666667
+hao_pbmc_5p__P8_c9021f476498,0.7,NK,sample,251,20,0.9933333333333334,0.95,0.8666666666666667
+hao_pbmc_5p__P8_c9021f476498,0.7,NK_CD56bright,sample,4,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.7,Platelet,sample,5,1,0.8,0.0,0.8
+hao_pbmc_5p__P8_c9021f476498,0.7,Proliferating,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.7,Treg,sample,20,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.7,cDC2,sample,24,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.7,dnT,sample,3,1,0.6,0.0,0.6
+hao_pbmc_5p__P8_c9021f476498,0.7,gdT,sample,39,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.7,pDC,sample,7,1,0.9333333333333333,0.0,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.8,B intermediate,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.8,B memory,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.8,B naive,sample,28,7,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.8,CD14 Mono,sample,864,74,0.9891891891891892,0.8648648648648649,0.8666666666666667
+hao_pbmc_5p__P8_c9021f476498,0.8,CD16 Mono,sample,79,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.8,CD4 CTL,sample,39,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.8,CD4 Naive,sample,278,23,0.9971014492753624,0.9565217391304348,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.8,CD4 TCM,sample,214,13,0.9948717948717949,0.9230769230769231,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.8,CD4 TEM,sample,81,4,0.9833333333333334,0.75,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.8,CD8 Naive,sample,143,6,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.8,CD8 TCM,sample,20,1,0.8666666666666667,0.0,0.8666666666666667
+hao_pbmc_5p__P8_c9021f476498,0.8,CD8 TEM,sample,313,34,0.9941176470588234,0.9117647058823529,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.8,HSPC,sample,5,1,0.8666666666666667,0.0,0.8666666666666667
+hao_pbmc_5p__P8_c9021f476498,0.8,NK,sample,251,20,0.9866666666666667,0.95,0.7333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.8,NK_CD56bright,sample,4,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.8,Platelet,sample,5,1,0.7333333333333333,0.0,0.7333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.8,Proliferating,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.8,Treg,sample,20,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.8,cDC2,sample,24,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.8,dnT,sample,3,1,0.4666666666666667,0.0,0.4666666666666667
+hao_pbmc_5p__P8_c9021f476498,0.8,gdT,sample,39,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.8,pDC,sample,7,1,0.9333333333333333,0.0,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.9,B intermediate,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.9,B memory,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.9,B naive,sample,28,7,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.9,CD14 Mono,sample,864,74,0.9792792792792793,0.7702702702702703,0.8
+hao_pbmc_5p__P8_c9021f476498,0.9,CD16 Mono,sample,79,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.9,CD4 CTL,sample,39,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.9,CD4 Naive,sample,278,23,0.9971014492753624,0.9565217391304348,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.9,CD4 TCM,sample,214,13,0.9948717948717949,0.9230769230769231,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.9,CD4 TEM,sample,81,4,0.9666666666666667,0.5,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.9,CD8 Naive,sample,143,6,0.9888888888888889,0.8333333333333334,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.9,CD8 TCM,sample,20,1,0.8666666666666667,0.0,0.8666666666666667
+hao_pbmc_5p__P8_c9021f476498,0.9,CD8 TEM,sample,313,34,0.9882352941176471,0.8529411764705882,0.8666666666666667
+hao_pbmc_5p__P8_c9021f476498,0.9,HSPC,sample,5,1,0.8,0.0,0.8
+hao_pbmc_5p__P8_c9021f476498,0.9,NK,sample,251,20,0.9766666666666666,0.95,0.5333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.9,NK_CD56bright,sample,4,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.9,Platelet,sample,5,1,0.7333333333333333,0.0,0.7333333333333333
+hao_pbmc_5p__P8_c9021f476498,0.9,Proliferating,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.9,Treg,sample,20,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.9,cDC2,sample,24,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.9,dnT,sample,3,1,0.4666666666666667,0.0,0.4666666666666667
+hao_pbmc_5p__P8_c9021f476498,0.9,gdT,sample,39,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,0.9,pDC,sample,7,1,0.9333333333333333,0.0,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,1.0,B intermediate,sample,29,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,1.0,B memory,sample,29,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,1.0,B naive,sample,28,7,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,1.0,CD14 Mono,sample,864,74,0.9702702702702702,0.7162162162162162,0.8
+hao_pbmc_5p__P8_c9021f476498,1.0,CD16 Mono,sample,79,4,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,1.0,CD4 CTL,sample,39,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,1.0,CD4 Naive,sample,278,23,0.9942028985507246,0.9130434782608695,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,1.0,CD4 TCM,sample,214,13,0.9897435897435898,0.9230769230769231,0.8666666666666667
+hao_pbmc_5p__P8_c9021f476498,1.0,CD4 TEM,sample,81,4,0.95,0.5,0.8666666666666667
+hao_pbmc_5p__P8_c9021f476498,1.0,CD8 Naive,sample,143,6,0.9888888888888889,0.8333333333333334,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,1.0,CD8 TCM,sample,20,1,0.8,0.0,0.8
+hao_pbmc_5p__P8_c9021f476498,1.0,CD8 TEM,sample,313,34,0.9784313725490196,0.7941176470588235,0.8666666666666667
+hao_pbmc_5p__P8_c9021f476498,1.0,HSPC,sample,5,1,0.8,0.0,0.8
+hao_pbmc_5p__P8_c9021f476498,1.0,NK,sample,251,20,0.9733333333333334,0.95,0.4666666666666667
+hao_pbmc_5p__P8_c9021f476498,1.0,NK_CD56bright,sample,4,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,1.0,Platelet,sample,5,1,0.6666666666666666,0.0,0.6666666666666666
+hao_pbmc_5p__P8_c9021f476498,1.0,Proliferating,sample,3,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,1.0,Treg,sample,20,2,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,1.0,cDC2,sample,24,1,1.0,1.0,1.0
+hao_pbmc_5p__P8_c9021f476498,1.0,dnT,sample,3,1,0.3333333333333333,0.0,0.3333333333333333
+hao_pbmc_5p__P8_c9021f476498,1.0,gdT,sample,39,4,0.9833333333333334,0.75,0.9333333333333333
+hao_pbmc_5p__P8_c9021f476498,1.0,pDC,sample,7,1,0.8666666666666667,0.0,0.8666666666666667
