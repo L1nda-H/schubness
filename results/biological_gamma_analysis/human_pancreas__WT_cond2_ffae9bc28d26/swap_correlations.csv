@@ -1,0 +1,2 @@
+dataset,spearman_gamma_vs_log_distance_ratio,spearman_gamma_vs_log_sigma_ratio,max_abs_formula_error,multi_swap_rows
+human_pancreas__WT_cond2_ffae9bc28d26,0.730170506608327,0.02333117798647651,5.81756864903582e-13,0

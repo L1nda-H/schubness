@@ -1,0 +1,2 @@
+dataset,spearman_gamma_vs_log_distance_ratio,spearman_gamma_vs_log_sigma_ratio,max_abs_formula_error,multi_swap_rows
+hao_pbmc_5p__P3_9cc8ba78763d,0.6836349809801064,-0.0881199968517382,3.431699369116359e-13,0

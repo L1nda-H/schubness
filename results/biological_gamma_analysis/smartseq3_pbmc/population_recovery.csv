@@ -1,0 +1,331 @@
+dataset,gamma,seed,label,f1,population_size
+smartseq3_pbmc,0.0,0,Cytotoxic T,0.39299610894941633,115
+smartseq3_pbmc,0.0,1,Cytotoxic T,0.7593582887700535,115
+smartseq3_pbmc,0.0,2,Cytotoxic T,0.7593582887700535,115
+smartseq3_pbmc,0.0,3,Cytotoxic T,0.3937621832358674,115
+smartseq3_pbmc,0.0,4,Cytotoxic T,0.3953033268101761,115
+smartseq3_pbmc,0.1,0,Cytotoxic T,0.396078431372549,115
+smartseq3_pbmc,0.1,1,Cytotoxic T,0.41687344913151364,115
+smartseq3_pbmc,0.1,2,Cytotoxic T,0.41687344913151364,115
+smartseq3_pbmc,0.1,3,Cytotoxic T,0.396078431372549,115
+smartseq3_pbmc,0.1,4,Cytotoxic T,0.39763779527559057,115
+smartseq3_pbmc,0.2,0,Cytotoxic T,0.3953033268101761,115
+smartseq3_pbmc,0.2,1,Cytotoxic T,0.40389294403892945,115
+smartseq3_pbmc,0.2,2,Cytotoxic T,0.4129353233830846,115
+smartseq3_pbmc,0.2,3,Cytotoxic T,0.40545808966861596,115
+smartseq3_pbmc,0.2,4,Cytotoxic T,0.396078431372549,115
+smartseq3_pbmc,0.3,0,Cytotoxic T,0.396078431372549,115
+smartseq3_pbmc,0.3,1,Cytotoxic T,0.4213197969543147,115
+smartseq3_pbmc,0.3,2,Cytotoxic T,0.5358255451713395,115
+smartseq3_pbmc,0.3,3,Cytotoxic T,0.5584415584415584,115
+smartseq3_pbmc,0.3,4,Cytotoxic T,0.3953033268101761,115
+smartseq3_pbmc,0.4,0,Cytotoxic T,0.5562130177514792,115
+smartseq3_pbmc,0.4,1,Cytotoxic T,0.5670731707317073,115
+smartseq3_pbmc,0.4,2,Cytotoxic T,0.44976076555023925,115
+smartseq3_pbmc,0.4,3,Cytotoxic T,0.5477707006369427,115
+smartseq3_pbmc,0.4,4,Cytotoxic T,0.5611940298507463,115
+smartseq3_pbmc,0.5,0,Cytotoxic T,0.6910569105691057,115
+smartseq3_pbmc,0.5,1,Cytotoxic T,0.5545722713864307,115
+smartseq3_pbmc,0.5,2,Cytotoxic T,0.44761904761904764,115
+smartseq3_pbmc,0.5,3,Cytotoxic T,0.5662650602409639,115
+smartseq3_pbmc,0.5,4,Cytotoxic T,0.8558558558558559,115
+smartseq3_pbmc,0.6,0,Cytotoxic T,0.8310502283105022,115
+smartseq3_pbmc,0.6,1,Cytotoxic T,0.6596491228070176,115
+smartseq3_pbmc,0.6,2,Cytotoxic T,0.5393258426966292,115
+smartseq3_pbmc,0.6,3,Cytotoxic T,0.5517241379310345,115
+smartseq3_pbmc,0.6,4,Cytotoxic T,0.6354515050167224,115
+smartseq3_pbmc,0.7,0,Cytotoxic T,0.8363636363636363,115
+smartseq3_pbmc,0.7,1,Cytotoxic T,0.8468468468468469,115
+smartseq3_pbmc,0.7,2,Cytotoxic T,0.5393258426966292,115
+smartseq3_pbmc,0.7,3,Cytotoxic T,0.5393258426966292,115
+smartseq3_pbmc,0.7,4,Cytotoxic T,0.5393258426966292,115
+smartseq3_pbmc,0.8,0,Cytotoxic T,0.5378151260504201,115
+smartseq3_pbmc,0.8,1,Cytotoxic T,0.8159203980099502,115
+smartseq3_pbmc,0.8,2,Cytotoxic T,0.8159203980099502,115
+smartseq3_pbmc,0.8,3,Cytotoxic T,0.5214899713467048,115
+smartseq3_pbmc,0.8,4,Cytotoxic T,0.5363128491620112,115
+smartseq3_pbmc,0.9,0,Cytotoxic T,0.8217821782178217,115
+smartseq3_pbmc,0.9,1,Cytotoxic T,0.5363128491620112,115
+smartseq3_pbmc,0.9,2,Cytotoxic T,0.5363128491620112,115
+smartseq3_pbmc,0.9,3,Cytotoxic T,0.8348623853211009,115
+smartseq3_pbmc,0.9,4,Cytotoxic T,0.8035714285714286,115
+smartseq3_pbmc,1.0,0,Cytotoxic T,0.5363128491620112,115
+smartseq3_pbmc,1.0,1,Cytotoxic T,0.5,115
+smartseq3_pbmc,1.0,2,Cytotoxic T,0.5393258426966292,115
+smartseq3_pbmc,1.0,3,Cytotoxic T,0.8275862068965517,115
+smartseq3_pbmc,1.0,4,Cytotoxic T,0.5393258426966292,115
+smartseq3_pbmc,0.0,0,Cytotoxic T cells,0.8356940509915014,307
+smartseq3_pbmc,0.0,1,Cytotoxic T cells,0.919431279620853,307
+smartseq3_pbmc,0.0,2,Cytotoxic T cells,0.9211356466876972,307
+smartseq3_pbmc,0.0,3,Cytotoxic T cells,0.8340425531914893,307
+smartseq3_pbmc,0.0,4,Cytotoxic T cells,0.8307254623044097,307
+smartseq3_pbmc,0.1,0,Cytotoxic T cells,0.8290598290598291,307
+smartseq3_pbmc,0.1,1,Cytotoxic T cells,0.9206349206349206,307
+smartseq3_pbmc,0.1,2,Cytotoxic T cells,0.9208860759493671,307
+smartseq3_pbmc,0.1,3,Cytotoxic T cells,0.8290598290598291,307
+smartseq3_pbmc,0.1,4,Cytotoxic T cells,0.8285714285714286,307
+smartseq3_pbmc,0.2,0,Cytotoxic T cells,0.8307254623044097,307
+smartseq3_pbmc,0.2,1,Cytotoxic T cells,0.919431279620853,307
+smartseq3_pbmc,0.2,2,Cytotoxic T cells,0.919431279620853,307
+smartseq3_pbmc,0.2,3,Cytotoxic T cells,0.825531914893617,307
+smartseq3_pbmc,0.2,4,Cytotoxic T cells,0.8290598290598291,307
+smartseq3_pbmc,0.3,0,Cytotoxic T cells,0.8290598290598291,307
+smartseq3_pbmc,0.3,1,Cytotoxic T cells,0.9208860759493671,307
+smartseq3_pbmc,0.3,2,Cytotoxic T cells,0.9235668789808917,307
+smartseq3_pbmc,0.3,3,Cytotoxic T cells,0.9218500797448166,307
+smartseq3_pbmc,0.3,4,Cytotoxic T cells,0.8307254623044097,307
+smartseq3_pbmc,0.4,0,Cytotoxic T cells,0.9285714285714286,307
+smartseq3_pbmc,0.4,1,Cytotoxic T cells,0.9288025889967637,307
+smartseq3_pbmc,0.4,2,Cytotoxic T cells,0.9285714285714286,307
+smartseq3_pbmc,0.4,3,Cytotoxic T cells,0.9235668789808917,307
+smartseq3_pbmc,0.4,4,Cytotoxic T cells,0.9285714285714286,307
+smartseq3_pbmc,0.5,0,Cytotoxic T cells,0.9265175718849841,307
+smartseq3_pbmc,0.5,1,Cytotoxic T cells,0.9303079416531604,307
+smartseq3_pbmc,0.5,2,Cytotoxic T cells,0.9303079416531604,307
+smartseq3_pbmc,0.5,3,Cytotoxic T cells,0.9303079416531604,307
+smartseq3_pbmc,0.5,4,Cytotoxic T cells,0.9346733668341709,307
+smartseq3_pbmc,0.6,0,Cytotoxic T cells,0.9368770764119602,307
+smartseq3_pbmc,0.6,1,Cytotoxic T cells,0.9402261712439418,307
+smartseq3_pbmc,0.6,2,Cytotoxic T cells,0.9367909238249594,307
+smartseq3_pbmc,0.6,3,Cytotoxic T cells,0.9298531810766721,307
+smartseq3_pbmc,0.6,4,Cytotoxic T cells,0.9402261712439418,307
+smartseq3_pbmc,0.7,0,Cytotoxic T cells,0.9333333333333333,307
+smartseq3_pbmc,0.7,1,Cytotoxic T cells,0.9419568822553898,307
+smartseq3_pbmc,0.7,2,Cytotoxic T cells,0.9367909238249594,307
+smartseq3_pbmc,0.7,3,Cytotoxic T cells,0.9315960912052117,307
+smartseq3_pbmc,0.7,4,Cytotoxic T cells,0.9333333333333333,307
+smartseq3_pbmc,0.8,0,Cytotoxic T cells,0.9348534201954397,307
+smartseq3_pbmc,0.8,1,Cytotoxic T cells,0.9348534201954397,307
+smartseq3_pbmc,0.8,2,Cytotoxic T cells,0.9348534201954397,307
+smartseq3_pbmc,0.8,3,Cytotoxic T cells,0.9307568438003221,307
+smartseq3_pbmc,0.8,4,Cytotoxic T cells,0.9348534201954397,307
+smartseq3_pbmc,0.9,0,Cytotoxic T cells,0.9348534201954397,307
+smartseq3_pbmc,0.9,1,Cytotoxic T cells,0.9404186795491143,307
+smartseq3_pbmc,0.9,2,Cytotoxic T cells,0.9348534201954397,307
+smartseq3_pbmc,0.9,3,Cytotoxic T cells,0.9331103678929766,307
+smartseq3_pbmc,0.9,4,Cytotoxic T cells,0.9277310924369748,307
+smartseq3_pbmc,1.0,0,Cytotoxic T cells,0.93354943273906,307
+smartseq3_pbmc,1.0,1,Cytotoxic T cells,0.9305993690851735,307
+smartseq3_pbmc,1.0,2,Cytotoxic T cells,0.939297124600639,307
+smartseq3_pbmc,1.0,3,Cytotoxic T cells,0.9391025641025641,307
+smartseq3_pbmc,1.0,4,Cytotoxic T cells,0.9426751592356688,307
+smartseq3_pbmc,0.0,0,Effector CD4 T,0.8719512195121951,345
+smartseq3_pbmc,0.0,1,Effector CD4 T,0.8855869242199108,345
+smartseq3_pbmc,0.0,2,Effector CD4 T,0.8921713441654358,345
+smartseq3_pbmc,0.0,3,Effector CD4 T,0.867175572519084,345
+smartseq3_pbmc,0.0,4,Effector CD4 T,0.8696969696969697,345
+smartseq3_pbmc,0.1,0,Effector CD4 T,0.8678678678678678,345
+smartseq3_pbmc,0.1,1,Effector CD4 T,0.8631578947368421,345
+smartseq3_pbmc,0.1,2,Effector CD4 T,0.8763040238450075,345
+smartseq3_pbmc,0.1,3,Effector CD4 T,0.8648648648648649,345
+smartseq3_pbmc,0.1,4,Effector CD4 T,0.8648648648648649,345
+smartseq3_pbmc,0.2,0,Effector CD4 T,0.8644578313253012,345
+smartseq3_pbmc,0.2,1,Effector CD4 T,0.8717948717948718,345
+smartseq3_pbmc,0.2,2,Effector CD4 T,0.8670694864048338,345
+smartseq3_pbmc,0.2,3,Effector CD4 T,0.8623853211009175,345
+smartseq3_pbmc,0.2,4,Effector CD4 T,0.858877086494689,345
+smartseq3_pbmc,0.3,0,Effector CD4 T,0.8733233979135618,345
+smartseq3_pbmc,0.3,1,Effector CD4 T,0.8588410104011887,345
+smartseq3_pbmc,0.3,2,Effector CD4 T,0.8784773060029283,345
+smartseq3_pbmc,0.3,3,Effector CD4 T,0.8609865470852018,345
+smartseq3_pbmc,0.3,4,Effector CD4 T,0.8712574850299402,345
+smartseq3_pbmc,0.4,0,Effector CD4 T,0.8918128654970761,345
+smartseq3_pbmc,0.4,1,Effector CD4 T,0.8596750369276218,345
+smartseq3_pbmc,0.4,2,Effector CD4 T,0.8746268656716418,345
+smartseq3_pbmc,0.4,3,Effector CD4 T,0.8862973760932945,345
+smartseq3_pbmc,0.4,4,Effector CD4 T,0.8748114630467572,345
+smartseq3_pbmc,0.5,0,Effector CD4 T,0.8888888888888888,345
+smartseq3_pbmc,0.5,1,Effector CD4 T,0.8869309838472834,345
+smartseq3_pbmc,0.5,2,Effector CD4 T,0.8802395209580839,345
+smartseq3_pbmc,0.5,3,Effector CD4 T,0.8744588744588745,345
+smartseq3_pbmc,0.5,4,Effector CD4 T,0.8892171344165436,345
+smartseq3_pbmc,0.6,0,Effector CD4 T,0.889894419306184,345
+smartseq3_pbmc,0.6,1,Effector CD4 T,0.8915304606240714,345
+smartseq3_pbmc,0.6,2,Effector CD4 T,0.882962962962963,345
+smartseq3_pbmc,0.6,3,Effector CD4 T,0.8807069219440353,345
+smartseq3_pbmc,0.6,4,Effector CD4 T,0.9020771513353115,345
+smartseq3_pbmc,0.7,0,Effector CD4 T,0.8924889543446245,345
+smartseq3_pbmc,0.7,1,Effector CD4 T,0.8942598187311178,345
+smartseq3_pbmc,0.7,2,Effector CD4 T,0.8869309838472834,345
+smartseq3_pbmc,0.7,3,Effector CD4 T,0.8711111111111111,345
+smartseq3_pbmc,0.7,4,Effector CD4 T,0.8761061946902655,345
+smartseq3_pbmc,0.8,0,Effector CD4 T,0.8714918759231906,345
+smartseq3_pbmc,0.8,1,Effector CD4 T,0.8833087149187593,345
+smartseq3_pbmc,0.8,2,Effector CD4 T,0.8783382789317508,345
+smartseq3_pbmc,0.8,3,Effector CD4 T,0.8724035608308606,345
+smartseq3_pbmc,0.8,4,Effector CD4 T,0.8794117647058823,345
+smartseq3_pbmc,0.9,0,Effector CD4 T,0.879284649776453,345
+smartseq3_pbmc,0.9,1,Effector CD4 T,0.875,345
+smartseq3_pbmc,0.9,2,Effector CD4 T,0.8761061946902655,345
+smartseq3_pbmc,0.9,3,Effector CD4 T,0.8810572687224669,345
+smartseq3_pbmc,0.9,4,Effector CD4 T,0.8918518518518519,345
+smartseq3_pbmc,1.0,0,Effector CD4 T,0.8791848617176128,345
+smartseq3_pbmc,1.0,1,Effector CD4 T,0.8763040238450075,345
+smartseq3_pbmc,1.0,2,Effector CD4 T,0.8823529411764706,345
+smartseq3_pbmc,1.0,3,Effector CD4 T,0.878698224852071,345
+smartseq3_pbmc,1.0,4,Effector CD4 T,0.8855869242199108,345
+smartseq3_pbmc,0.0,0,Naive/Memory CD4 T,0.6584289496910856,733
+smartseq3_pbmc,0.0,1,Naive/Memory CD4 T,0.945927446954141,733
+smartseq3_pbmc,0.0,2,Naive/Memory CD4 T,0.9464285714285714,733
+smartseq3_pbmc,0.0,3,Naive/Memory CD4 T,0.6429207479964381,733
+smartseq3_pbmc,0.0,4,Naive/Memory CD4 T,0.6672519754170325,733
+smartseq3_pbmc,0.1,0,Naive/Memory CD4 T,0.6619718309859155,733
+smartseq3_pbmc,0.1,1,Naive/Memory CD4 T,0.6649168853893264,733
+smartseq3_pbmc,0.1,2,Naive/Memory CD4 T,0.7707006369426752,733
+smartseq3_pbmc,0.1,3,Naive/Memory CD4 T,0.6798283261802575,733
+smartseq3_pbmc,0.1,4,Naive/Memory CD4 T,0.6488888888888888,733
+smartseq3_pbmc,0.2,0,Naive/Memory CD4 T,0.648936170212766,733
+smartseq3_pbmc,0.2,1,Naive/Memory CD4 T,0.6596119929453262,733
+smartseq3_pbmc,0.2,2,Naive/Memory CD4 T,0.7062761506276151,733
+smartseq3_pbmc,0.2,3,Naive/Memory CD4 T,0.6625766871165644,733
+smartseq3_pbmc,0.2,4,Naive/Memory CD4 T,0.6448184233835252,733
+smartseq3_pbmc,0.3,0,Naive/Memory CD4 T,0.6428571428571429,733
+smartseq3_pbmc,0.3,1,Naive/Memory CD4 T,0.6370106761565836,733
+smartseq3_pbmc,0.3,2,Naive/Memory CD4 T,0.9188426252646437,733
+smartseq3_pbmc,0.3,3,Naive/Memory CD4 T,0.9275956284153005,733
+smartseq3_pbmc,0.3,4,Naive/Memory CD4 T,0.6446428571428572,733
+smartseq3_pbmc,0.4,0,Naive/Memory CD4 T,0.929616724738676,733
+smartseq3_pbmc,0.4,1,Naive/Memory CD4 T,0.9267624914442163,733
+smartseq3_pbmc,0.4,2,Naive/Memory CD4 T,0.6459074733096085,733
+smartseq3_pbmc,0.4,3,Naive/Memory CD4 T,0.9306518723994452,733
+smartseq3_pbmc,0.4,4,Naive/Memory CD4 T,0.9150141643059491,733
+smartseq3_pbmc,0.5,0,Naive/Memory CD4 T,0.9329608938547486,733
+smartseq3_pbmc,0.5,1,Naive/Memory CD4 T,0.9157820240622788,733
+smartseq3_pbmc,0.5,2,Naive/Memory CD4 T,0.6530612244897959,733
+smartseq3_pbmc,0.5,3,Naive/Memory CD4 T,0.9360824742268041,733
+smartseq3_pbmc,0.5,4,Naive/Memory CD4 T,0.943089430894309,733
+smartseq3_pbmc,0.6,0,Naive/Memory CD4 T,0.9325068870523416,733
+smartseq3_pbmc,0.6,1,Naive/Memory CD4 T,0.9034090909090909,733
+smartseq3_pbmc,0.6,2,Naive/Memory CD4 T,0.9303928325292902,733
+smartseq3_pbmc,0.6,3,Naive/Memory CD4 T,0.9312242090784044,733
+smartseq3_pbmc,0.6,4,Naive/Memory CD4 T,0.9200283085633404,733
+smartseq3_pbmc,0.7,0,Naive/Memory CD4 T,0.9363762102351314,733
+smartseq3_pbmc,0.7,1,Naive/Memory CD4 T,0.9319444444444445,733
+smartseq3_pbmc,0.7,2,Naive/Memory CD4 T,0.9315825846579129,733
+smartseq3_pbmc,0.7,3,Naive/Memory CD4 T,0.9306794783802333,733
+smartseq3_pbmc,0.7,4,Naive/Memory CD4 T,0.9318651066758431,733
+smartseq3_pbmc,0.8,0,Naive/Memory CD4 T,0.9243580846634282,733
+smartseq3_pbmc,0.8,1,Naive/Memory CD4 T,0.9332415691672402,733
+smartseq3_pbmc,0.8,2,Naive/Memory CD4 T,0.9312242090784044,733
+smartseq3_pbmc,0.8,3,Naive/Memory CD4 T,0.9267955801104972,733
+smartseq3_pbmc,0.8,4,Naive/Memory CD4 T,0.9203910614525139,733
+smartseq3_pbmc,0.9,0,Naive/Memory CD4 T,0.9325068870523416,733
+smartseq3_pbmc,0.9,1,Naive/Memory CD4 T,0.9102473498233216,733
+smartseq3_pbmc,0.9,2,Naive/Memory CD4 T,0.9326923076923077,733
+smartseq3_pbmc,0.9,3,Naive/Memory CD4 T,0.9322268326417704,733
+smartseq3_pbmc,0.9,4,Naive/Memory CD4 T,0.9330543933054394,733
+smartseq3_pbmc,1.0,0,Naive/Memory CD4 T,0.9143665958952583,733
+smartseq3_pbmc,1.0,1,Naive/Memory CD4 T,0.9251040221914009,733
+smartseq3_pbmc,1.0,2,Naive/Memory CD4 T,0.8946608946608947,733
+smartseq3_pbmc,1.0,3,Naive/Memory CD4 T,0.9322268326417704,733
+smartseq3_pbmc,1.0,4,Naive/Memory CD4 T,0.9017921146953405,733
+smartseq3_pbmc,0.0,0,Naive/Memory CD8 T,0.9230769230769231,270
+smartseq3_pbmc,0.0,1,Naive/Memory CD8 T,0.9216061185468452,270
+smartseq3_pbmc,0.0,2,Naive/Memory CD8 T,0.9233716475095786,270
+smartseq3_pbmc,0.0,3,Naive/Memory CD8 T,0.9192307692307692,270
+smartseq3_pbmc,0.0,4,Naive/Memory CD8 T,0.9192307692307692,270
+smartseq3_pbmc,0.1,0,Naive/Memory CD8 T,0.9182879377431906,270
+smartseq3_pbmc,0.1,1,Naive/Memory CD8 T,0.918918918918919,270
+smartseq3_pbmc,0.1,2,Naive/Memory CD8 T,0.9136276391554703,270
+smartseq3_pbmc,0.1,3,Naive/Memory CD8 T,0.9115384615384615,270
+smartseq3_pbmc,0.1,4,Naive/Memory CD8 T,0.9147286821705426,270
+smartseq3_pbmc,0.2,0,Naive/Memory CD8 T,0.9147286821705426,270
+smartseq3_pbmc,0.2,1,Naive/Memory CD8 T,0.9221789883268483,270
+smartseq3_pbmc,0.2,2,Naive/Memory CD8 T,0.9168278529980658,270
+smartseq3_pbmc,0.2,3,Naive/Memory CD8 T,0.9051383399209486,270
+smartseq3_pbmc,0.2,4,Naive/Memory CD8 T,0.9221789883268483,270
+smartseq3_pbmc,0.3,0,Naive/Memory CD8 T,0.9094488188976378,270
+smartseq3_pbmc,0.3,1,Naive/Memory CD8 T,0.9137254901960784,270
+smartseq3_pbmc,0.3,2,Naive/Memory CD8 T,0.896,270
+smartseq3_pbmc,0.3,3,Naive/Memory CD8 T,0.896,270
+smartseq3_pbmc,0.3,4,Naive/Memory CD8 T,0.9158512720156555,270
+smartseq3_pbmc,0.4,0,Naive/Memory CD8 T,0.8977955911823647,270
+smartseq3_pbmc,0.4,1,Naive/Memory CD8 T,0.8951612903225806,270
+smartseq3_pbmc,0.4,2,Naive/Memory CD8 T,0.9215686274509803,270
+smartseq3_pbmc,0.4,3,Naive/Memory CD8 T,0.8951612903225806,270
+smartseq3_pbmc,0.4,4,Naive/Memory CD8 T,0.8911290322580645,270
+smartseq3_pbmc,0.5,0,Naive/Memory CD8 T,0.896969696969697,270
+smartseq3_pbmc,0.5,1,Naive/Memory CD8 T,0.8888888888888888,270
+smartseq3_pbmc,0.5,2,Naive/Memory CD8 T,0.9212598425196851,270
+smartseq3_pbmc,0.5,3,Naive/Memory CD8 T,0.8902439024390244,270
+smartseq3_pbmc,0.5,4,Naive/Memory CD8 T,0.9209486166007905,270
+smartseq3_pbmc,0.6,0,Naive/Memory CD8 T,0.9188118811881189,270
+smartseq3_pbmc,0.6,1,Naive/Memory CD8 T,0.905811623246493,270
+smartseq3_pbmc,0.6,2,Naive/Memory CD8 T,0.8788501026694046,270
+smartseq3_pbmc,0.6,3,Naive/Memory CD8 T,0.9014084507042254,270
+smartseq3_pbmc,0.6,4,Naive/Memory CD8 T,0.906187624750499,270
+smartseq3_pbmc,0.7,0,Naive/Memory CD8 T,0.9188118811881189,270
+smartseq3_pbmc,0.7,1,Naive/Memory CD8 T,0.8811475409836066,270
+smartseq3_pbmc,0.7,2,Naive/Memory CD8 T,0.871900826446281,270
+smartseq3_pbmc,0.7,3,Naive/Memory CD8 T,0.8788501026694046,270
+smartseq3_pbmc,0.7,4,Naive/Memory CD8 T,0.871900826446281,270
+smartseq3_pbmc,0.8,0,Naive/Memory CD8 T,0.8695652173913043,270
+smartseq3_pbmc,0.8,1,Naive/Memory CD8 T,0.8811475409836066,270
+smartseq3_pbmc,0.8,2,Naive/Memory CD8 T,0.871900826446281,270
+smartseq3_pbmc,0.8,3,Naive/Memory CD8 T,0.871900826446281,270
+smartseq3_pbmc,0.8,4,Naive/Memory CD8 T,0.8765432098765432,270
+smartseq3_pbmc,0.9,0,Naive/Memory CD8 T,0.9014084507042254,270
+smartseq3_pbmc,0.9,1,Naive/Memory CD8 T,0.8765432098765432,270
+smartseq3_pbmc,0.9,2,Naive/Memory CD8 T,0.8695652173913043,270
+smartseq3_pbmc,0.9,3,Naive/Memory CD8 T,0.9014084507042254,270
+smartseq3_pbmc,0.9,4,Naive/Memory CD8 T,0.8857142857142857,270
+smartseq3_pbmc,1.0,0,Naive/Memory CD8 T,0.8816326530612245,270
+smartseq3_pbmc,1.0,1,Naive/Memory CD8 T,0.8793456032719836,270
+smartseq3_pbmc,1.0,2,Naive/Memory CD8 T,0.8701030927835052,270
+smartseq3_pbmc,1.0,3,Naive/Memory CD8 T,0.8995983935742972,270
+smartseq3_pbmc,1.0,4,Naive/Memory CD8 T,0.8816326530612245,270
+smartseq3_pbmc,0.0,0,Senescent CD4 T,0.78125,172
+smartseq3_pbmc,0.0,1,Senescent CD4 T,0.7764127764127764,172
+smartseq3_pbmc,0.0,2,Senescent CD4 T,0.7745098039215687,172
+smartseq3_pbmc,0.0,3,Senescent CD4 T,0.7810945273631841,172
+smartseq3_pbmc,0.0,4,Senescent CD4 T,0.7769423558897243,172
+smartseq3_pbmc,0.1,0,Senescent CD4 T,0.7715736040609137,172
+smartseq3_pbmc,0.1,1,Senescent CD4 T,0.6652173913043479,172
+smartseq3_pbmc,0.1,2,Senescent CD4 T,0.6521739130434783,172
+smartseq3_pbmc,0.1,3,Senescent CD4 T,0.7660668380462725,172
+smartseq3_pbmc,0.1,4,Senescent CD4 T,0.7688442211055276,172
+smartseq3_pbmc,0.2,0,Senescent CD4 T,0.7654320987654321,172
+smartseq3_pbmc,0.2,1,Senescent CD4 T,0.6623931623931624,172
+smartseq3_pbmc,0.2,2,Senescent CD4 T,0.6579520697167756,172
+smartseq3_pbmc,0.2,3,Senescent CD4 T,0.7655502392344498,172
+smartseq3_pbmc,0.2,4,Senescent CD4 T,0.7746835443037975,172
+smartseq3_pbmc,0.3,0,Senescent CD4 T,0.7704081632653061,172
+smartseq3_pbmc,0.3,1,Senescent CD4 T,0.6385809312638581,172
+smartseq3_pbmc,0.3,2,Senescent CD4 T,0.5608465608465608,172
+smartseq3_pbmc,0.3,3,Senescent CD4 T,0.5150684931506849,172
+smartseq3_pbmc,0.3,4,Senescent CD4 T,0.7707808564231738,172
+smartseq3_pbmc,0.4,0,Senescent CD4 T,0.5670886075949367,172
+smartseq3_pbmc,0.4,1,Senescent CD4 T,0.5402597402597402,172
+smartseq3_pbmc,0.4,2,Senescent CD4 T,0.64,172
+smartseq3_pbmc,0.4,3,Senescent CD4 T,0.5390835579514824,172
+smartseq3_pbmc,0.4,4,Senescent CD4 T,0.5459183673469388,172
+smartseq3_pbmc,0.5,0,Senescent CD4 T,0.6348448687350835,172
+smartseq3_pbmc,0.5,1,Senescent CD4 T,0.5757575757575758,172
+smartseq3_pbmc,0.5,2,Senescent CD4 T,0.6457023060796646,172
+smartseq3_pbmc,0.5,3,Senescent CD4 T,0.5501285347043702,172
+smartseq3_pbmc,0.5,4,Senescent CD4 T,0.7783251231527094,172
+smartseq3_pbmc,0.6,0,Senescent CD4 T,0.7629796839729119,172
+smartseq3_pbmc,0.6,1,Senescent CD4 T,0.505,172
+smartseq3_pbmc,0.6,2,Senescent CD4 T,0.6198547215496368,172
+smartseq3_pbmc,0.6,3,Senescent CD4 T,0.5925925925925926,172
+smartseq3_pbmc,0.6,4,Senescent CD4 T,0.48677248677248675,172
+smartseq3_pbmc,0.7,0,Senescent CD4 T,0.7511520737327189,172
+smartseq3_pbmc,0.7,1,Senescent CD4 T,0.720682302771855,172
+smartseq3_pbmc,0.7,2,Senescent CD4 T,0.6246973365617433,172
+smartseq3_pbmc,0.7,3,Senescent CD4 T,0.6246973365617433,172
+smartseq3_pbmc,0.7,4,Senescent CD4 T,0.6246973365617433,172
+smartseq3_pbmc,0.8,0,Senescent CD4 T,0.6231884057971014,172
+smartseq3_pbmc,0.8,1,Senescent CD4 T,0.7139689578713969,172
+smartseq3_pbmc,0.8,2,Senescent CD4 T,0.7045951859956237,172
+smartseq3_pbmc,0.8,3,Senescent CD4 T,0.6305418719211823,172
+smartseq3_pbmc,0.8,4,Senescent CD4 T,0.6265060240963856,172
+smartseq3_pbmc,0.9,0,Senescent CD4 T,0.7321428571428571,172
+smartseq3_pbmc,0.9,1,Senescent CD4 T,0.6265060240963856,172
+smartseq3_pbmc,0.9,2,Senescent CD4 T,0.6265060240963856,172
+smartseq3_pbmc,0.9,3,Senescent CD4 T,0.7297297297297297,172
+smartseq3_pbmc,0.9,4,Senescent CD4 T,0.721030042918455,172
+smartseq3_pbmc,1.0,0,Senescent CD4 T,0.6265060240963856,172
+smartseq3_pbmc,1.0,1,Senescent CD4 T,0.6384039900249376,172
+smartseq3_pbmc,1.0,2,Senescent CD4 T,0.6198547215496368,172
+smartseq3_pbmc,1.0,3,Senescent CD4 T,0.7322654462242563,172
+smartseq3_pbmc,1.0,4,Senescent CD4 T,0.6198547215496368,172

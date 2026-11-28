@@ -1,0 +1,49 @@
+dataset,source_label,transition,removed_label,added_label,swaps
+smartseq3_pbmc,Cytotoxic T,cross->same,Cytotoxic T cells,Cytotoxic T,225
+smartseq3_pbmc,Cytotoxic T,same->cross,Cytotoxic T,Senescent CD4 T,42
+smartseq3_pbmc,Cytotoxic T,cross->same,Senescent CD4 T,Cytotoxic T,33
+smartseq3_pbmc,Cytotoxic T,cross->same,Effector CD4 T,Cytotoxic T,7
+smartseq3_pbmc,Cytotoxic T,same->cross,Cytotoxic T,Cytotoxic T cells,7
+smartseq3_pbmc,Cytotoxic T,same->cross,Cytotoxic T,Naive/Memory CD4 T,2
+smartseq3_pbmc,Cytotoxic T,same->cross,Cytotoxic T,Naive/Memory CD8 T,2
+smartseq3_pbmc,Cytotoxic T,cross->same,Naive/Memory CD8 T,Cytotoxic T,1
+smartseq3_pbmc,Cytotoxic T cells,same->cross,Cytotoxic T cells,Cytotoxic T,174
+smartseq3_pbmc,Cytotoxic T cells,cross->same,Effector CD4 T,Cytotoxic T cells,73
+smartseq3_pbmc,Cytotoxic T cells,same->cross,Cytotoxic T cells,Effector CD4 T,55
+smartseq3_pbmc,Cytotoxic T cells,cross->same,Cytotoxic T,Cytotoxic T cells,6
+smartseq3_pbmc,Cytotoxic T cells,same->cross,Cytotoxic T cells,Senescent CD4 T,4
+smartseq3_pbmc,Cytotoxic T cells,cross->same,Naive/Memory CD4 T,Cytotoxic T cells,3
+smartseq3_pbmc,Cytotoxic T cells,cross->same,Naive/Memory CD8 T,Cytotoxic T cells,3
+smartseq3_pbmc,Cytotoxic T cells,same->cross,Cytotoxic T cells,Naive/Memory CD4 T,1
+smartseq3_pbmc,Effector CD4 T,cross->same,Naive/Memory CD4 T,Effector CD4 T,467
+smartseq3_pbmc,Effector CD4 T,same->cross,Effector CD4 T,Cytotoxic T cells,104
+smartseq3_pbmc,Effector CD4 T,same->cross,Effector CD4 T,Naive/Memory CD4 T,103
+smartseq3_pbmc,Effector CD4 T,same->cross,Effector CD4 T,Senescent CD4 T,90
+smartseq3_pbmc,Effector CD4 T,cross->same,Naive/Memory CD8 T,Effector CD4 T,63
+smartseq3_pbmc,Effector CD4 T,cross->same,Cytotoxic T cells,Effector CD4 T,33
+smartseq3_pbmc,Effector CD4 T,same->cross,Effector CD4 T,Naive/Memory CD8 T,8
+smartseq3_pbmc,Effector CD4 T,cross->same,Senescent CD4 T,Effector CD4 T,6
+smartseq3_pbmc,Effector CD4 T,same->cross,Effector CD4 T,Cytotoxic T,2
+smartseq3_pbmc,Naive/Memory CD4 T,same->cross,Naive/Memory CD4 T,Effector CD4 T,444
+smartseq3_pbmc,Naive/Memory CD4 T,cross->same,Naive/Memory CD8 T,Naive/Memory CD4 T,350
+smartseq3_pbmc,Naive/Memory CD4 T,same->cross,Naive/Memory CD4 T,Naive/Memory CD8 T,258
+smartseq3_pbmc,Naive/Memory CD4 T,cross->same,Effector CD4 T,Naive/Memory CD4 T,124
+smartseq3_pbmc,Naive/Memory CD4 T,same->cross,Naive/Memory CD4 T,Senescent CD4 T,84
+smartseq3_pbmc,Naive/Memory CD4 T,cross->same,Senescent CD4 T,Naive/Memory CD4 T,7
+smartseq3_pbmc,Naive/Memory CD8 T,same->cross,Naive/Memory CD8 T,Naive/Memory CD4 T,262
+smartseq3_pbmc,Naive/Memory CD8 T,cross->same,Naive/Memory CD4 T,Naive/Memory CD8 T,135
+smartseq3_pbmc,Naive/Memory CD8 T,same->cross,Naive/Memory CD8 T,Senescent CD4 T,62
+smartseq3_pbmc,Naive/Memory CD8 T,same->cross,Naive/Memory CD8 T,Effector CD4 T,24
+smartseq3_pbmc,Naive/Memory CD8 T,cross->same,Senescent CD4 T,Naive/Memory CD8 T,10
+smartseq3_pbmc,Naive/Memory CD8 T,cross->same,Effector CD4 T,Naive/Memory CD8 T,4
+smartseq3_pbmc,Naive/Memory CD8 T,same->cross,Naive/Memory CD8 T,Cytotoxic T cells,1
+smartseq3_pbmc,Senescent CD4 T,cross->same,Naive/Memory CD8 T,Senescent CD4 T,128
+smartseq3_pbmc,Senescent CD4 T,cross->same,Effector CD4 T,Senescent CD4 T,127
+smartseq3_pbmc,Senescent CD4 T,cross->same,Naive/Memory CD4 T,Senescent CD4 T,113
+smartseq3_pbmc,Senescent CD4 T,same->cross,Senescent CD4 T,Cytotoxic T,63
+smartseq3_pbmc,Senescent CD4 T,cross->same,Cytotoxic T,Senescent CD4 T,57
+smartseq3_pbmc,Senescent CD4 T,same->cross,Senescent CD4 T,Naive/Memory CD8 T,29
+smartseq3_pbmc,Senescent CD4 T,same->cross,Senescent CD4 T,Naive/Memory CD4 T,11
+smartseq3_pbmc,Senescent CD4 T,same->cross,Senescent CD4 T,Effector CD4 T,9
+smartseq3_pbmc,Senescent CD4 T,cross->same,Cytotoxic T cells,Senescent CD4 T,7
+smartseq3_pbmc,Senescent CD4 T,same->cross,Senescent CD4 T,Cytotoxic T cells,3

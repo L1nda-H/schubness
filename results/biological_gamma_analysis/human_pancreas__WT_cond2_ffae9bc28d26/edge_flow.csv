@@ -1,0 +1,5 @@
+dataset,source_label,transition,removed_label,added_label,swaps
+human_pancreas__WT_cond2_ffae9bc28d26,PP1,same->cross,PP1,PP2,159
+human_pancreas__WT_cond2_ffae9bc28d26,PP1,cross->same,PP2,PP1,15
+human_pancreas__WT_cond2_ffae9bc28d26,PP2,cross->same,PP1,PP2,340
+human_pancreas__WT_cond2_ffae9bc28d26,PP2,same->cross,PP2,PP1,79

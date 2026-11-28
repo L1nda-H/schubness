@@ -205,3 +205,23 @@ meaningfully help Zhengmix8eq.
 | Mellon/SEACells bone marrow | [GSE200046](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200046) | Types and differentiation; separate CD34-enriched and T-cell-depleted preparations |
 | Mouse pancreatic development | [GSE132188](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132188) | Developmental states/lineages |
 | Human pancreatic differentiation | [GSE180967](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE180967) | Differentiation states/timepoints |
+
+Hao PBMC/CITE-seq — GSE164378
+161,764 cells in the main 3′ dataset, from 8 volunteers at 3 timepoints around vaccination. RNA plus 228 surface-protein measurements. 
+Includes CD4/CD8 T cells, unconventional T cells, B cells, NK cells, monocytes, dendritic cells, and rare progenitor/other populations. 
+The recommended T-cell subset includes naïve, central/effector-memory, cytotoxic, regulatory, proliferating, MAIT, and gamma-delta populations.
+SMART-seq3 T cells — E-MTAB-8735
+The SCA analysis uses 307 cells, rather than the entire accession. 
+Contains CD8, CD4/helper, gamma-delta, and MAIT cells, with cytotoxic and activation-related variation. 
+These identities were assessed using RNA markers.
+Mellon/SEACells bone marrow — GSE200046
+Two preparations: T-cell-depleted bone marrow and CD34-enriched stem/progenitor cells, with paired RNA and chromatin-accessibility measurements. 
+Contains stem/progenitor states and differentiation toward erythroid, B-cell, monocyte, and dendritic lineages. 
+Mellon particularly examines rare intermediate states linking denser populations.
+Mouse pancreatic development — GSE132188
+Pancreatic epithelial cells at E12.5, E13.5, E14.5, and E15.5. 
+Includes endocrine progenitors and developing endocrine populations. 
+Reporter-positive and negative cells were deliberately mixed 50:50 to enrich endocrine progenitors.
+Human pancreatic differentiation — GSE180967
+Stem-cell-derived pancreatic differentiation, comparing wild-type and HHEX-knockout cells. 
+14 samples span definitive endoderm, gut tube, and pancreatic progenitor stages, across two experiments.

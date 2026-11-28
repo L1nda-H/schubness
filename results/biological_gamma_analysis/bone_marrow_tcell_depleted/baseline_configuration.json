@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "settings": {
+    "input": "data/processed/bone_marrow_tcell_depleted.h5ad",
+    "label": "cell_type"
+  },
+  "population_config_sha256": "6b97ea81aee9a4023fa4f5b570e3fccad6131b41ca301bd39b30f7f09f65dcab",
+  "cell_ids_sha256": "8739fe5e97a70e6ba78189175a1e23eb524d6e97ed8f2a520f0e241e1e495ebe",
+  "seed": 0,
+  "repeats": 100,
+  "sample_size": 100,
+  "k": 15,
+  "interval": "2.5\u201397.5 percentiles of balanced subsamples; not a confidence interval",
+  "preprocessing": {
+    "signature": "7185e0c77c920b920afce69d1c290d3e06d7f3a6c6f1e32163d16e4febbe409b",
+    "configuration": {
+      "bytes": 1420164169,
+      "mtime_ns": 1795809982531206312,
+      "options": {
+        "counts_layer": "counts",
+        "drop_unlabeled": false,
+        "filters": [],
+        "label_key": "cell_type",
+        "max_cells": null,
+        "n_comps": 50,
+        "seed": 0
+      },
+      "path": "/home/linda/CS6850/schubness-CS6850-finalproject/data/processed/bone_marrow_tcell_depleted.h5ad",
+      "schema_version": 1
+    }
+  }
+}

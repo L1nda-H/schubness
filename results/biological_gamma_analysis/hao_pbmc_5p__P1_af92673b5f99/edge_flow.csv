@@ -1,0 +1,201 @@
+dataset,source_label,transition,removed_label,added_label,swaps
+hao_pbmc_5p__P1_af92673b5f99,B intermediate,cross->same,B naive,B intermediate,6
+hao_pbmc_5p__P1_af92673b5f99,B intermediate,cross->same,B memory,B intermediate,3
+hao_pbmc_5p__P1_af92673b5f99,B intermediate,same->cross,B intermediate,B naive,3
+hao_pbmc_5p__P1_af92673b5f99,B intermediate,same->cross,B intermediate,CD4 TCM,2
+hao_pbmc_5p__P1_af92673b5f99,B intermediate,same->cross,B intermediate,B memory,1
+hao_pbmc_5p__P1_af92673b5f99,B intermediate,same->cross,B intermediate,HSPC,1
+hao_pbmc_5p__P1_af92673b5f99,B intermediate,same->cross,B intermediate,Treg,1
+hao_pbmc_5p__P1_af92673b5f99,B memory,same->cross,B memory,B naive,17
+hao_pbmc_5p__P1_af92673b5f99,B memory,cross->same,B intermediate,B memory,9
+hao_pbmc_5p__P1_af92673b5f99,B memory,cross->same,B naive,B memory,7
+hao_pbmc_5p__P1_af92673b5f99,B memory,same->cross,B memory,B intermediate,7
+hao_pbmc_5p__P1_af92673b5f99,B memory,same->cross,B memory,Plasmablast,5
+hao_pbmc_5p__P1_af92673b5f99,B memory,same->cross,B memory,CD4 TCM,3
+hao_pbmc_5p__P1_af92673b5f99,B memory,same->cross,B memory,CD14 Mono,2
+hao_pbmc_5p__P1_af92673b5f99,B memory,same->cross,B memory,CD8 TEM,2
+hao_pbmc_5p__P1_af92673b5f99,B memory,cross->same,CD8 TCM,B memory,1
+hao_pbmc_5p__P1_af92673b5f99,B memory,same->cross,B memory,CD4 TEM,1
+hao_pbmc_5p__P1_af92673b5f99,B naive,cross->same,B memory,B naive,30
+hao_pbmc_5p__P1_af92673b5f99,B naive,same->cross,B naive,B memory,10
+hao_pbmc_5p__P1_af92673b5f99,B naive,cross->same,B intermediate,B naive,8
+hao_pbmc_5p__P1_af92673b5f99,B naive,same->cross,B naive,B intermediate,5
+hao_pbmc_5p__P1_af92673b5f99,B naive,same->cross,B naive,Plasmablast,2
+hao_pbmc_5p__P1_af92673b5f99,B naive,same->cross,B naive,CD14 Mono,1
+hao_pbmc_5p__P1_af92673b5f99,B naive,same->cross,B naive,HSPC,1
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,same->cross,CD14 Mono,CD16 Mono,27
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,same->cross,CD14 Mono,cDC2,11
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,cross->same,CD4 TCM,CD14 Mono,8
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,cross->same,cDC2,CD14 Mono,7
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,same->cross,CD14 Mono,CD4 TCM,7
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,cross->same,CD16 Mono,CD14 Mono,5
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,same->cross,CD14 Mono,Treg,5
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,cross->same,B naive,CD14 Mono,4
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,cross->same,CD4 TEM,CD14 Mono,3
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,same->cross,CD14 Mono,B intermediate,3
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,cross->same,CD8 TEM,CD14 Mono,2
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,cross->same,B memory,CD14 Mono,1
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,cross->same,CD4 Naive,CD14 Mono,1
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,cross->same,CD8 Naive,CD14 Mono,1
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,cross->same,CD8 TCM,CD14 Mono,1
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,cross->same,Treg,CD14 Mono,1
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,same->cross,CD14 Mono,CD8 TEM,1
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,same->cross,CD14 Mono,MAIT,1
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,same->cross,CD14 Mono,NK,1
+hao_pbmc_5p__P1_af92673b5f99,CD14 Mono,same->cross,CD14 Mono,Plasmablast,1
+hao_pbmc_5p__P1_af92673b5f99,CD16 Mono,same->cross,CD16 Mono,CD14 Mono,30
+hao_pbmc_5p__P1_af92673b5f99,CD16 Mono,cross->same,CD14 Mono,CD16 Mono,22
+hao_pbmc_5p__P1_af92673b5f99,CD4 CTL,same->cross,CD4 CTL,CD8 TEM,72
+hao_pbmc_5p__P1_af92673b5f99,CD4 CTL,cross->same,CD8 TEM,CD4 CTL,53
+hao_pbmc_5p__P1_af92673b5f99,CD4 CTL,same->cross,CD4 CTL,CD4 TEM,9
+hao_pbmc_5p__P1_af92673b5f99,CD4 CTL,cross->same,CD4 TEM,CD4 CTL,8
+hao_pbmc_5p__P1_af92673b5f99,CD4 CTL,cross->same,CD8 TCM,CD4 CTL,8
+hao_pbmc_5p__P1_af92673b5f99,CD4 CTL,cross->same,CD4 TCM,CD4 CTL,7
+hao_pbmc_5p__P1_af92673b5f99,CD4 CTL,same->cross,CD4 CTL,CD4 TCM,6
+hao_pbmc_5p__P1_af92673b5f99,CD4 CTL,same->cross,CD4 CTL,NK,6
+hao_pbmc_5p__P1_af92673b5f99,CD4 CTL,same->cross,CD4 CTL,CD8 TCM,3
+hao_pbmc_5p__P1_af92673b5f99,CD4 CTL,cross->same,NK,CD4 CTL,1
+hao_pbmc_5p__P1_af92673b5f99,CD4 Naive,cross->same,CD8 Naive,CD4 Naive,144
+hao_pbmc_5p__P1_af92673b5f99,CD4 Naive,same->cross,CD4 Naive,CD4 TCM,130
+hao_pbmc_5p__P1_af92673b5f99,CD4 Naive,same->cross,CD4 Naive,CD8 Naive,101
+hao_pbmc_5p__P1_af92673b5f99,CD4 Naive,cross->same,CD4 TCM,CD4 Naive,70
+hao_pbmc_5p__P1_af92673b5f99,CD4 Naive,same->cross,CD4 Naive,Treg,58
+hao_pbmc_5p__P1_af92673b5f99,CD4 Naive,cross->same,Treg,CD4 Naive,13
+hao_pbmc_5p__P1_af92673b5f99,CD4 Naive,same->cross,CD4 Naive,CD8 TCM,7
+hao_pbmc_5p__P1_af92673b5f99,CD4 Naive,same->cross,CD4 Naive,Eryth,5
+hao_pbmc_5p__P1_af92673b5f99,CD4 Naive,same->cross,CD4 Naive,dnT,3
+hao_pbmc_5p__P1_af92673b5f99,CD4 Naive,same->cross,CD4 Naive,CD4 TEM,2
+hao_pbmc_5p__P1_af92673b5f99,CD4 Naive,same->cross,CD4 Naive,CD8 TEM,2
+hao_pbmc_5p__P1_af92673b5f99,CD4 Naive,same->cross,CD4 Naive,gdT,1
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,cross->same,CD4 Naive,CD4 TCM,301
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,same->cross,CD4 TCM,CD4 TEM,153
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,same->cross,CD4 TCM,Treg,145
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,same->cross,CD4 TCM,CD4 Naive,120
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,same->cross,CD4 TCM,CD8 TEM,80
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,cross->same,Treg,CD4 TCM,51
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,same->cross,CD4 TCM,CD8 TCM,45
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,cross->same,CD4 TEM,CD4 TCM,32
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,cross->same,CD8 Naive,CD4 TCM,29
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,cross->same,CD8 TEM,CD4 TCM,25
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,cross->same,CD8 TCM,CD4 TCM,15
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,same->cross,CD4 TCM,CD4 CTL,10
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,same->cross,CD4 TCM,CD8 Naive,8
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,same->cross,CD4 TCM,NK,4
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,same->cross,CD4 TCM,gdT,4
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,cross->same,B intermediate,CD4 TCM,2
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,cross->same,CD4 CTL,CD4 TCM,2
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,cross->same,NK,CD4 TCM,2
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,same->cross,CD4 TCM,B memory,2
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,cross->same,MAIT,CD4 TCM,1
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,cross->same,Plasmablast,CD4 TCM,1
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,cross->same,gdT,CD4 TCM,1
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,same->cross,CD4 TCM,B intermediate,1
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,same->cross,CD4 TCM,CD14 Mono,1
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,same->cross,CD4 TCM,HSPC,1
+hao_pbmc_5p__P1_af92673b5f99,CD4 TCM,same->cross,CD4 TCM,Proliferating,1
+hao_pbmc_5p__P1_af92673b5f99,CD4 TEM,cross->same,CD4 TCM,CD4 TEM,76
+hao_pbmc_5p__P1_af92673b5f99,CD4 TEM,same->cross,CD4 TEM,CD8 TEM,23
+hao_pbmc_5p__P1_af92673b5f99,CD4 TEM,same->cross,CD4 TEM,CD4 TCM,20
+hao_pbmc_5p__P1_af92673b5f99,CD4 TEM,cross->same,CD8 TCM,CD4 TEM,16
+hao_pbmc_5p__P1_af92673b5f99,CD4 TEM,same->cross,CD4 TEM,CD8 TCM,9
+hao_pbmc_5p__P1_af92673b5f99,CD4 TEM,same->cross,CD4 TEM,CD4 CTL,5
+hao_pbmc_5p__P1_af92673b5f99,CD4 TEM,cross->same,CD8 TEM,CD4 TEM,4
+hao_pbmc_5p__P1_af92673b5f99,CD4 TEM,cross->same,CD4 CTL,CD4 TEM,3
+hao_pbmc_5p__P1_af92673b5f99,CD4 TEM,cross->same,Treg,CD4 TEM,2
+hao_pbmc_5p__P1_af92673b5f99,CD4 TEM,same->cross,CD4 TEM,MAIT,2
+hao_pbmc_5p__P1_af92673b5f99,CD4 TEM,cross->same,CD4 Naive,CD4 TEM,1
+hao_pbmc_5p__P1_af92673b5f99,CD4 TEM,same->cross,CD4 TEM,CD4 Naive,1
+hao_pbmc_5p__P1_af92673b5f99,CD4 TEM,same->cross,CD4 TEM,Treg,1
+hao_pbmc_5p__P1_af92673b5f99,CD8 Naive,cross->same,CD4 Naive,CD8 Naive,133
+hao_pbmc_5p__P1_af92673b5f99,CD8 Naive,same->cross,CD8 Naive,CD4 Naive,113
+hao_pbmc_5p__P1_af92673b5f99,CD8 Naive,same->cross,CD8 Naive,CD4 TCM,9
+hao_pbmc_5p__P1_af92673b5f99,CD8 Naive,same->cross,CD8 Naive,Treg,9
+hao_pbmc_5p__P1_af92673b5f99,CD8 Naive,cross->same,Treg,CD8 Naive,8
+hao_pbmc_5p__P1_af92673b5f99,CD8 Naive,same->cross,CD8 Naive,CD8 TCM,8
+hao_pbmc_5p__P1_af92673b5f99,CD8 Naive,cross->same,CD4 TCM,CD8 Naive,5
+hao_pbmc_5p__P1_af92673b5f99,CD8 Naive,same->cross,CD8 Naive,CD4 TEM,4
+hao_pbmc_5p__P1_af92673b5f99,CD8 Naive,same->cross,CD8 Naive,CD8 TEM,3
+hao_pbmc_5p__P1_af92673b5f99,CD8 Naive,cross->same,CD8 TCM,CD8 Naive,2
+hao_pbmc_5p__P1_af92673b5f99,CD8 Naive,cross->same,gdT,CD8 Naive,1
+hao_pbmc_5p__P1_af92673b5f99,CD8 Naive,same->cross,CD8 Naive,dnT,1
+hao_pbmc_5p__P1_af92673b5f99,CD8 Naive,same->cross,CD8 Naive,gdT,1
+hao_pbmc_5p__P1_af92673b5f99,CD8 TCM,cross->same,CD4 TCM,CD8 TCM,31
+hao_pbmc_5p__P1_af92673b5f99,CD8 TCM,same->cross,CD8 TCM,CD8 TEM,26
+hao_pbmc_5p__P1_af92673b5f99,CD8 TCM,cross->same,CD4 TEM,CD8 TCM,9
+hao_pbmc_5p__P1_af92673b5f99,CD8 TCM,same->cross,CD8 TCM,CD4 TEM,6
+hao_pbmc_5p__P1_af92673b5f99,CD8 TCM,cross->same,CD8 Naive,CD8 TCM,5
+hao_pbmc_5p__P1_af92673b5f99,CD8 TCM,same->cross,CD8 TCM,CD4 TCM,5
+hao_pbmc_5p__P1_af92673b5f99,CD8 TCM,same->cross,CD8 TCM,gdT,3
+hao_pbmc_5p__P1_af92673b5f99,CD8 TCM,cross->same,CD4 Naive,CD8 TCM,2
+hao_pbmc_5p__P1_af92673b5f99,CD8 TCM,cross->same,CD8 TEM,CD8 TCM,2
+hao_pbmc_5p__P1_af92673b5f99,CD8 TCM,cross->same,CD4 CTL,CD8 TCM,1
+hao_pbmc_5p__P1_af92673b5f99,CD8 TCM,cross->same,Treg,CD8 TCM,1
+hao_pbmc_5p__P1_af92673b5f99,CD8 TCM,cross->same,gdT,CD8 TCM,1
+hao_pbmc_5p__P1_af92673b5f99,CD8 TCM,same->cross,CD8 TCM,Treg,1
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,cross->same,CD8 TCM,CD8 TEM,139
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,cross->same,CD4 CTL,CD8 TEM,131
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,same->cross,CD8 TEM,NK,88
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,same->cross,CD8 TEM,CD4 CTL,69
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,cross->same,CD4 TCM,CD8 TEM,62
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,cross->same,CD4 TEM,CD8 TEM,40
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,same->cross,CD8 TEM,CD4 TCM,24
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,cross->same,NK,CD8 TEM,15
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,same->cross,CD8 TEM,Treg,15
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,same->cross,CD8 TEM,CD4 TEM,14
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,cross->same,CD8 Naive,CD8 TEM,12
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,cross->same,CD4 Naive,CD8 TEM,9
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,cross->same,Treg,CD8 TEM,6
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,cross->same,dnT,CD8 TEM,3
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,same->cross,CD8 TEM,CD14 Mono,2
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,cross->same,gdT,CD8 TEM,1
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,same->cross,CD8 TEM,CD8 TCM,1
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,same->cross,CD8 TEM,HSPC,1
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,same->cross,CD8 TEM,MAIT,1
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,same->cross,CD8 TEM,Plasmablast,1
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,same->cross,CD8 TEM,Proliferating,1
+hao_pbmc_5p__P1_af92673b5f99,CD8 TEM,same->cross,CD8 TEM,dnT,1
+hao_pbmc_5p__P1_af92673b5f99,HSPC,same->cross,HSPC,Plasmablast,3
+hao_pbmc_5p__P1_af92673b5f99,HSPC,cross->same,CD4 Naive,HSPC,1
+hao_pbmc_5p__P1_af92673b5f99,NK,cross->same,CD8 TEM,NK,176
+hao_pbmc_5p__P1_af92673b5f99,NK,same->cross,NK,CD8 TEM,40
+hao_pbmc_5p__P1_af92673b5f99,NK,cross->same,CD4 CTL,NK,25
+hao_pbmc_5p__P1_af92673b5f99,NK,same->cross,NK,CD4 CTL,7
+hao_pbmc_5p__P1_af92673b5f99,NK,same->cross,NK,CD4 TCM,5
+hao_pbmc_5p__P1_af92673b5f99,NK,same->cross,NK,Proliferating,5
+hao_pbmc_5p__P1_af92673b5f99,NK,same->cross,NK,Treg,4
+hao_pbmc_5p__P1_af92673b5f99,NK,cross->same,CD4 TCM,NK,3
+hao_pbmc_5p__P1_af92673b5f99,NK,cross->same,CD8 TCM,NK,2
+hao_pbmc_5p__P1_af92673b5f99,NK,same->cross,NK,CD4 Naive,2
+hao_pbmc_5p__P1_af92673b5f99,NK,cross->same,CD8 Naive,NK,1
+hao_pbmc_5p__P1_af92673b5f99,NK,cross->same,Eryth,NK,1
+hao_pbmc_5p__P1_af92673b5f99,NK,cross->same,Treg,NK,1
+hao_pbmc_5p__P1_af92673b5f99,NK,same->cross,NK,MAIT,1
+hao_pbmc_5p__P1_af92673b5f99,NK,same->cross,NK,Plasmablast,1
+hao_pbmc_5p__P1_af92673b5f99,Plasmablast,cross->same,B intermediate,Plasmablast,1
+hao_pbmc_5p__P1_af92673b5f99,Platelet,cross->same,CD4 TCM,Platelet,1
+hao_pbmc_5p__P1_af92673b5f99,Treg,cross->same,CD4 TCM,Treg,91
+hao_pbmc_5p__P1_af92673b5f99,Treg,cross->same,CD4 Naive,Treg,36
+hao_pbmc_5p__P1_af92673b5f99,Treg,same->cross,Treg,CD4 TCM,25
+hao_pbmc_5p__P1_af92673b5f99,Treg,same->cross,Treg,CD4 Naive,8
+hao_pbmc_5p__P1_af92673b5f99,Treg,same->cross,Treg,CD8 TEM,7
+hao_pbmc_5p__P1_af92673b5f99,Treg,cross->same,CD4 TEM,Treg,6
+hao_pbmc_5p__P1_af92673b5f99,Treg,cross->same,CD8 Naive,Treg,4
+hao_pbmc_5p__P1_af92673b5f99,Treg,cross->same,CD8 TEM,Treg,4
+hao_pbmc_5p__P1_af92673b5f99,Treg,same->cross,Treg,CD4 TEM,4
+hao_pbmc_5p__P1_af92673b5f99,Treg,same->cross,Treg,CD8 Naive,4
+hao_pbmc_5p__P1_af92673b5f99,Treg,cross->same,CD4 CTL,Treg,1
+hao_pbmc_5p__P1_af92673b5f99,Treg,cross->same,CD8 TCM,Treg,1
+hao_pbmc_5p__P1_af92673b5f99,Treg,cross->same,NK,Treg,1
+hao_pbmc_5p__P1_af92673b5f99,Treg,cross->same,gdT,Treg,1
+hao_pbmc_5p__P1_af92673b5f99,cDC2,same->cross,cDC2,CD14 Mono,15
+hao_pbmc_5p__P1_af92673b5f99,cDC2,cross->same,CD14 Mono,cDC2,12
+hao_pbmc_5p__P1_af92673b5f99,cDC2,same->cross,cDC2,pDC,3
+hao_pbmc_5p__P1_af92673b5f99,cDC2,same->cross,cDC2,B intermediate,2
+hao_pbmc_5p__P1_af92673b5f99,cDC2,same->cross,cDC2,CD16 Mono,1
+hao_pbmc_5p__P1_af92673b5f99,cDC2,same->cross,cDC2,CD4 TCM,1
+hao_pbmc_5p__P1_af92673b5f99,gdT,cross->same,CD4 CTL,gdT,1
+hao_pbmc_5p__P1_af92673b5f99,gdT,cross->same,CD8 TCM,gdT,1
+hao_pbmc_5p__P1_af92673b5f99,pDC,cross->same,HSPC,pDC,2
+hao_pbmc_5p__P1_af92673b5f99,pDC,cross->same,B intermediate,pDC,1
+hao_pbmc_5p__P1_af92673b5f99,pDC,cross->same,CD14 Mono,pDC,1
+hao_pbmc_5p__P1_af92673b5f99,pDC,cross->same,cDC2,pDC,1
