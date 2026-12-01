@@ -29,3 +29,4 @@ Scripts/python/results
 /results/biological_gamma*/**/edge_events.csv
 /results/biological_gamma*/**/*.npz
 /results/biological_gamma*/**/*.npy
+.venv/

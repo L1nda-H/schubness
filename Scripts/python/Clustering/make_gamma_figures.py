@@ -59,6 +59,10 @@ POP_NAMES = {
     "v6.5 mouse 2i+LIF": "2i+LIF",
     "v6.5 mouse serum+LIF": "serum+LIF",
     "Dgcr8 knockout mouse serum+LIF": "Dgcr8 KO serum+LIF",
+    "cd4.t.helper": "CD4 helper T",
+    "cd56.nk": "CD56 NK",
+    "memory.t": "Memory T",
+    "naive.t": "Naive T",
 }
 POP_COLOR = {p: SERIES[i] for i, p in enumerate(ZHENG_POPS)}
 KUMAR_POPS = ["v6.5 mouse 2i+LIF", "v6.5 mouse serum+LIF", "Dgcr8 knockout mouse serum+LIF"]

@@ -1,0 +1,10 @@
+# Python 3.12 environment for the gamma next-steps scripts (see GAMMA_CONNECTIVITY.md).
+# requirements.txt is the older Python 3.7 stack for the original benchmark.
+leidenalg==0.12.0
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.2
+python-igraph==1.0.0
+scikit-learn==1.9.1
+scipy==1.18.1
+umap-learn==0.6.0

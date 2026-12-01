@@ -33,6 +33,31 @@ def _partition(graph, resolution, seed):
     return np.asarray(part.membership)
 
 
+def fixed_k_membership(graph, target, seed, low=1e-3, high=10.0, max_iter=40):
+    """Bisect the resolution until Leiden returns ``target`` clusters.
+
+    Returns (membership, resolution, hit_target). If the target is never hit
+    exactly, the partition whose cluster count was closest is returned.
+    """
+    lo, hi = np.log(low), np.log(high)
+    best = None
+    for _ in range(max_iter):
+        mid = 0.5 * (lo + hi)
+        membership = _partition(graph, float(np.exp(mid)), seed)
+        found = len(np.unique(membership))
+        gap = abs(found - target)
+        if best is None or gap < best[0]:
+            best = (gap, membership, float(np.exp(mid)))
+        if found == target:
+            break
+        if found > target:
+            hi = mid
+        else:
+            lo = mid
+    gap, membership, resolution = best
+    return membership, resolution, bool(gap == 0)
+
+
 def population_f1(labels, membership):
     """Best-match F1 of each reference population against the clusters."""
     labels = np.asarray(labels)
@@ -62,22 +87,8 @@ def leiden_fixed_k(neighbours, labels, seeds=(0, 1, 2, 3, 4), n_clusters=None,
     graph = union_graph(neighbours)
     rows = []
     for seed in seeds:
-        lo, hi = np.log(low), np.log(high)
-        best = None
-        for _ in range(max_iter):
-            mid = 0.5 * (lo + hi)
-            membership = _partition(graph, float(np.exp(mid)), seed)
-            found = len(np.unique(membership))
-            gap = abs(found - target)
-            if best is None or gap < best[0]:
-                best = (gap, membership, float(np.exp(mid)))
-            if found == target:
-                break
-            if found > target:
-                hi = mid
-            else:
-                lo = mid
-        _, membership, resolution = best
+        membership, resolution, hit = fixed_k_membership(
+            graph, target, seed, low=low, high=high, max_iter=max_iter)
         extra = {}
         if per_population:
             extra = {
@@ -89,7 +100,7 @@ def leiden_fixed_k(neighbours, labels, seeds=(0, 1, 2, 3, 4), n_clusters=None,
                 "seed": int(seed),
                 "resolution": resolution,
                 "n_clusters": int(len(np.unique(membership))),
-                "hit_target": bool(best[0] == 0),
+                "hit_target": hit,
                 "ari": adjusted_rand_score(labels, membership),
                 "ami": adjusted_mutual_info_score(
                     labels, membership, average_method="arithmetic"

@@ -98,6 +98,7 @@ each dataset (`pca_input.npz`, `candidate_pool.npz`, `edge_events.csv`).
 | `Scripts/python/Clustering/gamma_simulations.py` | Controlled 50-D Gaussian simulations (size x density factorial; density-gradient population) |
 | `Scripts/python/Clustering/gamma_umap_cpu.py` | CPU UMAP of each D_gamma kNN graph (replaces the CUDA-only module) |
 | `Scripts/python/Clustering/make_gamma_figures.py` | All figures in `results/gamma_next_steps/figures` |
+| `Scripts/python/Clustering/gamma_cluster_viz.py` | 2D cluster views for every dataset: fixed-K Leiden clusters and misassigned cells on each γ's UMAP (fig10), and cluster changes on the shared γ = 0 layout (fig11); per-cell assignments in `results/gamma_next_steps/clusters`. Computes any missing UMAPs. |
 
 Full reproduction, from the repository root:
 
@@ -117,11 +118,20 @@ python Scripts/python/Clustering/gamma_simulations.py results/gamma_next_steps/s
 python Scripts/python/Clustering/gamma_umap_cpu.py results/gamma_next_steps/experiment \
   results/gamma_next_steps/umap --datasets Kumar Zhengmix4eq Zhengmix4uneq
 python Scripts/python/Clustering/make_gamma_figures.py results/gamma_next_steps
+python Scripts/python/Clustering/gamma_cluster_viz.py results/gamma_next_steps
 ```
 
 These were run with Python 3.12 (numpy 2, scanpy 1.12, leidenalg, umap-learn)
-rather than the 3.7 conda environment; the gamma-connectivity numbers match
-the original run to about three decimals.
+rather than the 3.7 conda environment. The figure and cluster-visualization
+scripts need only the packages in `requirements-gamma.txt`:
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/pip install -r requirements-gamma.txt
+```
+
+The gamma-connectivity numbers match the original 3.7 run to about three
+decimals.
 
 ## Standardized biological datasets
 
