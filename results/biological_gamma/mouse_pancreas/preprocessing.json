@@ -1,0 +1,18 @@
+{
+  "signature": "84aa7b87608ce406e9589630d724db518ac79d5f8399ddd81be7b3e1bea123b0",
+  "configuration": {
+    "bytes": 664099633,
+    "mtime_ns": 1795809985413517762,
+    "options": {
+      "counts_layer": "counts",
+      "drop_unlabeled": false,
+      "filters": [],
+      "label_key": "cell_type",
+      "max_cells": null,
+      "n_comps": 50,
+      "seed": 0
+    },
+    "path": "/home/linda/CS6850/schubness-CS6850-finalproject/data/processed/mouse_pancreas.h5ad",
+    "schema_version": 1
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "settings": {
+    "input": "data/processed/hao_pbmc_3p.h5ad",
+    "label": "subtype",
+    "analyze_separately_by": [
+      "donor"
+    ],
+    "exclude_labels": [
+      "Doublet"
+    ],
+    "filters": {
+      "timepoint": [
+        "0"
+      ]
+    }
+  },
+  "population_config_sha256": "6b97ea81aee9a4023fa4f5b570e3fccad6131b41ca301bd39b30f7f09f65dcab",
+  "cell_ids_sha256": "e72e25ced12cc244a95a117d3d0104142899d927cba5bbb0875984ecf0f6048b",
+  "seed": 0,
+  "repeats": 100,
+  "sample_size": 100,
+  "k": 15,
+  "interval": "2.5\u201397.5 percentiles of balanced subsamples; not a confidence interval",
+  "preprocessing": {
+    "signature": "ed643ff19a824cbd7dd179688b9f113837ba4518776377aa8512ad92163d1188",
+    "configuration": {
+      "bytes": 934184312,
+      "mtime_ns": 1795809983453872583,
+      "options": {
+        "counts_layer": "counts",
+        "drop_unlabeled": false,
+        "exclude_labels": [
+          "Doublet"
+        ],
+        "filters": [
+          "timepoint=0",
+          "donor=P4"
+        ],
+        "label_key": "subtype",
+        "max_cells": null,
+        "n_comps": 50,
+        "seed": 0
+      },
+      "path": "/home/linda/CS6850/schubness-CS6850-finalproject/data/processed/hao_pbmc_3p.h5ad",
+      "schema_version": 1
+    }
+  }
+}

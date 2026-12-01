@@ -1,0 +1,24 @@
+{
+  "signature": "3509ad0012a1ca0f53d04c4498f1e5acd9dc3384d8536b48a5d0ea1faafdc2a7",
+  "configuration": {
+    "bytes": 934184312,
+    "mtime_ns": 1795809983453872583,
+    "options": {
+      "counts_layer": "counts",
+      "drop_unlabeled": false,
+      "exclude_labels": [
+        "Doublet"
+      ],
+      "filters": [
+        "timepoint=0",
+        "donor=P8"
+      ],
+      "label_key": "subtype",
+      "max_cells": null,
+      "n_comps": 50,
+      "seed": 0
+    },
+    "path": "/home/linda/CS6850/schubness-CS6850-finalproject/data/processed/hao_pbmc_3p.h5ad",
+    "schema_version": 1
+  }
+}

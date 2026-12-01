@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "settings": {
+    "input": "data/processed/human_pancreas.h5ad",
+    "label": "cell_state",
+    "analyze_separately_by": [
+      "HHEX status",
+      "growing condition"
+    ],
+    "filters": {
+      "passed QC": [
+        "True"
+      ],
+      "HHEX status": [
+        "WT",
+        "HHEX KO"
+      ],
+      "growing condition": [
+        "cond1",
+        "cond2"
+      ]
+    }
+  },
+  "population_config_sha256": "6b97ea81aee9a4023fa4f5b570e3fccad6131b41ca301bd39b30f7f09f65dcab",
+  "cell_ids_sha256": "bfd976eb6289a173e8979a9436ba7b369810c4955151ef340b7ff3006e87a894",
+  "seed": 0,
+  "repeats": 100,
+  "sample_size": 100,
+  "k": 15,
+  "interval": "2.5\u201397.5 percentiles of balanced subsamples; not a confidence interval",
+  "preprocessing": {
+    "signature": "726e36c453b335582a7137ec978c1b781453ec436f694d0ca6dedfb8d33ac7ee",
+    "configuration": {
+      "bytes": 531926192,
+      "mtime_ns": 1795809984156078773,
+      "options": {
+        "counts_layer": "counts",
+        "drop_unlabeled": false,
+        "filters": [
+          "passed QC=True",
+          "HHEX status=WT",
+          "growing condition=cond2"
+        ],
+        "label_key": "cell_state",
+        "max_cells": null,
+        "n_comps": 50,
+        "seed": 0
+      },
+      "path": "/home/linda/CS6850/schubness-CS6850-finalproject/data/processed/human_pancreas.h5ad",
+      "schema_version": 1
+    }
+  }
+}

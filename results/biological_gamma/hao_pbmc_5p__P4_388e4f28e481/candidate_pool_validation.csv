@@ -1,0 +1,12 @@
+dataset,gamma,query_scope,sampled_queries,mean_neighbor_recall,exact_set_fraction,minimum_neighbor_recall
+hao_pbmc_5p__P4_388e4f28e481,0.0,sample,200,1.0,1.0,1.0
+hao_pbmc_5p__P4_388e4f28e481,0.1,sample,200,1.0,1.0,1.0
+hao_pbmc_5p__P4_388e4f28e481,0.2,sample,200,1.0,1.0,1.0
+hao_pbmc_5p__P4_388e4f28e481,0.3,sample,200,1.0,1.0,1.0
+hao_pbmc_5p__P4_388e4f28e481,0.4,sample,200,0.9993333333333334,0.99,0.9333333333333333
+hao_pbmc_5p__P4_388e4f28e481,0.5,sample,200,0.9983333333333333,0.985,0.8
+hao_pbmc_5p__P4_388e4f28e481,0.6,sample,200,0.998,0.98,0.8
+hao_pbmc_5p__P4_388e4f28e481,0.7,sample,200,0.9946666666666667,0.955,0.6666666666666666
+hao_pbmc_5p__P4_388e4f28e481,0.8,sample,200,0.988,0.885,0.6666666666666666
+hao_pbmc_5p__P4_388e4f28e481,0.9,sample,200,0.9796666666666667,0.835,0.5333333333333333
+hao_pbmc_5p__P4_388e4f28e481,1.0,sample,200,0.9693333333333334,0.77,0.4666666666666667

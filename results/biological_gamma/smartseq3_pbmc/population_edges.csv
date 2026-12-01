@@ -1,0 +1,392 @@
+dataset,source_label,target_label,edge_count,source_fraction,gamma
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T,1093,0.6336231884057971,0.0
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T cells,491,0.2846376811594203,0.0
+smartseq3_pbmc,Cytotoxic T,Effector CD4 T,15,0.008695652173913044,0.0
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD4 T,1,0.0005797101449275362,0.0
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD8 T,4,0.002318840579710145,0.0
+smartseq3_pbmc,Cytotoxic T,Senescent CD4 T,121,0.07014492753623189,0.0
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T,57,0.012377850162866449,0.0
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T cells,4267,0.9266015200868621,0.0
+smartseq3_pbmc,Cytotoxic T cells,Effector CD4 T,228,0.049511400651465795,0.0
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD4 T,13,0.0028230184581976114,0.0
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD8 T,25,0.0054288816503800215,0.0
+smartseq3_pbmc,Cytotoxic T cells,Senescent CD4 T,15,0.003257328990228013,0.0
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T,2,0.0003864734299516908,0.0
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T cells,150,0.028985507246376812,0.0
+smartseq3_pbmc,Effector CD4 T,Effector CD4 T,3728,0.7203864734299517,0.0
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD4 T,1134,0.21913043478260869,0.0
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD8 T,117,0.022608695652173914,0.0
+smartseq3_pbmc,Effector CD4 T,Senescent CD4 T,44,0.008502415458937198,0.0
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T,9,0.0008185538881309686,0.0
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T cells,9,0.0008185538881309686,0.0
+smartseq3_pbmc,Naive/Memory CD4 T,Effector CD4 T,410,0.03728967712596635,0.0
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD4 T,9854,0.8962255570713961,0.0
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD8 T,641,0.05829922692132788,0.0
+smartseq3_pbmc,Naive/Memory CD4 T,Senescent CD4 T,72,0.006548431105047749,0.0
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T,3,0.0007407407407407407,0.0
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T cells,3,0.0007407407407407407,0.0
+smartseq3_pbmc,Naive/Memory CD8 T,Effector CD4 T,17,0.004197530864197531,0.0
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD4 T,468,0.11555555555555555,0.0
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD8 T,3482,0.8597530864197531,0.0
+smartseq3_pbmc,Naive/Memory CD8 T,Senescent CD4 T,77,0.019012345679012346,0.0
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T,136,0.05271317829457364,0.0
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T cells,15,0.005813953488372093,0.0
+smartseq3_pbmc,Senescent CD4 T,Effector CD4 T,298,0.11550387596899225,0.0
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD4 T,337,0.13062015503875968,0.0
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD8 T,268,0.10387596899224806,0.0
+smartseq3_pbmc,Senescent CD4 T,Senescent CD4 T,1526,0.5914728682170542,0.0
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T,1124,0.6515942028985507,0.1
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T cells,460,0.26666666666666666,0.1
+smartseq3_pbmc,Cytotoxic T,Effector CD4 T,13,0.007536231884057971,0.1
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD4 T,1,0.0005797101449275362,0.1
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD8 T,3,0.0017391304347826088,0.1
+smartseq3_pbmc,Cytotoxic T,Senescent CD4 T,124,0.07188405797101449,0.1
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T,70,0.01520086862106406,0.1
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T cells,4259,0.9248642779587405,0.1
+smartseq3_pbmc,Cytotoxic T cells,Effector CD4 T,225,0.048859934853420196,0.1
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD4 T,13,0.0028230184581976114,0.1
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD8 T,23,0.00499457111834962,0.1
+smartseq3_pbmc,Cytotoxic T cells,Senescent CD4 T,15,0.003257328990228013,0.1
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T,3,0.0005797101449275362,0.1
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T cells,159,0.03072463768115942,0.1
+smartseq3_pbmc,Effector CD4 T,Effector CD4 T,3755,0.7256038647342995,0.1
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD4 T,1101,0.2127536231884058,0.1
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD8 T,106,0.020483091787439612,0.1
+smartseq3_pbmc,Effector CD4 T,Senescent CD4 T,51,0.009855072463768115,0.1
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T,9,0.0008185538881309686,0.1
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T cells,9,0.0008185538881309686,0.1
+smartseq3_pbmc,Naive/Memory CD4 T,Effector CD4 T,444,0.040381991814461116,0.1
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD4 T,9838,0.8947703501591633,0.1
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD8 T,616,0.056025466120964075,0.1
+smartseq3_pbmc,Naive/Memory CD4 T,Senescent CD4 T,79,0.007185084129149613,0.1
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T,3,0.0007407407407407407,0.1
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T cells,3,0.0007407407407407407,0.1
+smartseq3_pbmc,Naive/Memory CD8 T,Effector CD4 T,19,0.004691358024691358,0.1
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD4 T,475,0.11728395061728394,0.1
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD8 T,3466,0.8558024691358025,0.1
+smartseq3_pbmc,Naive/Memory CD8 T,Senescent CD4 T,84,0.02074074074074074,0.1
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T,143,0.05542635658914729,0.1
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T cells,13,0.0050387596899224806,0.1
+smartseq3_pbmc,Senescent CD4 T,Effector CD4 T,285,0.11046511627906977,0.1
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD4 T,314,0.12170542635658915,0.1
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD8 T,258,0.1,0.1
+smartseq3_pbmc,Senescent CD4 T,Senescent CD4 T,1567,0.6073643410852713,0.1
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T,1145,0.663768115942029,0.2
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T cells,440,0.25507246376811593,0.2
+smartseq3_pbmc,Cytotoxic T,Effector CD4 T,13,0.007536231884057971,0.2
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD4 T,1,0.0005797101449275362,0.2
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD8 T,3,0.0017391304347826088,0.2
+smartseq3_pbmc,Cytotoxic T,Senescent CD4 T,123,0.07130434782608695,0.2
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T,83,0.018023887079261672,0.2
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T cells,4248,0.9224755700325733,0.2
+smartseq3_pbmc,Cytotoxic T cells,Effector CD4 T,227,0.049294245385450595,0.2
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD4 T,14,0.0030401737242128123,0.2
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD8 T,20,0.004343105320304018,0.2
+smartseq3_pbmc,Cytotoxic T cells,Senescent CD4 T,13,0.0028230184581976114,0.2
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T,3,0.0005797101449275362,0.2
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T cells,169,0.03265700483091787,0.2
+smartseq3_pbmc,Effector CD4 T,Effector CD4 T,3786,0.7315942028985507,0.2
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD4 T,1060,0.20483091787439614,0.2
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD8 T,100,0.01932367149758454,0.2
+smartseq3_pbmc,Effector CD4 T,Senescent CD4 T,57,0.011014492753623189,0.2
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T,11,0.0010004547521600727,0.2
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T cells,9,0.0008185538881309686,0.2
+smartseq3_pbmc,Naive/Memory CD4 T,Effector CD4 T,472,0.04292860391086858,0.2
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD4 T,9822,0.8933151432469304,0.2
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD8 T,594,0.05402455661664393,0.2
+smartseq3_pbmc,Naive/Memory CD4 T,Senescent CD4 T,87,0.00791268758526603,0.2
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T,5,0.0012345679012345679,0.2
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T cells,3,0.0007407407407407407,0.2
+smartseq3_pbmc,Naive/Memory CD8 T,Effector CD4 T,21,0.005185185185185185,0.2
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD4 T,480,0.11851851851851852,0.2
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD8 T,3451,0.8520987654320987,0.2
+smartseq3_pbmc,Naive/Memory CD8 T,Senescent CD4 T,90,0.022222222222222223,0.2
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T,144,0.05581395348837209,0.2
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T cells,13,0.0050387596899224806,0.2
+smartseq3_pbmc,Senescent CD4 T,Effector CD4 T,277,0.10736434108527132,0.2
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD4 T,294,0.11395348837209303,0.2
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD8 T,243,0.0941860465116279,0.2
+smartseq3_pbmc,Senescent CD4 T,Senescent CD4 T,1609,0.6236434108527131,0.2
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T,1174,0.6805797101449276,0.3
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T cells,413,0.23942028985507247,0.3
+smartseq3_pbmc,Cytotoxic T,Effector CD4 T,10,0.005797101449275362,0.3
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD4 T,1,0.0005797101449275362,0.3
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD8 T,2,0.0011594202898550724,0.3
+smartseq3_pbmc,Cytotoxic T,Senescent CD4 T,125,0.07246376811594203,0.3
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T,93,0.020195439739413682,0.3
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T cells,4243,0.9213897937024973,0.3
+smartseq3_pbmc,Cytotoxic T cells,Effector CD4 T,225,0.048859934853420196,0.3
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD4 T,14,0.0030401737242128123,0.3
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD8 T,17,0.003691639522258415,0.3
+smartseq3_pbmc,Cytotoxic T cells,Senescent CD4 T,13,0.0028230184581976114,0.3
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T,3,0.0005797101449275362,0.3
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T cells,180,0.034782608695652174,0.3
+smartseq3_pbmc,Effector CD4 T,Effector CD4 T,3834,0.7408695652173913,0.3
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD4 T,1004,0.1940096618357488,0.3
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD8 T,89,0.017198067632850242,0.3
+smartseq3_pbmc,Effector CD4 T,Senescent CD4 T,65,0.012560386473429951,0.3
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T,12,0.001091405184174625,0.3
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T cells,9,0.0008185538881309686,0.3
+smartseq3_pbmc,Naive/Memory CD4 T,Effector CD4 T,507,0.0461118690313779,0.3
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD4 T,9795,0.8908594815825375,0.3
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD8 T,578,0.05256934970441109,0.3
+smartseq3_pbmc,Naive/Memory CD4 T,Senescent CD4 T,94,0.008549340609367894,0.3
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T,5,0.0012345679012345679,0.3
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T cells,3,0.0007407407407407407,0.3
+smartseq3_pbmc,Naive/Memory CD8 T,Effector CD4 T,24,0.005925925925925926,0.3
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD4 T,484,0.11950617283950617,0.3
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD8 T,3439,0.8491358024691358,0.3
+smartseq3_pbmc,Naive/Memory CD8 T,Senescent CD4 T,95,0.02345679012345679,0.3
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T,147,0.056976744186046514,0.3
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T cells,12,0.004651162790697674,0.3
+smartseq3_pbmc,Senescent CD4 T,Effector CD4 T,268,0.10387596899224806,0.3
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD4 T,271,0.10503875968992248,0.3
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD8 T,231,0.08953488372093023,0.3
+smartseq3_pbmc,Senescent CD4 T,Senescent CD4 T,1651,0.639922480620155,0.3
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T,1202,0.6968115942028985,0.4
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T cells,388,0.22492753623188405,0.4
+smartseq3_pbmc,Cytotoxic T,Effector CD4 T,9,0.0052173913043478265,0.4
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD8 T,2,0.0011594202898550724,0.4
+smartseq3_pbmc,Cytotoxic T,Senescent CD4 T,124,0.07188405797101449,0.4
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T,113,0.024538545059717698,0.4
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T cells,4216,0.9155266015200869,0.4
+smartseq3_pbmc,Cytotoxic T cells,Effector CD4 T,234,0.050814332247557006,0.4
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD4 T,13,0.0028230184581976114,0.4
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD8 T,15,0.003257328990228013,0.4
+smartseq3_pbmc,Cytotoxic T cells,Senescent CD4 T,14,0.0030401737242128123,0.4
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T,3,0.0005797101449275362,0.4
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T cells,189,0.036521739130434785,0.4
+smartseq3_pbmc,Effector CD4 T,Effector CD4 T,3866,0.7470531400966184,0.4
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD4 T,952,0.18396135265700483,0.4
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD8 T,83,0.01603864734299517,0.4
+smartseq3_pbmc,Effector CD4 T,Senescent CD4 T,82,0.015845410628019325,0.4
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T,12,0.001091405184174625,0.4
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T cells,9,0.0008185538881309686,0.4
+smartseq3_pbmc,Naive/Memory CD4 T,Effector CD4 T,542,0.04929513415188722,0.4
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD4 T,9770,0.8885857207821737,0.4
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD8 T,565,0.05138699408822192,0.4
+smartseq3_pbmc,Naive/Memory CD4 T,Senescent CD4 T,97,0.008822191905411551,0.4
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T,5,0.0012345679012345679,0.4
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T cells,3,0.0007407407407407407,0.4
+smartseq3_pbmc,Naive/Memory CD8 T,Effector CD4 T,30,0.007407407407407408,0.4
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD4 T,492,0.12148148148148148,0.4
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD8 T,3416,0.8434567901234568,0.4
+smartseq3_pbmc,Naive/Memory CD8 T,Senescent CD4 T,104,0.02567901234567901,0.4
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T,149,0.05775193798449613,0.4
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T cells,14,0.005426356589147287,0.4
+smartseq3_pbmc,Senescent CD4 T,Effector CD4 T,252,0.09767441860465116,0.4
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD4 T,256,0.09922480620155039,0.4
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD8 T,228,0.08837209302325581,0.4
+smartseq3_pbmc,Senescent CD4 T,Senescent CD4 T,1681,0.6515503875968992,0.4
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T,1230,0.7130434782608696,0.5
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T cells,358,0.20753623188405798,0.5
+smartseq3_pbmc,Cytotoxic T,Effector CD4 T,8,0.00463768115942029,0.5
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD8 T,3,0.0017391304347826088,0.5
+smartseq3_pbmc,Cytotoxic T,Senescent CD4 T,126,0.07304347826086957,0.5
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T,139,0.03018458197611292,0.5
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T cells,4197,0.9114006514657981,0.5
+smartseq3_pbmc,Cytotoxic T cells,Effector CD4 T,230,0.0499457111834962,0.5
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD4 T,12,0.0026058631921824105,0.5
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD8 T,13,0.0028230184581976114,0.5
+smartseq3_pbmc,Cytotoxic T cells,Senescent CD4 T,14,0.0030401737242128123,0.5
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T,4,0.0007729468599033816,0.5
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T cells,204,0.03942028985507246,0.5
+smartseq3_pbmc,Effector CD4 T,Effector CD4 T,3887,0.7511111111111111,0.5
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD4 T,912,0.17623188405797102,0.5
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD8 T,72,0.01391304347826087,0.5
+smartseq3_pbmc,Effector CD4 T,Senescent CD4 T,96,0.01855072463768116,0.5
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T,12,0.001091405184174625,0.5
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T cells,9,0.0008185538881309686,0.5
+smartseq3_pbmc,Naive/Memory CD4 T,Effector CD4 T,588,0.05347885402455662,0.5
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD4 T,9716,0.8836743974533879,0.5
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD8 T,559,0.05084129149613461,0.5
+smartseq3_pbmc,Naive/Memory CD4 T,Senescent CD4 T,111,0.010095497953615279,0.5
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T,5,0.0012345679012345679,0.5
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T cells,3,0.0007407407407407407,0.5
+smartseq3_pbmc,Naive/Memory CD8 T,Effector CD4 T,32,0.007901234567901235,0.5
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD4 T,511,0.12617283950617283,0.5
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD8 T,3391,0.837283950617284,0.5
+smartseq3_pbmc,Naive/Memory CD8 T,Senescent CD4 T,108,0.02666666666666667,0.5
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T,157,0.060852713178294576,0.5
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T cells,13,0.0050387596899224806,0.5
+smartseq3_pbmc,Senescent CD4 T,Effector CD4 T,238,0.09224806201550388,0.5
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD4 T,242,0.0937984496124031,0.5
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD8 T,210,0.08139534883720931,0.5
+smartseq3_pbmc,Senescent CD4 T,Senescent CD4 T,1720,0.6666666666666666,0.5
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T,1247,0.7228985507246377,0.6
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T cells,339,0.19652173913043477,0.6
+smartseq3_pbmc,Cytotoxic T,Effector CD4 T,7,0.004057971014492754,0.6
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD8 T,3,0.0017391304347826088,0.6
+smartseq3_pbmc,Cytotoxic T,Senescent CD4 T,129,0.07478260869565218,0.6
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T,153,0.03322475570032573,0.6
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T cells,4186,0.9090119435396309,0.6
+smartseq3_pbmc,Cytotoxic T cells,Effector CD4 T,229,0.049728555917481,0.6
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD4 T,12,0.0026058631921824105,0.6
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD8 T,9,0.001954397394136808,0.6
+smartseq3_pbmc,Cytotoxic T cells,Senescent CD4 T,16,0.003474484256243214,0.6
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T,4,0.0007729468599033816,0.6
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T cells,206,0.03980676328502415,0.6
+smartseq3_pbmc,Effector CD4 T,Effector CD4 T,3918,0.7571014492753623,0.6
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD4 T,879,0.1698550724637681,0.6
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD8 T,58,0.011207729468599034,0.6
+smartseq3_pbmc,Effector CD4 T,Senescent CD4 T,110,0.021256038647342997,0.6
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T,12,0.001091405184174625,0.6
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T cells,9,0.0008185538881309686,0.6
+smartseq3_pbmc,Naive/Memory CD4 T,Effector CD4 T,614,0.05584356525693497,0.6
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD4 T,9695,0.8817644383810823,0.6
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD8 T,536,0.04874943155979991,0.6
+smartseq3_pbmc,Naive/Memory CD4 T,Senescent CD4 T,129,0.011732605729877216,0.6
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T,5,0.0012345679012345679,0.6
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T cells,3,0.0007407407407407407,0.6
+smartseq3_pbmc,Naive/Memory CD8 T,Effector CD4 T,35,0.008641975308641974,0.6
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD4 T,517,0.1276543209876543,0.6
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD8 T,3373,0.8328395061728395,0.6
+smartseq3_pbmc,Naive/Memory CD8 T,Senescent CD4 T,117,0.028888888888888888,0.6
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T,153,0.05930232558139535,0.6
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T cells,16,0.006201550387596899,0.6
+smartseq3_pbmc,Senescent CD4 T,Effector CD4 T,219,0.08488372093023255,0.6
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD4 T,228,0.08837209302325581,0.6
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD8 T,200,0.07751937984496124,0.6
+smartseq3_pbmc,Senescent CD4 T,Senescent CD4 T,1764,0.6837209302325581,0.6
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T,1270,0.736231884057971,0.7
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T cells,315,0.1826086956521739,0.7
+smartseq3_pbmc,Cytotoxic T,Effector CD4 T,7,0.004057971014492754,0.7
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD8 T,3,0.0017391304347826088,0.7
+smartseq3_pbmc,Cytotoxic T,Senescent CD4 T,130,0.07536231884057971,0.7
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T,179,0.03887079261672095,0.7
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T cells,4163,0.9040173724212812,0.7
+smartseq3_pbmc,Cytotoxic T cells,Effector CD4 T,226,0.049077090119435396,0.7
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD4 T,11,0.0023887079261672097,0.7
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD8 T,9,0.001954397394136808,0.7
+smartseq3_pbmc,Cytotoxic T cells,Senescent CD4 T,17,0.003691639522258415,0.7
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T,5,0.000966183574879227,0.7
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T cells,211,0.04077294685990338,0.7
+smartseq3_pbmc,Effector CD4 T,Effector CD4 T,3933,0.76,0.7
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD4 T,848,0.1638647342995169,0.7
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD8 T,56,0.010821256038647344,0.7
+smartseq3_pbmc,Effector CD4 T,Senescent CD4 T,122,0.02357487922705314,0.7
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T,12,0.001091405184174625,0.7
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T cells,9,0.0008185538881309686,0.7
+smartseq3_pbmc,Naive/Memory CD4 T,Effector CD4 T,644,0.05857207821737153,0.7
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD4 T,9660,0.878581173260573,0.7
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD8 T,530,0.0482037289677126,0.7
+smartseq3_pbmc,Naive/Memory CD4 T,Senescent CD4 T,140,0.01273306048203729,0.7
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T,5,0.0012345679012345679,0.7
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T cells,3,0.0007407407407407407,0.7
+smartseq3_pbmc,Naive/Memory CD8 T,Effector CD4 T,34,0.008395061728395062,0.7
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD4 T,525,0.12962962962962962,0.7
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD8 T,3363,0.8303703703703704,0.7
+smartseq3_pbmc,Naive/Memory CD8 T,Senescent CD4 T,120,0.02962962962962963,0.7
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T,154,0.059689922480620154,0.7
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T cells,16,0.006201550387596899,0.7
+smartseq3_pbmc,Senescent CD4 T,Effector CD4 T,215,0.08333333333333333,0.7
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD4 T,215,0.08333333333333333,0.7
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD8 T,196,0.07596899224806201,0.7
+smartseq3_pbmc,Senescent CD4 T,Senescent CD4 T,1784,0.6914728682170542,0.7
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T,1288,0.7466666666666667,0.8
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T cells,294,0.17043478260869566,0.8
+smartseq3_pbmc,Cytotoxic T,Effector CD4 T,6,0.0034782608695652175,0.8
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD8 T,2,0.0011594202898550724,0.8
+smartseq3_pbmc,Cytotoxic T,Senescent CD4 T,135,0.0782608695652174,0.8
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T,194,0.04212812160694897,0.8
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T cells,4152,0.901628664495114,0.8
+smartseq3_pbmc,Cytotoxic T cells,Effector CD4 T,225,0.048859934853420196,0.8
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD4 T,11,0.0023887079261672097,0.8
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD8 T,7,0.0015200868621064061,0.8
+smartseq3_pbmc,Cytotoxic T cells,Senescent CD4 T,16,0.003474484256243214,0.8
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T,6,0.0011594202898550724,0.8
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T cells,217,0.041932367149758454,0.8
+smartseq3_pbmc,Effector CD4 T,Effector CD4 T,3959,0.765024154589372,0.8
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD4 T,806,0.1557487922705314,0.8
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD8 T,51,0.009855072463768115,0.8
+smartseq3_pbmc,Effector CD4 T,Senescent CD4 T,136,0.026280193236714974,0.8
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T,12,0.001091405184174625,0.8
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T cells,9,0.0008185538881309686,0.8
+smartseq3_pbmc,Naive/Memory CD4 T,Effector CD4 T,676,0.0614824920418372,0.8
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD4 T,9626,0.8754888585720783,0.8
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD8 T,527,0.04793087767166894,0.8
+smartseq3_pbmc,Naive/Memory CD4 T,Senescent CD4 T,145,0.01318781264211005,0.8
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T,5,0.0012345679012345679,0.8
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T cells,3,0.0007407407407407407,0.8
+smartseq3_pbmc,Naive/Memory CD8 T,Effector CD4 T,42,0.01037037037037037,0.8
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD4 T,542,0.13382716049382717,0.8
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD8 T,3329,0.8219753086419753,0.8
+smartseq3_pbmc,Naive/Memory CD8 T,Senescent CD4 T,129,0.03185185185185185,0.8
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T,157,0.060852713178294576,0.8
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T cells,17,0.006589147286821705,0.8
+smartseq3_pbmc,Senescent CD4 T,Effector CD4 T,205,0.07945736434108527,0.8
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD4 T,211,0.0817829457364341,0.8
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD8 T,190,0.07364341085271318,0.8
+smartseq3_pbmc,Senescent CD4 T,Senescent CD4 T,1800,0.6976744186046512,0.8
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T,1296,0.7513043478260869,0.9
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T cells,281,0.1628985507246377,0.9
+smartseq3_pbmc,Cytotoxic T,Effector CD4 T,6,0.0034782608695652175,0.9
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD4 T,1,0.0005797101449275362,0.9
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD8 T,2,0.0011594202898550724,0.9
+smartseq3_pbmc,Cytotoxic T,Senescent CD4 T,139,0.08057971014492754,0.9
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T,216,0.046905537459283386,0.9
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T cells,4134,0.8977198697068404,0.9
+smartseq3_pbmc,Cytotoxic T cells,Effector CD4 T,219,0.04755700325732899,0.9
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD4 T,11,0.0023887079261672097,0.9
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD8 T,6,0.0013029315960912053,0.9
+smartseq3_pbmc,Cytotoxic T cells,Senescent CD4 T,19,0.004125950054288816,0.9
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T,6,0.0011594202898550724,0.9
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T cells,227,0.04386473429951691,0.9
+smartseq3_pbmc,Effector CD4 T,Effector CD4 T,3965,0.7661835748792271,0.9
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD4 T,780,0.15072463768115943,0.9
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD8 T,48,0.00927536231884058,0.9
+smartseq3_pbmc,Effector CD4 T,Senescent CD4 T,149,0.028792270531400967,0.9
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T,12,0.001091405184174625,0.9
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T cells,9,0.0008185538881309686,0.9
+smartseq3_pbmc,Naive/Memory CD4 T,Effector CD4 T,714,0.06493860845839018,0.9
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD4 T,9587,0.8719417917235107,0.9
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD8 T,515,0.046839472487494316,0.9
+smartseq3_pbmc,Naive/Memory CD4 T,Senescent CD4 T,158,0.014370168258299227,0.9
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T,5,0.0012345679012345679,0.9
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T cells,3,0.0007407407407407407,0.9
+smartseq3_pbmc,Naive/Memory CD8 T,Effector CD4 T,44,0.010864197530864197,0.9
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD4 T,558,0.13777777777777778,0.9
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD8 T,3309,0.817037037037037,0.9
+smartseq3_pbmc,Naive/Memory CD8 T,Senescent CD4 T,131,0.03234567901234568,0.9
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T,161,0.0624031007751938,0.9
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T cells,17,0.006589147286821705,0.9
+smartseq3_pbmc,Senescent CD4 T,Effector CD4 T,202,0.07829457364341086,0.9
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD4 T,201,0.07790697674418605,0.9
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD8 T,186,0.07209302325581396,0.9
+smartseq3_pbmc,Senescent CD4 T,Senescent CD4 T,1813,0.7027131782945737,0.9
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T,1306,0.7571014492753623,1.0
+smartseq3_pbmc,Cytotoxic T,Cytotoxic T cells,268,0.15536231884057972,1.0
+smartseq3_pbmc,Cytotoxic T,Effector CD4 T,5,0.002898550724637681,1.0
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD4 T,2,0.0011594202898550724,1.0
+smartseq3_pbmc,Cytotoxic T,Naive/Memory CD8 T,3,0.0017391304347826088,1.0
+smartseq3_pbmc,Cytotoxic T,Senescent CD4 T,141,0.0817391304347826,1.0
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T,232,0.0503800217155266,1.0
+smartseq3_pbmc,Cytotoxic T cells,Cytotoxic T cells,4118,0.8942453854505972,1.0
+smartseq3_pbmc,Cytotoxic T cells,Effector CD4 T,221,0.04799131378935939,1.0
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD4 T,11,0.0023887079261672097,1.0
+smartseq3_pbmc,Cytotoxic T cells,Naive/Memory CD8 T,5,0.0010857763300760044,1.0
+smartseq3_pbmc,Cytotoxic T cells,Senescent CD4 T,18,0.003908794788273616,1.0
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T,6,0.0011594202898550724,1.0
+smartseq3_pbmc,Effector CD4 T,Cytotoxic T cells,234,0.04521739130434783,1.0
+smartseq3_pbmc,Effector CD4 T,Effector CD4 T,3990,0.7710144927536232,1.0
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD4 T,745,0.14396135265700483,1.0
+smartseq3_pbmc,Effector CD4 T,Naive/Memory CD8 T,46,0.008888888888888889,1.0
+smartseq3_pbmc,Effector CD4 T,Senescent CD4 T,154,0.029758454106280193,1.0
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T,12,0.001091405184174625,1.0
+smartseq3_pbmc,Naive/Memory CD4 T,Cytotoxic T cells,9,0.0008185538881309686,1.0
+smartseq3_pbmc,Naive/Memory CD4 T,Effector CD4 T,752,0.06839472487494315,1.0
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD4 T,9549,0.8684856753069577,1.0
+smartseq3_pbmc,Naive/Memory CD4 T,Naive/Memory CD8 T,509,0.046293769895407004,1.0
+smartseq3_pbmc,Naive/Memory CD4 T,Senescent CD4 T,164,0.01491587085038654,1.0
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T,5,0.0012345679012345679,1.0
+smartseq3_pbmc,Naive/Memory CD8 T,Cytotoxic T cells,4,0.0009876543209876543,1.0
+smartseq3_pbmc,Naive/Memory CD8 T,Effector CD4 T,45,0.011111111111111112,1.0
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD4 T,575,0.1419753086419753,1.0
+smartseq3_pbmc,Naive/Memory CD8 T,Naive/Memory CD8 T,3282,0.8103703703703704,1.0
+smartseq3_pbmc,Naive/Memory CD8 T,Senescent CD4 T,139,0.03432098765432099,1.0
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T,156,0.06046511627906977,1.0
+smartseq3_pbmc,Senescent CD4 T,Cytotoxic T cells,17,0.006589147286821705,1.0
+smartseq3_pbmc,Senescent CD4 T,Effector CD4 T,194,0.07519379844961241,1.0
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD4 T,195,0.0755813953488372,1.0
+smartseq3_pbmc,Senescent CD4 T,Naive/Memory CD8 T,175,0.06782945736434108,1.0
+smartseq3_pbmc,Senescent CD4 T,Senescent CD4 T,1843,0.7143410852713178,1.0

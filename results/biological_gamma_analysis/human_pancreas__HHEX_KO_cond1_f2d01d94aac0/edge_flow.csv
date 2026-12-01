@@ -1,0 +1,5 @@
+dataset,source_label,transition,removed_label,added_label,swaps
+human_pancreas__HHEX_KO_cond1_f2d01d94aac0,PP1,same->cross,PP1,PP2,80
+human_pancreas__HHEX_KO_cond1_f2d01d94aac0,PP1,cross->same,PP2,PP1,18
+human_pancreas__HHEX_KO_cond1_f2d01d94aac0,PP2,same->cross,PP2,PP1,68
+human_pancreas__HHEX_KO_cond1_f2d01d94aac0,PP2,cross->same,PP1,PP2,40

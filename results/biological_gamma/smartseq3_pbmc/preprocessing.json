@@ -1,0 +1,25 @@
+{
+  "signature": "221391bc65aa3a6a7de62d1ef8720eb751816cbdc488aea84f65182556570d8e",
+  "configuration": {
+    "bytes": 23138108,
+    "mtime_ns": 1795809985674803786,
+    "options": {
+      "counts_layer": "counts",
+      "drop_unlabeled": false,
+      "filters": [
+        "cell_type=Naive/Memory CD4 T",
+        "cell_type=Effector CD4 T",
+        "cell_type=Cytotoxic T cells",
+        "cell_type=Naive/Memory CD8 T",
+        "cell_type=Senescent CD4 T",
+        "cell_type=Cytotoxic T"
+      ],
+      "label_key": "cell_type",
+      "max_cells": null,
+      "n_comps": 50,
+      "seed": 0
+    },
+    "path": "/home/linda/CS6850/schubness-CS6850-finalproject/data/processed/smartseq3_pbmc.h5ad",
+    "schema_version": 1
+  }
+}

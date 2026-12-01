@@ -1,0 +1,2 @@
+event_batches,swap_count,delta_same_label,improving_event_fraction,worsening_event_fraction,neutral_event_fraction,removed_hub_event_fraction,added_hub_event_fraction,effective_undirected_removed,effective_undirected_added,median_gamma,dataset
+16448,16448,663,0.13351167315175097,0.09320282101167315,0.7732855058365758,0.44595087548638135,0.0773954280155642,15230,9025,0.49324353204051996,hao_pbmc_5p__P8_c9021f476498

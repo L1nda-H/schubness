@@ -1,0 +1,716 @@
+dataset,gamma,seed,label,f1,population_size
+mouse_pancreas,0.0,0,Ductal,0.4212860310421286,4268
+mouse_pancreas,0.0,1,Ductal,0.41927922648696164,4268
+mouse_pancreas,0.0,2,Ductal,0.416927432573387,4268
+mouse_pancreas,0.0,3,Ductal,0.403643609450612,4268
+mouse_pancreas,0.0,4,Ductal,0.44614632556623757,4268
+mouse_pancreas,0.1,0,Ductal,0.41386195094124356,4268
+mouse_pancreas,0.1,1,Ductal,0.41505728314238954,4268
+mouse_pancreas,0.1,2,Ductal,0.42260514018691586,4268
+mouse_pancreas,0.1,3,Ductal,0.41608996539792387,4268
+mouse_pancreas,0.1,4,Ductal,0.4116563389716965,4268
+mouse_pancreas,0.2,0,Ductal,0.4059154929577465,4268
+mouse_pancreas,0.2,1,Ductal,0.41587957497048406,4268
+mouse_pancreas,0.2,2,Ductal,0.4031383737517832,4268
+mouse_pancreas,0.2,3,Ductal,0.39612604010366936,4268
+mouse_pancreas,0.2,4,Ductal,0.4242334027984519,4268
+mouse_pancreas,0.3,0,Ductal,0.3942399130552914,4268
+mouse_pancreas,0.3,1,Ductal,0.41534923828686404,4268
+mouse_pancreas,0.3,2,Ductal,0.43541460191608855,4268
+mouse_pancreas,0.3,3,Ductal,0.40577637975407493,4268
+mouse_pancreas,0.3,4,Ductal,0.397527742660486,4268
+mouse_pancreas,0.4,0,Ductal,0.4628946946626062,4268
+mouse_pancreas,0.4,1,Ductal,0.3954818017012969,4268
+mouse_pancreas,0.4,2,Ductal,0.34650988241180886,4268
+mouse_pancreas,0.4,3,Ductal,0.40865596938024434,4268
+mouse_pancreas,0.4,4,Ductal,0.3974160932453307,4268
+mouse_pancreas,0.5,0,Ductal,0.5104831358249772,4268
+mouse_pancreas,0.5,1,Ductal,0.4564584007769505,4268
+mouse_pancreas,0.5,2,Ductal,0.42308285758370623,4268
+mouse_pancreas,0.5,3,Ductal,0.3942752911463449,4268
+mouse_pancreas,0.5,4,Ductal,0.4117561046936687,4268
+mouse_pancreas,0.6,0,Ductal,0.35805111418859376,4268
+mouse_pancreas,0.6,1,Ductal,0.44854119910227636,4268
+mouse_pancreas,0.6,2,Ductal,0.4269836369249768,4268
+mouse_pancreas,0.6,3,Ductal,0.4529335912314636,4268
+mouse_pancreas,0.6,4,Ductal,0.41260491827418644,4268
+mouse_pancreas,0.7,0,Ductal,0.39908322589886835,4268
+mouse_pancreas,0.7,1,Ductal,0.4146772767462423,4268
+mouse_pancreas,0.7,2,Ductal,0.42287480680061823,4268
+mouse_pancreas,0.7,3,Ductal,0.395690499510284,4268
+mouse_pancreas,0.7,4,Ductal,0.36085626911314983,4268
+mouse_pancreas,0.8,0,Ductal,0.35600357279571265,4268
+mouse_pancreas,0.8,1,Ductal,0.4266914383031429,4268
+mouse_pancreas,0.8,2,Ductal,0.39285714285714285,4268
+mouse_pancreas,0.8,3,Ductal,0.41256910096013966,4268
+mouse_pancreas,0.8,4,Ductal,0.41585067319461444,4268
+mouse_pancreas,0.9,0,Ductal,0.41777912621359226,4268
+mouse_pancreas,0.9,1,Ductal,0.39705244906805376,4268
+mouse_pancreas,0.9,2,Ductal,0.4142988084326306,4268
+mouse_pancreas,0.9,3,Ductal,0.404632972322503,4268
+mouse_pancreas,0.9,4,Ductal,0.41399327833791627,4268
+mouse_pancreas,1.0,0,Ductal,0.4098360655737705,4268
+mouse_pancreas,1.0,1,Ductal,0.3511469624401311,4268
+mouse_pancreas,1.0,2,Ductal,0.39798705966930265,4268
+mouse_pancreas,1.0,3,Ductal,0.3617902471609886,4268
+mouse_pancreas,1.0,4,Ductal,0.39796659404502543,4268
+mouse_pancreas,0.0,0,Endocrine,0.7817232375979112,2999
+mouse_pancreas,0.0,1,Endocrine,0.7829720553669366,2999
+mouse_pancreas,0.0,2,Endocrine,0.9547095503774204,2999
+mouse_pancreas,0.0,3,Endocrine,0.827786217373291,2999
+mouse_pancreas,0.0,4,Endocrine,0.8175122749590835,2999
+mouse_pancreas,0.1,0,Endocrine,0.9410438144329897,2999
+mouse_pancreas,0.1,1,Endocrine,0.8439876091241904,2999
+mouse_pancreas,0.1,2,Endocrine,0.8462515883100381,2999
+mouse_pancreas,0.1,3,Endocrine,0.9301667190940547,2999
+mouse_pancreas,0.1,4,Endocrine,0.9372189841798502,2999
+mouse_pancreas,0.2,0,Endocrine,0.9296173830892773,2999
+mouse_pancreas,0.2,1,Endocrine,0.8070033670033671,2999
+mouse_pancreas,0.2,2,Endocrine,0.925555208007507,2999
+mouse_pancreas,0.2,3,Endocrine,0.9147907286976822,2999
+mouse_pancreas,0.2,4,Endocrine,0.9341772151898734,2999
+mouse_pancreas,0.3,0,Endocrine,0.9277795375356351,2999
+mouse_pancreas,0.3,1,Endocrine,0.8023022353098648,2999
+mouse_pancreas,0.3,2,Endocrine,0.7727799974223483,2999
+mouse_pancreas,0.3,3,Endocrine,0.9318861098002202,2999
+mouse_pancreas,0.3,4,Endocrine,0.9368855058674278,2999
+mouse_pancreas,0.4,0,Endocrine,0.7678319887309515,2999
+mouse_pancreas,0.4,1,Endocrine,0.7583502024291497,2999
+mouse_pancreas,0.4,2,Endocrine,0.9403565640194489,2999
+mouse_pancreas,0.4,3,Endocrine,0.9339108116778954,2999
+mouse_pancreas,0.4,4,Endocrine,0.923935576463084,2999
+mouse_pancreas,0.5,0,Endocrine,0.7720247295208655,2999
+mouse_pancreas,0.5,1,Endocrine,0.845535336436733,2999
+mouse_pancreas,0.5,2,Endocrine,0.7705950391980465,2999
+mouse_pancreas,0.5,3,Endocrine,0.939036067666773,2999
+mouse_pancreas,0.5,4,Endocrine,0.924225921892018,2999
+mouse_pancreas,0.6,0,Endocrine,0.9255100427012494,2999
+mouse_pancreas,0.6,1,Endocrine,0.7646008671257333,2999
+mouse_pancreas,0.6,2,Endocrine,0.9272211720226843,2999
+mouse_pancreas,0.6,3,Endocrine,0.93475493316359,2999
+mouse_pancreas,0.6,4,Endocrine,0.8207870560811737,2999
+mouse_pancreas,0.7,0,Endocrine,0.924230339767108,2999
+mouse_pancreas,0.7,1,Endocrine,0.7915511551155116,2999
+mouse_pancreas,0.7,2,Endocrine,0.7789473684210526,2999
+mouse_pancreas,0.7,3,Endocrine,0.8180081855388813,2999
+mouse_pancreas,0.7,4,Endocrine,0.92196349905601,2999
+mouse_pancreas,0.8,0,Endocrine,0.9294726625687479,2999
+mouse_pancreas,0.8,1,Endocrine,0.8133333333333334,2999
+mouse_pancreas,0.8,2,Endocrine,0.783427003006143,2999
+mouse_pancreas,0.8,3,Endocrine,0.8078272604588395,2999
+mouse_pancreas,0.8,4,Endocrine,0.9182565534357066,2999
+mouse_pancreas,0.9,0,Endocrine,0.84375,2999
+mouse_pancreas,0.9,1,Endocrine,0.777792190945648,2999
+mouse_pancreas,0.9,2,Endocrine,0.7754785307811691,2999
+mouse_pancreas,0.9,3,Endocrine,0.9118691156042599,2999
+mouse_pancreas,0.9,4,Endocrine,0.8148551217521426,2999
+mouse_pancreas,1.0,0,Endocrine,0.7745769280454722,2999
+mouse_pancreas,1.0,1,Endocrine,0.9367825383993533,2999
+mouse_pancreas,1.0,2,Endocrine,0.7704370179948586,2999
+mouse_pancreas,1.0,3,Endocrine,0.8458913847028717,2999
+mouse_pancreas,1.0,4,Endocrine,0.9237261644263832,2999
+mouse_pancreas,0.0,0,Fev+,0.4935258222949844,2058
+mouse_pancreas,0.0,1,Fev+,0.49426827452731875,2058
+mouse_pancreas,0.0,2,Fev+,0.8624612202688728,2058
+mouse_pancreas,0.0,3,Fev+,0.3949206349206349,2058
+mouse_pancreas,0.0,4,Fev+,0.4177749960882491,2058
+mouse_pancreas,0.1,0,Fev+,0.8431001890359168,2058
+mouse_pancreas,0.1,1,Fev+,0.364994255074684,2058
+mouse_pancreas,0.1,2,Fev+,0.3710631799961825,2058
+mouse_pancreas,0.1,3,Fev+,0.825422365245374,2058
+mouse_pancreas,0.1,4,Fev+,0.8559796437659033,2058
+mouse_pancreas,0.2,0,Fev+,0.8462377317339149,2058
+mouse_pancreas,0.2,1,Fev+,0.4407772979642196,2058
+mouse_pancreas,0.2,2,Fev+,0.8357577360486643,2058
+mouse_pancreas,0.2,3,Fev+,0.8093405183474468,2058
+mouse_pancreas,0.2,4,Fev+,0.7924311926605505,2058
+mouse_pancreas,0.3,0,Fev+,0.796844181459566,2058
+mouse_pancreas,0.3,1,Fev+,0.45176110260336905,2058
+mouse_pancreas,0.3,2,Fev+,0.5165737753006747,2058
+mouse_pancreas,0.3,3,Fev+,0.7871787467513717,2058
+mouse_pancreas,0.3,4,Fev+,0.8454473891367095,2058
+mouse_pancreas,0.4,0,Fev+,0.5270821199767035,2058
+mouse_pancreas,0.4,1,Fev+,0.5382737325865288,2058
+mouse_pancreas,0.4,2,Fev+,0.8227917121046892,2058
+mouse_pancreas,0.4,3,Fev+,0.8360699865410498,2058
+mouse_pancreas,0.4,4,Fev+,0.8199129488574538,2058
+mouse_pancreas,0.5,0,Fev+,0.5167814744247399,2058
+mouse_pancreas,0.5,1,Fev+,0.35654904858673564,2058
+mouse_pancreas,0.5,2,Fev+,0.52046783625731,2058
+mouse_pancreas,0.5,3,Fev+,0.8381629305631493,2058
+mouse_pancreas,0.5,4,Fev+,0.8045649072753209,2058
+mouse_pancreas,0.6,0,Fev+,0.8137282037088293,2058
+mouse_pancreas,0.6,1,Fev+,0.5329662367772786,2058
+mouse_pancreas,0.6,2,Fev+,0.8295904887714664,2058
+mouse_pancreas,0.6,3,Fev+,0.5847723704866562,2058
+mouse_pancreas,0.6,4,Fev+,0.40963476070528965,2058
+mouse_pancreas,0.7,0,Fev+,0.7716804094398635,2058
+mouse_pancreas,0.7,1,Fev+,0.4757310823032861,2058
+mouse_pancreas,0.7,2,Fev+,0.5028131477642879,2058
+mouse_pancreas,0.7,3,Fev+,0.41727969948348725,2058
+mouse_pancreas,0.7,4,Fev+,0.7207943925233645,2058
+mouse_pancreas,0.8,0,Fev+,0.7844660194174757,2058
+mouse_pancreas,0.8,1,Fev+,0.42502730535184896,2058
+mouse_pancreas,0.8,2,Fev+,0.49210134128166916,2058
+mouse_pancreas,0.8,3,Fev+,0.4383985159993817,2058
+mouse_pancreas,0.8,4,Fev+,0.6938394523957685,2058
+mouse_pancreas,0.9,0,Fev+,0.3595651468440694,2058
+mouse_pancreas,0.9,1,Fev+,0.5044326241134752,2058
+mouse_pancreas,0.9,2,Fev+,0.510381387130025,2058
+mouse_pancreas,0.9,3,Fev+,0.7599211933577259,2058
+mouse_pancreas,0.9,4,Fev+,0.4234009360374415,2058
+mouse_pancreas,1.0,0,Fev+,0.5114705882352941,2058
+mouse_pancreas,1.0,1,Fev+,0.7943064471113592,2058
+mouse_pancreas,1.0,2,Fev+,0.5199590583418628,2058
+mouse_pancreas,1.0,3,Fev+,0.3479402593139668,2058
+mouse_pancreas,1.0,4,Fev+,0.8313486568817502,2058
+mouse_pancreas,0.0,0,Mat. Acinar,0.8658255970800603,7067
+mouse_pancreas,0.0,1,Mat. Acinar,0.7903198510746319,7067
+mouse_pancreas,0.0,2,Mat. Acinar,0.7606000173415417,7067
+mouse_pancreas,0.0,3,Mat. Acinar,0.8455822968825715,7067
+mouse_pancreas,0.0,4,Mat. Acinar,0.6557283763277694,7067
+mouse_pancreas,0.1,0,Mat. Acinar,0.7706059303824667,7067
+mouse_pancreas,0.1,1,Mat. Acinar,0.8389635946211873,7067
+mouse_pancreas,0.1,2,Mat. Acinar,0.6560090276471695,7067
+mouse_pancreas,0.1,3,Mat. Acinar,0.6639252336448598,7067
+mouse_pancreas,0.1,4,Mat. Acinar,0.6617480136208853,7067
+mouse_pancreas,0.2,0,Mat. Acinar,0.7579385736595523,7067
+mouse_pancreas,0.2,1,Mat. Acinar,0.6582183422510091,7067
+mouse_pancreas,0.2,2,Mat. Acinar,0.6840881614433182,7067
+mouse_pancreas,0.2,3,Mat. Acinar,0.8028335301062574,7067
+mouse_pancreas,0.2,4,Mat. Acinar,0.7605926696126852,7067
+mouse_pancreas,0.3,0,Mat. Acinar,0.6684235294117647,7067
+mouse_pancreas,0.3,1,Mat. Acinar,0.7487224669603524,7067
+mouse_pancreas,0.3,2,Mat. Acinar,0.7038830516217451,7067
+mouse_pancreas,0.3,3,Mat. Acinar,0.6535313154387968,7067
+mouse_pancreas,0.3,4,Mat. Acinar,0.9827708956286487,7067
+mouse_pancreas,0.4,0,Mat. Acinar,0.8294900404992148,7067
+mouse_pancreas,0.4,1,Mat. Acinar,0.7606585788561525,7067
+mouse_pancreas,0.4,2,Mat. Acinar,0.6589551531241111,7067
+mouse_pancreas,0.4,3,Mat. Acinar,0.7468565901697002,7067
+mouse_pancreas,0.4,4,Mat. Acinar,0.9855755498429021,7067
+mouse_pancreas,0.5,0,Mat. Acinar,0.6562944692154444,7067
+mouse_pancreas,0.5,1,Mat. Acinar,0.7504849232939517,7067
+mouse_pancreas,0.5,2,Mat. Acinar,0.7547169811320755,7067
+mouse_pancreas,0.5,3,Mat. Acinar,0.8127914723517655,7067
+mouse_pancreas,0.5,4,Mat. Acinar,0.681581878945414,7067
+mouse_pancreas,0.6,0,Mat. Acinar,0.7773514112731303,7067
+mouse_pancreas,0.6,1,Mat. Acinar,0.6584084084084084,7067
+mouse_pancreas,0.6,2,Mat. Acinar,0.7668018290052627,7067
+mouse_pancreas,0.6,3,Mat. Acinar,0.9854368932038835,7067
+mouse_pancreas,0.6,4,Mat. Acinar,0.7187076978612038,7067
+mouse_pancreas,0.7,0,Mat. Acinar,0.8079481350509388,7067
+mouse_pancreas,0.7,1,Mat. Acinar,0.6564871016691958,7067
+mouse_pancreas,0.7,2,Mat. Acinar,0.6833658038779108,7067
+mouse_pancreas,0.7,3,Mat. Acinar,0.7362038664323375,7067
+mouse_pancreas,0.7,4,Mat. Acinar,0.6762375314626643,7067
+mouse_pancreas,0.8,0,Mat. Acinar,0.7267530147387227,7067
+mouse_pancreas,0.8,1,Mat. Acinar,0.6582326283987915,7067
+mouse_pancreas,0.8,2,Mat. Acinar,0.8479884365213202,7067
+mouse_pancreas,0.8,3,Mat. Acinar,0.6978529008679762,7067
+mouse_pancreas,0.8,4,Mat. Acinar,0.6767337807606264,7067
+mouse_pancreas,0.9,0,Mat. Acinar,0.6875346260387811,7067
+mouse_pancreas,0.9,1,Mat. Acinar,0.9854535082715346,7067
+mouse_pancreas,0.9,2,Mat. Acinar,0.6981838094368896,7067
+mouse_pancreas,0.9,3,Mat. Acinar,0.7006952067325284,7067
+mouse_pancreas,0.9,4,Mat. Acinar,0.8026666666666666,7067
+mouse_pancreas,1.0,0,Mat. Acinar,0.8028728348119983,7067
+mouse_pancreas,1.0,1,Mat. Acinar,0.6660459919932967,7067
+mouse_pancreas,1.0,2,Mat. Acinar,0.7889923938124946,7067
+mouse_pancreas,1.0,3,Mat. Acinar,0.6654863958255683,7067
+mouse_pancreas,1.0,4,Mat. Acinar,0.982278841363604,7067
+mouse_pancreas,0.0,0,Multipotent,0.5543781372002231,1225
+mouse_pancreas,0.0,1,Multipotent,0.5568053993250843,1225
+mouse_pancreas,0.0,2,Multipotent,0.21481101419531384,1225
+mouse_pancreas,0.0,3,Multipotent,0.25438434557873363,1225
+mouse_pancreas,0.0,4,Multipotent,0.5593891402714932,1225
+mouse_pancreas,0.1,0,Multipotent,0.5287485907553551,1225
+mouse_pancreas,0.1,1,Multipotent,0.5414727621133315,1225
+mouse_pancreas,0.1,2,Multipotent,0.5291363163371487,1225
+mouse_pancreas,0.1,3,Multipotent,0.22650602409638554,1225
+mouse_pancreas,0.1,4,Multipotent,0.5239948119325551,1225
+mouse_pancreas,0.2,0,Multipotent,0.5694210230466554,1225
+mouse_pancreas,0.2,1,Multipotent,0.5621906961398878,1225
+mouse_pancreas,0.2,2,Multipotent,0.5236007222078927,1225
+mouse_pancreas,0.2,3,Multipotent,0.5065906661916637,1225
+mouse_pancreas,0.2,4,Multipotent,0.5108024691358025,1225
+mouse_pancreas,0.3,0,Multipotent,0.524336852948751,1225
+mouse_pancreas,0.3,1,Multipotent,0.5313231089160385,1225
+mouse_pancreas,0.3,2,Multipotent,0.5126890540886953,1225
+mouse_pancreas,0.3,3,Multipotent,0.5210553018772197,1225
+mouse_pancreas,0.3,4,Multipotent,0.521076688674454,1225
+mouse_pancreas,0.4,0,Multipotent,0.22720125786163523,1225
+mouse_pancreas,0.4,1,Multipotent,0.2307842753764913,1225
+mouse_pancreas,0.4,2,Multipotent,0.5035663338088445,1225
+mouse_pancreas,0.4,3,Multipotent,0.4918815663801337,1225
+mouse_pancreas,0.4,4,Multipotent,0.5443864229765013,1225
+mouse_pancreas,0.5,0,Multipotent,0.5148764498234998,1225
+mouse_pancreas,0.5,1,Multipotent,0.5066864784546805,1225
+mouse_pancreas,0.5,2,Multipotent,0.5180661577608142,1225
+mouse_pancreas,0.5,3,Multipotent,0.5288239815526518,1225
+mouse_pancreas,0.5,4,Multipotent,0.5369834166886023,1225
+mouse_pancreas,0.6,0,Multipotent,0.49121140142517816,1225
+mouse_pancreas,0.6,1,Multipotent,0.49803729146221787,1225
+mouse_pancreas,0.6,2,Multipotent,0.48026162111656157,1225
+mouse_pancreas,0.6,3,Multipotent,0.4587873707739592,1225
+mouse_pancreas,0.6,4,Multipotent,0.2249549106410887,1225
+mouse_pancreas,0.7,0,Multipotent,0.46644208344130605,1225
+mouse_pancreas,0.7,1,Multipotent,0.5036441316913798,1225
+mouse_pancreas,0.7,2,Multipotent,0.46411251212415133,1225
+mouse_pancreas,0.7,3,Multipotent,0.5350809560524287,1225
+mouse_pancreas,0.7,4,Multipotent,0.23405395747721994,1225
+mouse_pancreas,0.8,0,Multipotent,0.42102206736353076,1225
+mouse_pancreas,0.8,1,Multipotent,0.44104410441044106,1225
+mouse_pancreas,0.8,2,Multipotent,0.43566656985187335,1225
+mouse_pancreas,0.8,3,Multipotent,0.5337107565620175,1225
+mouse_pancreas,0.8,4,Multipotent,0.22206872733552063,1225
+mouse_pancreas,0.9,0,Multipotent,0.30931174089068825,1225
+mouse_pancreas,0.9,1,Multipotent,0.496861419604056,1225
+mouse_pancreas,0.9,2,Multipotent,0.48737137511693174,1225
+mouse_pancreas,0.9,3,Multipotent,0.21216509775524983,1225
+mouse_pancreas,0.9,4,Multipotent,0.4808460634547591,1225
+mouse_pancreas,1.0,0,Multipotent,0.2132921174652241,1225
+mouse_pancreas,1.0,1,Multipotent,0.205119395292905,1225
+mouse_pancreas,1.0,2,Multipotent,0.4770983492211114,1225
+mouse_pancreas,1.0,3,Multipotent,0.4892966360856269,1225
+mouse_pancreas,1.0,4,Multipotent,0.48724549496840625,1225
+mouse_pancreas,0.0,0,Ngn3 high EP,0.8604378420641126,2503
+mouse_pancreas,0.0,1,Ngn3 high EP,0.8717054263565891,2503
+mouse_pancreas,0.0,2,Ngn3 high EP,0.9023405972558515,2503
+mouse_pancreas,0.0,3,Ngn3 high EP,0.8131241084165478,2503
+mouse_pancreas,0.0,4,Ngn3 high EP,0.8403150733977801,2503
+mouse_pancreas,0.1,0,Ngn3 high EP,0.9016129032258065,2503
+mouse_pancreas,0.1,1,Ngn3 high EP,0.7771307570142932,2503
+mouse_pancreas,0.1,2,Ngn3 high EP,0.7737508796622097,2503
+mouse_pancreas,0.1,3,Ngn3 high EP,0.8954659949622166,2503
+mouse_pancreas,0.1,4,Ngn3 high EP,0.9089805825242718,2503
+mouse_pancreas,0.2,0,Ngn3 high EP,0.9433810195446303,2503
+mouse_pancreas,0.2,1,Ngn3 high EP,0.8274575638873345,2503
+mouse_pancreas,0.2,2,Ngn3 high EP,0.9345833333333333,2503
+mouse_pancreas,0.2,3,Ngn3 high EP,0.8890691543297505,2503
+mouse_pancreas,0.2,4,Ngn3 high EP,0.9004092769440655,2503
+mouse_pancreas,0.3,0,Ngn3 high EP,0.8890672016048144,2503
+mouse_pancreas,0.3,1,Ngn3 high EP,0.8307517944843219,2503
+mouse_pancreas,0.3,2,Ngn3 high EP,0.9130602782071098,2503
+mouse_pancreas,0.3,3,Ngn3 high EP,0.9122468659594986,2503
+mouse_pancreas,0.3,4,Ngn3 high EP,0.9052013422818792,2503
+mouse_pancreas,0.4,0,Ngn3 high EP,0.8994875837603469,2503
+mouse_pancreas,0.4,1,Ngn3 high EP,0.891170431211499,2503
+mouse_pancreas,0.4,2,Ngn3 high EP,0.8816816816816817,2503
+mouse_pancreas,0.4,3,Ngn3 high EP,0.9345425867507886,2503
+mouse_pancreas,0.4,4,Ngn3 high EP,0.9052845528455284,2503
+mouse_pancreas,0.5,0,Ngn3 high EP,0.8808678500986193,2503
+mouse_pancreas,0.5,1,Ngn3 high EP,0.798224650051212,2503
+mouse_pancreas,0.5,2,Ngn3 high EP,0.8968503937007875,2503
+mouse_pancreas,0.5,3,Ngn3 high EP,0.8963278555487929,2503
+mouse_pancreas,0.5,4,Ngn3 high EP,0.8995934959349593,2503
+mouse_pancreas,0.6,0,Ngn3 high EP,0.9236276849642004,2503
+mouse_pancreas,0.6,1,Ngn3 high EP,0.8953957996768982,2503
+mouse_pancreas,0.6,2,Ngn3 high EP,0.8954970263381479,2503
+mouse_pancreas,0.6,3,Ngn3 high EP,0.5425013535462913,2503
+mouse_pancreas,0.6,4,Ngn3 high EP,0.7721732608288018,2503
+mouse_pancreas,0.7,0,Ngn3 high EP,0.8696343402225755,2503
+mouse_pancreas,0.7,1,Ngn3 high EP,0.8455754771544245,2503
+mouse_pancreas,0.7,2,Ngn3 high EP,0.8855759922555663,2503
+mouse_pancreas,0.7,3,Ngn3 high EP,0.8123854891901795,2503
+mouse_pancreas,0.7,4,Ngn3 high EP,0.8712871287128713,2503
+mouse_pancreas,0.8,0,Ngn3 high EP,0.8957854406130268,2503
+mouse_pancreas,0.8,1,Ngn3 high EP,0.776395173453997,2503
+mouse_pancreas,0.8,2,Ngn3 high EP,0.8605375925204519,2503
+mouse_pancreas,0.8,3,Ngn3 high EP,0.8226819357222017,2503
+mouse_pancreas,0.8,4,Ngn3 high EP,0.8415574402467232,2503
+mouse_pancreas,0.9,0,Ngn3 high EP,0.7820646506777894,2503
+mouse_pancreas,0.9,1,Ngn3 high EP,0.8642507345739471,2503
+mouse_pancreas,0.9,2,Ngn3 high EP,0.8413087934560327,2503
+mouse_pancreas,0.9,3,Ngn3 high EP,0.8813559322033898,2503
+mouse_pancreas,0.9,4,Ngn3 high EP,0.7795515013302927,2503
+mouse_pancreas,1.0,0,Ngn3 high EP,0.8634204275534442,2503
+mouse_pancreas,1.0,1,Ngn3 high EP,0.8573115528439283,2503
+mouse_pancreas,1.0,2,Ngn3 high EP,0.8609991941982272,2503
+mouse_pancreas,1.0,3,Ngn3 high EP,0.6552567237163814,2503
+mouse_pancreas,1.0,4,Ngn3 high EP,0.9180194805194806,2503
+mouse_pancreas,0.0,0,Ngn3 low EP,0.28437316643849014,2616
+mouse_pancreas,0.0,1,Ngn3 low EP,0.28333977580208736,2616
+mouse_pancreas,0.0,2,Ngn3 low EP,0.2822692231666337,2616
+mouse_pancreas,0.0,3,Ngn3 low EP,0.3029400818756978,2616
+mouse_pancreas,0.0,4,Ngn3 low EP,0.2871287128712871,2616
+mouse_pancreas,0.1,0,Ngn3 low EP,0.28327228327228327,2616
+mouse_pancreas,0.1,1,Ngn3 low EP,0.29881862404447534,2616
+mouse_pancreas,0.1,2,Ngn3 low EP,0.2890685142417244,2616
+mouse_pancreas,0.1,3,Ngn3 low EP,0.2834973504920515,2616
+mouse_pancreas,0.1,4,Ngn3 low EP,0.33134465351078474,2616
+mouse_pancreas,0.2,0,Ngn3 low EP,0.302129221732746,2616
+mouse_pancreas,0.2,1,Ngn3 low EP,0.2821240372922578,2616
+mouse_pancreas,0.2,2,Ngn3 low EP,0.30160507652109,2616
+mouse_pancreas,0.2,3,Ngn3 low EP,0.2986441274872337,2616
+mouse_pancreas,0.2,4,Ngn3 low EP,0.2818405916187346,2616
+mouse_pancreas,0.3,0,Ngn3 low EP,0.2977754422841128,2616
+mouse_pancreas,0.3,1,Ngn3 low EP,0.28192574459404324,2616
+mouse_pancreas,0.3,2,Ngn3 low EP,0.3059581320450886,2616
+mouse_pancreas,0.3,3,Ngn3 low EP,0.30213403219767876,2616
+mouse_pancreas,0.3,4,Ngn3 low EP,0.2952259008597037,2616
+mouse_pancreas,0.4,0,Ngn3 low EP,0.32269503546099293,2616
+mouse_pancreas,0.4,1,Ngn3 low EP,0.2935314368545026,2616
+mouse_pancreas,0.4,2,Ngn3 low EP,0.320267131242741,2616
+mouse_pancreas,0.4,3,Ngn3 low EP,0.2952732931336316,2616
+mouse_pancreas,0.4,4,Ngn3 low EP,0.2947522398976047,2616
+mouse_pancreas,0.5,0,Ngn3 low EP,0.2832182039821211,2616
+mouse_pancreas,0.5,1,Ngn3 low EP,0.2886513157894737,2616
+mouse_pancreas,0.5,2,Ngn3 low EP,0.2907434251397805,2616
+mouse_pancreas,0.5,3,Ngn3 low EP,0.2947945205479452,2616
+mouse_pancreas,0.5,4,Ngn3 low EP,0.3057644110275689,2616
+mouse_pancreas,0.6,0,Ngn3 low EP,0.32745191543474805,2616
+mouse_pancreas,0.6,1,Ngn3 low EP,0.28197130380536495,2616
+mouse_pancreas,0.6,2,Ngn3 low EP,0.2772482387070037,2616
+mouse_pancreas,0.6,3,Ngn3 low EP,0.3233307148468185,2616
+mouse_pancreas,0.6,4,Ngn3 low EP,0.2778750729713952,2616
+mouse_pancreas,0.7,0,Ngn3 low EP,0.2871082754738225,2616
+mouse_pancreas,0.7,1,Ngn3 low EP,0.2810020876826722,2616
+mouse_pancreas,0.7,2,Ngn3 low EP,0.2831050228310502,2616
+mouse_pancreas,0.7,3,Ngn3 low EP,0.29444949954504096,2616
+mouse_pancreas,0.7,4,Ngn3 low EP,0.3225390687932979,2616
+mouse_pancreas,0.8,0,Ngn3 low EP,0.32239288601455135,2616
+mouse_pancreas,0.8,1,Ngn3 low EP,0.2882950696273993,2616
+mouse_pancreas,0.8,2,Ngn3 low EP,0.2967032967032967,2616
+mouse_pancreas,0.8,3,Ngn3 low EP,0.2753734201455381,2616
+mouse_pancreas,0.8,4,Ngn3 low EP,0.2827117247063672,2616
+mouse_pancreas,0.9,0,Ngn3 low EP,0.2810294728102947,2616
+mouse_pancreas,0.9,1,Ngn3 low EP,0.29113683810969826,2616
+mouse_pancreas,0.9,2,Ngn3 low EP,0.27503974562798095,2616
+mouse_pancreas,0.9,3,Ngn3 low EP,0.28742994395516414,2616
+mouse_pancreas,0.9,4,Ngn3 low EP,0.27409758032526776,2616
+mouse_pancreas,1.0,0,Ngn3 low EP,0.2858837485172005,2616
+mouse_pancreas,1.0,1,Ngn3 low EP,0.3167780961477237,2616
+mouse_pancreas,1.0,2,Ngn3 low EP,0.29417310956062603,2616
+mouse_pancreas,1.0,3,Ngn3 low EP,0.31357792411414237,2616
+mouse_pancreas,1.0,4,Ngn3 low EP,0.2931396904261418,2616
+mouse_pancreas,0.0,0,Prlf. Acinar,0.9438844591545058,3365
+mouse_pancreas,0.0,1,Prlf. Acinar,0.9477899733016909,3365
+mouse_pancreas,0.0,2,Prlf. Acinar,0.9486836233824185,3365
+mouse_pancreas,0.0,3,Prlf. Acinar,0.9494348602022605,3365
+mouse_pancreas,0.0,4,Prlf. Acinar,0.948965927689332,3365
+mouse_pancreas,0.1,0,Prlf. Acinar,0.9357714976575487,3365
+mouse_pancreas,0.1,1,Prlf. Acinar,0.9401683704149129,3365
+mouse_pancreas,0.1,2,Prlf. Acinar,0.9397408858089786,3365
+mouse_pancreas,0.1,3,Prlf. Acinar,0.9484627951878806,3365
+mouse_pancreas,0.1,4,Prlf. Acinar,0.9460777071945634,3365
+mouse_pancreas,0.2,0,Prlf. Acinar,0.945041816009558,3365
+mouse_pancreas,0.2,1,Prlf. Acinar,0.9474154625353791,3365
+mouse_pancreas,0.2,2,Prlf. Acinar,0.9458816532857568,3365
+mouse_pancreas,0.2,3,Prlf. Acinar,0.9521573231582037,3365
+mouse_pancreas,0.2,4,Prlf. Acinar,0.9355178115136029,3365
+mouse_pancreas,0.3,0,Prlf. Acinar,0.9424428165645089,3365
+mouse_pancreas,0.3,1,Prlf. Acinar,0.9523668639053254,3365
+mouse_pancreas,0.3,2,Prlf. Acinar,0.9464738333084837,3365
+mouse_pancreas,0.3,3,Prlf. Acinar,0.9344703770197487,3365
+mouse_pancreas,0.3,4,Prlf. Acinar,0.9385609133243202,3365
+mouse_pancreas,0.4,0,Prlf. Acinar,0.9082808419111998,3365
+mouse_pancreas,0.4,1,Prlf. Acinar,0.9406089840217063,3365
+mouse_pancreas,0.4,2,Prlf. Acinar,0.9411063068435962,3365
+mouse_pancreas,0.4,3,Prlf. Acinar,0.9450746268656717,3365
+mouse_pancreas,0.4,4,Prlf. Acinar,0.9461435178278382,3365
+mouse_pancreas,0.5,0,Prlf. Acinar,0.9475395300724102,3365
+mouse_pancreas,0.5,1,Prlf. Acinar,0.9529743361519063,3365
+mouse_pancreas,0.5,2,Prlf. Acinar,0.9406075260692156,3365
+mouse_pancreas,0.5,3,Prlf. Acinar,0.9260249554367201,3365
+mouse_pancreas,0.5,4,Prlf. Acinar,0.945035195447057,3365
+mouse_pancreas,0.6,0,Prlf. Acinar,0.9423738961233348,3365
+mouse_pancreas,0.6,1,Prlf. Acinar,0.947085201793722,3365
+mouse_pancreas,0.6,2,Prlf. Acinar,0.9382865807429871,3365
+mouse_pancreas,0.6,3,Prlf. Acinar,0.9499045100631702,3365
+mouse_pancreas,0.6,4,Prlf. Acinar,0.9445775913720791,3365
+mouse_pancreas,0.7,0,Prlf. Acinar,0.9344755034565675,3365
+mouse_pancreas,0.7,1,Prlf. Acinar,0.9484991171277222,3365
+mouse_pancreas,0.7,2,Prlf. Acinar,0.9003933910306845,3365
+mouse_pancreas,0.7,3,Prlf. Acinar,0.9398743643434041,3365
+mouse_pancreas,0.7,4,Prlf. Acinar,0.952211338676165,3365
+mouse_pancreas,0.8,0,Prlf. Acinar,0.9431039618707179,3365
+mouse_pancreas,0.8,1,Prlf. Acinar,0.9436619718309859,3365
+mouse_pancreas,0.8,2,Prlf. Acinar,0.9419297200714711,3365
+mouse_pancreas,0.8,3,Prlf. Acinar,0.9405955409247344,3365
+mouse_pancreas,0.8,4,Prlf. Acinar,0.9467862481315397,3365
+mouse_pancreas,0.9,0,Prlf. Acinar,0.9315149718351616,3365
+mouse_pancreas,0.9,1,Prlf. Acinar,0.9455415918611609,3365
+mouse_pancreas,0.9,2,Prlf. Acinar,0.9433508640120211,3365
+mouse_pancreas,0.9,3,Prlf. Acinar,0.9419297200714711,3365
+mouse_pancreas,0.9,4,Prlf. Acinar,0.9339794064203513,3365
+mouse_pancreas,1.0,0,Prlf. Acinar,0.9506501182033097,3365
+mouse_pancreas,1.0,1,Prlf. Acinar,0.9410020753038838,3365
+mouse_pancreas,1.0,2,Prlf. Acinar,0.945487310406968,3365
+mouse_pancreas,1.0,3,Prlf. Acinar,0.939762655850984,3365
+mouse_pancreas,1.0,4,Prlf. Acinar,0.9438168846611177,3365
+mouse_pancreas,0.0,0,Prlf. Ductal,0.4510147832623403,2307
+mouse_pancreas,0.0,1,Prlf. Ductal,0.4549444874774077,2307
+mouse_pancreas,0.0,2,Prlf. Ductal,0.4653366583541147,2307
+mouse_pancreas,0.0,3,Prlf. Ductal,0.36944444444444446,2307
+mouse_pancreas,0.0,4,Prlf. Ductal,0.4578374271967587,2307
+mouse_pancreas,0.1,0,Prlf. Ductal,0.4696178168820456,2307
+mouse_pancreas,0.1,1,Prlf. Ductal,0.3149171270718232,2307
+mouse_pancreas,0.1,2,Prlf. Ductal,0.4540802585510369,2307
+mouse_pancreas,0.1,3,Prlf. Ductal,0.4470155140678412,2307
+mouse_pancreas,0.1,4,Prlf. Ductal,0.3018625561978163,2307
+mouse_pancreas,0.2,0,Prlf. Ductal,0.35961429381735677,2307
+mouse_pancreas,0.2,1,Prlf. Ductal,0.4657808974680371,2307
+mouse_pancreas,0.2,2,Prlf. Ductal,0.38427691405104136,2307
+mouse_pancreas,0.2,3,Prlf. Ductal,0.33841642228739005,2307
+mouse_pancreas,0.2,4,Prlf. Ductal,0.46644481419855793,2307
+mouse_pancreas,0.3,0,Prlf. Ductal,0.3558132438205676,2307
+mouse_pancreas,0.3,1,Prlf. Ductal,0.4653194975423266,2307
+mouse_pancreas,0.3,2,Prlf. Ductal,0.35909090909090907,2307
+mouse_pancreas,0.3,3,Prlf. Ductal,0.3791036254638881,2307
+mouse_pancreas,0.3,4,Prlf. Ductal,0.38284578244816814,2307
+mouse_pancreas,0.4,0,Prlf. Ductal,0.3240033927056828,2307
+mouse_pancreas,0.4,1,Prlf. Ductal,0.3625985322098396,2307
+mouse_pancreas,0.4,2,Prlf. Ductal,0.2933576531387749,2307
+mouse_pancreas,0.4,3,Prlf. Ductal,0.38380896913220736,2307
+mouse_pancreas,0.4,4,Prlf. Ductal,0.3641742872512103,2307
+mouse_pancreas,0.5,0,Prlf. Ductal,0.47309478284621687,2307
+mouse_pancreas,0.5,1,Prlf. Ductal,0.48324324324324325,2307
+mouse_pancreas,0.5,2,Prlf. Ductal,0.4704956726986625,2307
+mouse_pancreas,0.5,3,Prlf. Ductal,0.37973242243097066,2307
+mouse_pancreas,0.5,4,Prlf. Ductal,0.4436029212875304,2307
+mouse_pancreas,0.6,0,Prlf. Ductal,0.31995987963891676,2307
+mouse_pancreas,0.6,1,Prlf. Ductal,0.48437089571841346,2307
+mouse_pancreas,0.6,2,Prlf. Ductal,0.47184567257559956,2307
+mouse_pancreas,0.6,3,Prlf. Ductal,0.3130779392338177,2307
+mouse_pancreas,0.6,4,Prlf. Ductal,0.46391239422598307,2307
+mouse_pancreas,0.7,0,Prlf. Ductal,0.3709959231217239,2307
+mouse_pancreas,0.7,1,Prlf. Ductal,0.4342403628117914,2307
+mouse_pancreas,0.7,2,Prlf. Ductal,0.46549462083442666,2307
+mouse_pancreas,0.7,3,Prlf. Ductal,0.38055964653902796,2307
+mouse_pancreas,0.7,4,Prlf. Ductal,0.3224821973550356,2307
+mouse_pancreas,0.8,0,Prlf. Ductal,0.32505105513955074,2307
+mouse_pancreas,0.8,1,Prlf. Ductal,0.37372856727695436,2307
+mouse_pancreas,0.8,2,Prlf. Ductal,0.38470657972732664,2307
+mouse_pancreas,0.8,3,Prlf. Ductal,0.46070460704607047,2307
+mouse_pancreas,0.8,4,Prlf. Ductal,0.48290373487638083,2307
+mouse_pancreas,0.9,0,Prlf. Ductal,0.47091566935708323,2307
+mouse_pancreas,0.9,1,Prlf. Ductal,0.3764980999707688,2307
+mouse_pancreas,0.9,2,Prlf. Ductal,0.4779874213836478,2307
+mouse_pancreas,0.9,3,Prlf. Ductal,0.46276013143483025,2307
+mouse_pancreas,0.9,4,Prlf. Ductal,0.4737389495579823,2307
+mouse_pancreas,1.0,0,Prlf. Ductal,0.46627483907080886,2307
+mouse_pancreas,1.0,1,Prlf. Ductal,0.31441486690105475,2307
+mouse_pancreas,1.0,2,Prlf. Ductal,0.3630970038564224,2307
+mouse_pancreas,1.0,3,Prlf. Ductal,0.3143845773603559,2307
+mouse_pancreas,1.0,4,Prlf. Ductal,0.38482222886166717,2307
+mouse_pancreas,0.0,0,Prlf. Tip,0.48855188819506395,2284
+mouse_pancreas,0.0,1,Prlf. Tip,0.5764768873817597,2284
+mouse_pancreas,0.0,2,Prlf. Tip,0.5039001560062403,2284
+mouse_pancreas,0.0,3,Prlf. Tip,0.49941656942823803,2284
+mouse_pancreas,0.0,4,Prlf. Tip,0.5911005310382714,2284
+mouse_pancreas,0.1,0,Prlf. Tip,0.5637186629526463,2284
+mouse_pancreas,0.1,1,Prlf. Tip,0.5504248245289989,2284
+mouse_pancreas,0.1,2,Prlf. Tip,0.598007893253148,2284
+mouse_pancreas,0.1,3,Prlf. Tip,0.49295343137254904,2284
+mouse_pancreas,0.1,4,Prlf. Tip,0.5965824665676077,2284
+mouse_pancreas,0.2,0,Prlf. Tip,0.5832426550598476,2284
+mouse_pancreas,0.2,1,Prlf. Tip,0.532309233594924,2284
+mouse_pancreas,0.2,2,Prlf. Tip,0.5995159188233103,2284
+mouse_pancreas,0.2,3,Prlf. Tip,0.5033112582781457,2284
+mouse_pancreas,0.2,4,Prlf. Tip,0.5679843999290906,2284
+mouse_pancreas,0.3,0,Prlf. Tip,0.4487621435286744,2284
+mouse_pancreas,0.3,1,Prlf. Tip,0.5982589368401556,2284
+mouse_pancreas,0.3,2,Prlf. Tip,0.5834548104956269,2284
+mouse_pancreas,0.3,3,Prlf. Tip,0.6030548745992834,2284
+mouse_pancreas,0.3,4,Prlf. Tip,0.5930958501652589,2284
+mouse_pancreas,0.4,0,Prlf. Tip,0.5390845070422535,2284
+mouse_pancreas,0.4,1,Prlf. Tip,0.4763582966226138,2284
+mouse_pancreas,0.4,2,Prlf. Tip,0.518769131625584,2284
+mouse_pancreas,0.4,3,Prlf. Tip,0.502832644311744,2284
+mouse_pancreas,0.4,4,Prlf. Tip,0.519338789921361,2284
+mouse_pancreas,0.5,0,Prlf. Tip,0.5918176723332711,2284
+mouse_pancreas,0.5,1,Prlf. Tip,0.5866562925500876,2284
+mouse_pancreas,0.5,2,Prlf. Tip,0.568535533470842,2284
+mouse_pancreas,0.5,3,Prlf. Tip,0.5995877833989133,2284
+mouse_pancreas,0.5,4,Prlf. Tip,0.5005337806923899,2284
+mouse_pancreas,0.6,0,Prlf. Tip,0.5076157911097295,2284
+mouse_pancreas,0.6,1,Prlf. Tip,0.5677881743977703,2284
+mouse_pancreas,0.6,2,Prlf. Tip,0.48004929902942534,2284
+mouse_pancreas,0.6,3,Prlf. Tip,0.5239341810022439,2284
+mouse_pancreas,0.6,4,Prlf. Tip,0.5174915363533774,2284
+mouse_pancreas,0.7,0,Prlf. Tip,0.47850087158628707,2284
+mouse_pancreas,0.7,1,Prlf. Tip,0.56398891966759,2284
+mouse_pancreas,0.7,2,Prlf. Tip,0.34753410283315844,2284
+mouse_pancreas,0.7,3,Prlf. Tip,0.5865125240847784,2284
+mouse_pancreas,0.7,4,Prlf. Tip,0.5181363856198613,2284
+mouse_pancreas,0.8,0,Prlf. Tip,0.5106518282988871,2284
+mouse_pancreas,0.8,1,Prlf. Tip,0.5159853666295531,2284
+mouse_pancreas,0.8,2,Prlf. Tip,0.5549290961899881,2284
+mouse_pancreas,0.8,3,Prlf. Tip,0.5880184331797235,2284
+mouse_pancreas,0.8,4,Prlf. Tip,0.4131490474411655,2284
+mouse_pancreas,0.9,0,Prlf. Tip,0.41973116916053765,2284
+mouse_pancreas,0.9,1,Prlf. Tip,0.38976793248945146,2284
+mouse_pancreas,0.9,2,Prlf. Tip,0.5962686567164179,2284
+mouse_pancreas,0.9,3,Prlf. Tip,0.49058894960534305,2284
+mouse_pancreas,0.9,4,Prlf. Tip,0.48563752841496177,2284
+mouse_pancreas,1.0,0,Prlf. Tip,0.5119949494949495,2284
+mouse_pancreas,1.0,1,Prlf. Tip,0.4981230618573527,2284
+mouse_pancreas,1.0,2,Prlf. Tip,0.5792060491493384,2284
+mouse_pancreas,1.0,3,Prlf. Tip,0.5903148591419628,2284
+mouse_pancreas,1.0,4,Prlf. Tip,0.5932328061787422,2284
+mouse_pancreas,0.0,0,Prlf. Trunk,0.45316881660123387,1205
+mouse_pancreas,0.0,1,Prlf. Trunk,0.43495475113122173,1205
+mouse_pancreas,0.0,2,Prlf. Trunk,0.26374038641905834,1205
+mouse_pancreas,0.0,3,Prlf. Trunk,0.26707317073170733,1205
+mouse_pancreas,0.0,4,Prlf. Trunk,0.43686006825938567,1205
+mouse_pancreas,0.1,0,Prlf. Trunk,0.42346938775510207,1205
+mouse_pancreas,0.1,1,Prlf. Trunk,0.42829617396091385,1205
+mouse_pancreas,0.1,2,Prlf. Trunk,0.50418410041841,1205
+mouse_pancreas,0.1,3,Prlf. Trunk,0.321159845843274,1205
+mouse_pancreas,0.1,4,Prlf. Trunk,0.5131681877444589,1205
+mouse_pancreas,0.2,0,Prlf. Trunk,0.3770491803278688,1205
+mouse_pancreas,0.2,1,Prlf. Trunk,0.25213849287169043,1205
+mouse_pancreas,0.2,2,Prlf. Trunk,0.5149079595540575,1205
+mouse_pancreas,0.2,3,Prlf. Trunk,0.28793256433007985,1205
+mouse_pancreas,0.2,4,Prlf. Trunk,0.41003102378490175,1205
+mouse_pancreas,0.3,0,Prlf. Trunk,0.5078954180688584,1205
+mouse_pancreas,0.3,1,Prlf. Trunk,0.5069244839299712,1205
+mouse_pancreas,0.3,2,Prlf. Trunk,0.4169028600876063,1205
+mouse_pancreas,0.3,3,Prlf. Trunk,0.5058643549209587,1205
+mouse_pancreas,0.3,4,Prlf. Trunk,0.5033180193976519,1205
+mouse_pancreas,0.4,0,Prlf. Trunk,0.5144927536231884,1205
+mouse_pancreas,0.4,1,Prlf. Trunk,0.3325772116559065,1205
+mouse_pancreas,0.4,2,Prlf. Trunk,0.265600624024961,1205
+mouse_pancreas,0.4,3,Prlf. Trunk,0.4865642994241843,1205
+mouse_pancreas,0.4,4,Prlf. Trunk,0.24650621118012422,1205
+mouse_pancreas,0.5,0,Prlf. Trunk,0.5119107957425241,1205
+mouse_pancreas,0.5,1,Prlf. Trunk,0.4295669487307118,1205
+mouse_pancreas,0.5,2,Prlf. Trunk,0.4194373401534527,1205
+mouse_pancreas,0.5,3,Prlf. Trunk,0.4939479783672418,1205
+mouse_pancreas,0.5,4,Prlf. Trunk,0.43768192643556497,1205
+mouse_pancreas,0.6,0,Prlf. Trunk,0.4835322195704057,1205
+mouse_pancreas,0.6,1,Prlf. Trunk,0.4546351084812623,1205
+mouse_pancreas,0.6,2,Prlf. Trunk,0.48251584135179537,1205
+mouse_pancreas,0.6,3,Prlf. Trunk,0.371452655240236,1205
+mouse_pancreas,0.6,4,Prlf. Trunk,0.2697111631537861,1205
+mouse_pancreas,0.7,0,Prlf. Trunk,0.4193800468872102,1205
+mouse_pancreas,0.7,1,Prlf. Trunk,0.41020459712048496,1205
+mouse_pancreas,0.7,2,Prlf. Trunk,0.45857699805068225,1205
+mouse_pancreas,0.7,3,Prlf. Trunk,0.48307930767243606,1205
+mouse_pancreas,0.7,4,Prlf. Trunk,0.25956284153005466,1205
+mouse_pancreas,0.8,0,Prlf. Trunk,0.29906542056074764,1205
+mouse_pancreas,0.8,1,Prlf. Trunk,0.2716571083610021,1205
+mouse_pancreas,0.8,2,Prlf. Trunk,0.47093193105463044,1205
+mouse_pancreas,0.8,3,Prlf. Trunk,0.4837040869115365,1205
+mouse_pancreas,0.8,4,Prlf. Trunk,0.27704257767548907,1205
+mouse_pancreas,0.9,0,Prlf. Trunk,0.2808873218745409,1205
+mouse_pancreas,0.9,1,Prlf. Trunk,0.41969917515769045,1205
+mouse_pancreas,0.9,2,Prlf. Trunk,0.48637218045112784,1205
+mouse_pancreas,0.9,3,Prlf. Trunk,0.31475766926846976,1205
+mouse_pancreas,0.9,4,Prlf. Trunk,0.48925619834710743,1205
+mouse_pancreas,1.0,0,Prlf. Trunk,0.2575613467757276,1205
+mouse_pancreas,1.0,1,Prlf. Trunk,0.2674115456238361,1205
+mouse_pancreas,1.0,2,Prlf. Trunk,0.47652417659425367,1205
+mouse_pancreas,1.0,3,Prlf. Trunk,0.47884660836681636,1205
+mouse_pancreas,1.0,4,Prlf. Trunk,0.445802962614625,1205
+mouse_pancreas,0.0,0,Tip,0.4984126984126984,3821
+mouse_pancreas,0.0,1,Tip,0.712965555866704,3821
+mouse_pancreas,0.0,2,Tip,0.42354613289115245,3821
+mouse_pancreas,0.0,3,Tip,0.43370508054522927,3821
+mouse_pancreas,0.0,4,Tip,0.7192681532304174,3821
+mouse_pancreas,0.1,0,Tip,0.588957055214724,3821
+mouse_pancreas,0.1,1,Tip,0.6979007368274711,3821
+mouse_pancreas,0.1,2,Tip,0.7105190119344991,3821
+mouse_pancreas,0.1,3,Tip,0.6579902390188963,3821
+mouse_pancreas,0.1,4,Tip,0.583710407239819,3821
+mouse_pancreas,0.2,0,Tip,0.593346911065852,3821
+mouse_pancreas,0.2,1,Tip,0.7116216216216216,3821
+mouse_pancreas,0.2,2,Tip,0.5857627118644068,3821
+mouse_pancreas,0.2,3,Tip,0.5583596214511041,3821
+mouse_pancreas,0.2,4,Tip,0.46791655664114074,3821
+mouse_pancreas,0.3,0,Tip,0.5196304849884527,3821
+mouse_pancreas,0.3,1,Tip,0.7101306730363918,3821
+mouse_pancreas,0.3,2,Tip,0.7159424339807182,3821
+mouse_pancreas,0.3,3,Tip,0.5874550359712231,3821
+mouse_pancreas,0.3,4,Tip,0.43281314735533766,3821
+mouse_pancreas,0.4,0,Tip,0.6728266527850079,3821
+mouse_pancreas,0.4,1,Tip,0.6620832792839538,3821
+mouse_pancreas,0.4,2,Tip,0.4677355240492911,3821
+mouse_pancreas,0.4,3,Tip,0.47030878859857483,3821
+mouse_pancreas,0.4,4,Tip,0.7085163667280714,3821
+mouse_pancreas,0.5,0,Tip,0.715868310188797,3821
+mouse_pancreas,0.5,1,Tip,0.7121066373505566,3821
+mouse_pancreas,0.5,2,Tip,0.4346921075455334,3821
+mouse_pancreas,0.5,3,Tip,0.5804187889077532,3821
+mouse_pancreas,0.5,4,Tip,0.48270501360279827,3821
+mouse_pancreas,0.6,0,Tip,0.49668098399062866,3821
+mouse_pancreas,0.6,1,Tip,0.7068561180852532,3821
+mouse_pancreas,0.6,2,Tip,0.4647182727751448,3821
+mouse_pancreas,0.6,3,Tip,0.581032412965186,3821
+mouse_pancreas,0.6,4,Tip,0.4025301897642323,3821
+mouse_pancreas,0.7,0,Tip,0.4781295153027716,3821
+mouse_pancreas,0.7,1,Tip,0.4525061338941465,3821
+mouse_pancreas,0.7,2,Tip,0.47890123791452066,3821
+mouse_pancreas,0.7,3,Tip,0.4354050279329609,3821
+mouse_pancreas,0.7,4,Tip,0.627364823629928,3821
+mouse_pancreas,0.8,0,Tip,0.6941455917283779,3821
+mouse_pancreas,0.8,1,Tip,0.6595938163079721,3821
+mouse_pancreas,0.8,2,Tip,0.4400656814449918,3821
+mouse_pancreas,0.8,3,Tip,0.5908571428571429,3821
+mouse_pancreas,0.8,4,Tip,0.41325861452247525,3821
+mouse_pancreas,0.9,0,Tip,0.5446754483415331,3821
+mouse_pancreas,0.9,1,Tip,0.5730349713257619,3821
+mouse_pancreas,0.9,2,Tip,0.7089531293853494,3821
+mouse_pancreas,0.9,3,Tip,0.4022167487684729,3821
+mouse_pancreas,0.9,4,Tip,0.6746767663575813,3821
+mouse_pancreas,1.0,0,Tip,0.6060102149899038,3821
+mouse_pancreas,1.0,1,Tip,0.6206486871807058,3821
+mouse_pancreas,1.0,2,Tip,0.47740694959483587,3821
+mouse_pancreas,1.0,3,Tip,0.45278851463279957,3821
+mouse_pancreas,1.0,4,Tip,0.585506577429033,3821
+mouse_pancreas,0.0,0,Trunk,0.24114896459585838,633
+mouse_pancreas,0.0,1,Trunk,0.23954116059379219,633
+mouse_pancreas,0.0,2,Trunk,0.138534728829686,633
+mouse_pancreas,0.0,3,Trunk,0.17367875647668393,633
+mouse_pancreas,0.0,4,Trunk,0.2391304347826087,633
+mouse_pancreas,0.1,0,Trunk,0.2584573748308525,633
+mouse_pancreas,0.1,1,Trunk,0.2639660241751062,633
+mouse_pancreas,0.1,2,Trunk,0.22570725707257072,633
+mouse_pancreas,0.1,3,Trunk,0.2865370770338373,633
+mouse_pancreas,0.1,4,Trunk,0.2255593012565124,633
+mouse_pancreas,0.2,0,Trunk,0.2717464598786244,633
+mouse_pancreas,0.2,1,Trunk,0.2960229602296023,633
+mouse_pancreas,0.2,2,Trunk,0.2252663622526636,633
+mouse_pancreas,0.2,3,Trunk,0.32234762979683973,633
+mouse_pancreas,0.2,4,Trunk,0.3179611650485437,633
+mouse_pancreas,0.3,0,Trunk,0.22667882102704345,633
+mouse_pancreas,0.3,1,Trunk,0.22119815668202766,633
+mouse_pancreas,0.3,2,Trunk,0.3173164097914778,633
+mouse_pancreas,0.3,3,Trunk,0.24417910447761193,633
+mouse_pancreas,0.3,4,Trunk,0.24626419605499103,633
+mouse_pancreas,0.4,0,Trunk,0.41233766233766234,633
+mouse_pancreas,0.4,1,Trunk,0.2733980582524272,633
+mouse_pancreas,0.4,2,Trunk,0.3282097649186257,633
+mouse_pancreas,0.4,3,Trunk,0.2975528364849833,633
+mouse_pancreas,0.4,4,Trunk,0.3276699029126214,633
+mouse_pancreas,0.5,0,Trunk,0.22525192649673978,633
+mouse_pancreas,0.5,1,Trunk,0.3145676146256529,633
+mouse_pancreas,0.5,2,Trunk,0.3007789095266627,633
+mouse_pancreas,0.5,3,Trunk,0.23014195107218363,633
+mouse_pancreas,0.5,4,Trunk,0.2600561272217025,633
+mouse_pancreas,0.6,0,Trunk,0.296849087893864,633
+mouse_pancreas,0.6,1,Trunk,0.30424799081515497,633
+mouse_pancreas,0.6,2,Trunk,0.3166169693683925,633
+mouse_pancreas,0.6,3,Trunk,0.3542015400066957,633
+mouse_pancreas,0.6,4,Trunk,0.14018521881242055,633
+mouse_pancreas,0.7,0,Trunk,0.3293541475359657,633
+mouse_pancreas,0.7,1,Trunk,0.3218187186300561,633
+mouse_pancreas,0.7,2,Trunk,0.3289920724801812,633
+mouse_pancreas,0.7,3,Trunk,0.2297665959381631,633
+mouse_pancreas,0.7,4,Trunk,0.2916666666666667,633
+mouse_pancreas,0.8,0,Trunk,0.37727910238429174,633
+mouse_pancreas,0.8,1,Trunk,0.39255746078073694,633
+mouse_pancreas,0.8,2,Trunk,0.2658716239915819,633
+mouse_pancreas,0.8,3,Trunk,0.230722525804493,633
+mouse_pancreas,0.8,4,Trunk,0.2753737214791503,633
+mouse_pancreas,0.9,0,Trunk,0.296551724137931,633
+mouse_pancreas,0.9,1,Trunk,0.3391549295774648,633
+mouse_pancreas,0.9,2,Trunk,0.2947882736156352,633
+mouse_pancreas,0.9,3,Trunk,0.3186895011169025,633
+mouse_pancreas,0.9,4,Trunk,0.3063063063063063,633
+mouse_pancreas,1.0,0,Trunk,0.3058823529411765,633
+mouse_pancreas,1.0,1,Trunk,0.5054424988168481,633
+mouse_pancreas,1.0,2,Trunk,0.3256942572121866,633
+mouse_pancreas,1.0,3,Trunk,0.2973490024596884,633
+mouse_pancreas,1.0,4,Trunk,0.3037218147242597,633

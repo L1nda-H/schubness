@@ -1,0 +1,18 @@
+{
+  "signature": "7185e0c77c920b920afce69d1c290d3e06d7f3a6c6f1e32163d16e4febbe409b",
+  "configuration": {
+    "bytes": 1420164169,
+    "mtime_ns": 1795809982531206312,
+    "options": {
+      "counts_layer": "counts",
+      "drop_unlabeled": false,
+      "filters": [],
+      "label_key": "cell_type",
+      "max_cells": null,
+      "n_comps": 50,
+      "seed": 0
+    },
+    "path": "/home/linda/CS6850/schubness-CS6850-finalproject/data/processed/bone_marrow_tcell_depleted.h5ad",
+    "schema_version": 1
+  }
+}
